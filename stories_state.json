@@ -478,6 +478,31 @@
           }
         },
         "built": "2026-11-28T13:51+01:00"
+      },
+      "2026-11-29": {
+        "items": {
+          "stories/20261129/bananas_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-11-30T04:09:00+01:00",
+            "url": "https://6b0c2378d015ee1fc2b0b3d0--gta6bananaclips-media.netlify.app/stories/20261129/bananas_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b0c2380c0909a51061c6c9c"
+            },
+            "draft": false
+          },
+          "stories/20261129/bananas_1_guess.jpg": {
+            "kind": "guess",
+            "due": "2026-11-30T07:10:00+01:00",
+            "url": "https://6b0c2378d015ee1fc2b0b3d0--gta6bananaclips-media.netlify.app/stories/20261129/bananas_1_guess.jpg",
+            "alt": "Guess the banana score Banksatkin's clip from yesterday Reply with your guess, 1 to 10",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b0c2381d3271b9fa2205cc2"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-11-29T14:06+01:00"
       }
     },
     "pool": {
@@ -488,7 +513,8 @@
       "bananas_19.jpg": "2026-11-24",
       "bananas_09.jpg": "2026-11-25",
       "bananas_01.jpg": "2026-11-26",
-      "bananas_02.jpg": "2026-11-28"
+      "bananas_02.jpg": "2026-11-28",
+      "bananas_18.jpg": "2026-11-29"
     },
     "long": {
       "funny-day#1@202611181907": {
@@ -887,6 +913,31 @@
           }
         },
         "built": "2026-11-28T13:51+01:00"
+      },
+      "2026-11-29": {
+        "items": {
+          "stories/20261129/fanpage_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-11-29T17:46:00+01:00",
+            "url": "https://6b0c2378d015ee1fc2b0b3d0--gta6bananaclips-media.netlify.app/stories/20261129/fanpage_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b0c2382c0909a51061c6d3c"
+            },
+            "draft": false
+          },
+          "stories/20261129/fanpage_1_rate.jpg": {
+            "kind": "rate",
+            "due": "2026-11-29T21:46:00+01:00",
+            "url": "https://6b0c2378d015ee1fc2b0b3d0--gta6bananaclips-media.netlify.app/stories/20261129/fanpage_1_rate.jpg",
+            "alt": "Rate this one Ludwig, yesterday Send me a number, 1 to 10",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b0c23827efd61abd33b9d2f"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-11-29T14:06+01:00"
       }
     },
     "pool": {
@@ -897,7 +948,8 @@
       "fanpage_01.jpg": "2026-11-24",
       "fanpage_19.jpg": "2026-11-25",
       "fanpage_20.jpg": "2026-11-26",
-      "fanpage_13.jpg": "2026-11-28"
+      "fanpage_13.jpg": "2026-11-28",
+      "fanpage_16.jpg": "2026-11-29"
     },
     "long": {
       "top-week#2@202611251731": {
