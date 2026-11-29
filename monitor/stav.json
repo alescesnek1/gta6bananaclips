@@ -1,5 +1,5 @@
 {
-  "cas": "2026-11-29T10:23:20+01:00",
+  "cas": "2026-11-29T22:27:20+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-11-29T02:57:19+00:00",
-    "denne_uspech_pred_min": 386,
+    "denne_posledni_uspech": "2026-11-29T13:23:27+00:00",
+    "denne_uspech_pred_min": 484,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "28.11. 12:00 – 29.11. 12:00",
-    "den": "2026-11-28",
+    "okno": "29.11. 12:00 – 30.11. 12:00",
+    "den": "2026-11-29",
     "znacky": {
       "bananas": {
-        "postu": 3,
+        "postu": 0,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -48,7 +48,7 @@
         "dalsi": null
       },
       "fanpage": {
-        "postu": 1,
+        "postu": 0,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -65,6 +65,21 @@
     "zmereno": 25,
     "top5": [
       {
+        "znacka": "bananas",
+        "klip": "twitch_FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
+        "streamer": "banksatkin",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2026-11-29T00:55:00+01:00",
+        "stari_h": 21.5,
+        "views": 271,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
         "znacka": "fanpage",
         "klip": "twitch_RepleteTransparentBillPupper-Rxnnc1lw8SFVxZds",
         "streamer": "ludwig",
@@ -72,7 +87,7 @@
         "hot": false,
         "live": false,
         "due": "2026-11-28T16:51:00+01:00",
-        "stari_h": 17.5,
+        "stari_h": 29.6,
         "views": 261,
         "likes": 0,
         "comments": 0,
@@ -87,7 +102,7 @@
         "hot": false,
         "live": false,
         "due": "2026-11-28T04:40:00+01:00",
-        "stari_h": 29.7,
+        "stari_h": 41.8,
         "views": 241,
         "likes": 0,
         "comments": 0,
@@ -96,44 +111,29 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_InterestingArbitraryTrayCeilingCat-3QfGX42WbJRVW0Ct",
+        "klip": "twitch_StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme",
+        "streamer": "banksatkin",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2026-11-29T04:54:00+01:00",
+        "stari_h": 17.6,
+        "views": 229,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
         "streamer": "banksatkin",
         "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-11-28T17:05:00+01:00",
-        "stari_h": 17.3,
-        "views": 76,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_RepleteTransparentBillPupper-Rxnnc1lw8SFVxZds",
-        "streamer": "ludwig",
-        "sit": "instagram",
-        "hot": false,
-        "live": false,
-        "due": "2026-11-28T16:51:00+01:00",
-        "stari_h": 17.5,
-        "views": 62,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_StormyThankfulHamburgerMoreCowbell-RREUCZR4iWXU7A0Q",
-        "streamer": "quin69",
-        "sit": "instagram",
-        "hot": false,
-        "live": false,
-        "due": "2026-11-28T04:40:00+01:00",
-        "stari_h": 29.7,
-        "views": 20,
+        "due": "2026-11-29T00:55:00+01:00",
+        "stari_h": 21.5,
+        "views": 140,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -144,7 +144,7 @@
       "bananas": {
         "instagram": {
           "n": 3,
-          "views": 25,
+          "views": 122,
           "likes": 0
         },
         "twitter": {
@@ -154,7 +154,7 @@
         },
         "facebook": {
           "n": 3,
-          "views": 0,
+          "views": 167,
           "likes": 0
         },
         "tiktok": {
@@ -164,7 +164,7 @@
         },
         "threads": {
           "n": 3,
-          "views": 1,
+          "views": 3,
           "likes": 0
         }
       },
@@ -176,7 +176,7 @@
         },
         "instagram": {
           "n": 2,
-          "views": 41,
+          "views": 72,
           "likes": 0
         },
         "threads": {
@@ -201,41 +201,41 @@
         "znacka": "bananas",
         "klip": "twitch_StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme",
         "streamer": "banksatkin",
-        "stari_h": 5.5,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 17.6,
+        "views": 362,
+        "views_za_h": 21
       },
       {
         "znacka": "bananas",
         "klip": "twitch_FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
         "streamer": "banksatkin",
-        "stari_h": 9.5,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 21.5,
+        "views": 417,
+        "views_za_h": 19
       },
       {
         "znacka": "bananas",
         "klip": "twitch_InterestingArbitraryTrayCeilingCat-3QfGX42WbJRVW0Ct",
         "streamer": "banksatkin",
-        "stari_h": 17.3,
-        "views": 79,
-        "views_za_h": 5
+        "stari_h": 29.4,
+        "views": 99,
+        "views_za_h": 3
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_RepleteTransparentBillPupper-Rxnnc1lw8SFVxZds",
         "streamer": "ludwig",
-        "stari_h": 17.5,
-        "views": 323,
-        "views_za_h": 18
+        "stari_h": 29.6,
+        "views": 384,
+        "views_za_h": 13
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_StormyThankfulHamburgerMoreCowbell-RREUCZR4iWXU7A0Q",
         "streamer": "quin69",
-        "stari_h": 29.7,
-        "views": 261,
-        "views_za_h": 9
+        "stari_h": 41.8,
+        "views": 263,
+        "views_za_h": 6
       }
     ],
     "chybi_klice": 0,
@@ -254,15 +254,31 @@
   "alerty": [
     {
       "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 386 min (limit 150 min)"
+      "text": "denne-klipy: poslední úspěšný běh před 484 min (limit 150 min)"
+    },
+    {
+      "klic": "ticho:bananas",
+      "text": "bananas: nic nepublikováno 4+ h (poslední post 29.11. 04:54)"
+    },
+    {
+      "klic": "ticho:fanpage",
+      "text": "fanpage: nic nepublikováno 4+ h (poslední post 28.11. 16:51)"
     }
   ],
   "denni_odeslano": "2026-11-29",
   "alerty_stav": {
     "denne_stary": {
       "od": "2026-11-27T18:38:29.727797+01:00",
-      "poslano": "2026-11-29T10:23:20+01:00"
+      "poslano": "2026-11-29T22:27:20+01:00"
+    },
+    "ticho:bananas": {
+      "od": "2026-11-29T22:27:20.336696+01:00",
+      "poslano": "2026-11-29T22:27:20+01:00"
+    },
+    "ticho:fanpage": {
+      "od": "2026-11-29T22:27:20.336696+01:00",
+      "poslano": "2026-11-29T22:27:20+01:00"
     }
   },
-  "podpis": "denne_stary"
+  "podpis": "denne_stary|ticho:bananas|ticho:fanpage"
 }
