@@ -1,5 +1,5 @@
 {
-  "cas": "2026-11-29T01:49:37+01:00",
+  "cas": "2026-11-29T10:23:20+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-11-28T22:01:58+00:00",
-    "denne_uspech_pred_min": 168,
+    "denne_posledni_uspech": "2026-11-29T02:57:19+00:00",
+    "denne_uspech_pred_min": 386,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -36,7 +36,7 @@
     "den": "2026-11-28",
     "znacky": {
       "bananas": {
-        "postu": 2,
+        "postu": 3,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -44,7 +44,7 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-11-29T00:55:00+01:00",
+        "posledni": "2026-11-29T04:54:00+01:00",
         "dalsi": null
       },
       "fanpage": {
@@ -66,28 +66,13 @@
     "top5": [
       {
         "znacka": "fanpage",
-        "klip": "twitch_ArtsyNeighborlyMarrowJonCarnage-MWIXsfykGLE9nlGt",
-        "streamer": "sypherpk",
-        "sit": "facebook",
-        "hot": false,
-        "live": false,
-        "due": "2026-11-27T10:14:00+01:00",
-        "stari_h": 39.6,
-        "views": 399,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "fanpage",
         "klip": "twitch_RepleteTransparentBillPupper-Rxnnc1lw8SFVxZds",
         "streamer": "ludwig",
         "sit": "facebook",
         "hot": false,
         "live": false,
         "due": "2026-11-28T16:51:00+01:00",
-        "stari_h": 9.0,
+        "stari_h": 17.5,
         "views": 261,
         "likes": 0,
         "comments": 0,
@@ -102,23 +87,8 @@
         "hot": false,
         "live": false,
         "due": "2026-11-28T04:40:00+01:00",
-        "stari_h": 21.2,
+        "stari_h": 29.7,
         "views": 241,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_ArtsyNeighborlyMarrowJonCarnage-MWIXsfykGLE9nlGt",
-        "streamer": "sypherpk",
-        "sit": "instagram",
-        "hot": false,
-        "live": false,
-        "due": "2026-11-27T10:14:00+01:00",
-        "stari_h": 39.6,
-        "views": 158,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -132,8 +102,38 @@
         "hot": false,
         "live": false,
         "due": "2026-11-28T17:05:00+01:00",
-        "stari_h": 8.7,
+        "stari_h": 17.3,
         "views": 76,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "fanpage",
+        "klip": "twitch_RepleteTransparentBillPupper-Rxnnc1lw8SFVxZds",
+        "streamer": "ludwig",
+        "sit": "instagram",
+        "hot": false,
+        "live": false,
+        "due": "2026-11-28T16:51:00+01:00",
+        "stari_h": 17.5,
+        "views": 62,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "fanpage",
+        "klip": "twitch_StormyThankfulHamburgerMoreCowbell-RREUCZR4iWXU7A0Q",
+        "streamer": "quin69",
+        "sit": "instagram",
+        "hot": false,
+        "live": false,
+        "due": "2026-11-28T04:40:00+01:00",
+        "stari_h": 29.7,
+        "views": 20,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -143,65 +143,73 @@
     "prumer": {
       "bananas": {
         "instagram": {
-          "n": 2,
-          "views": 38,
+          "n": 3,
+          "views": 25,
           "likes": 0
         },
         "twitter": {
-          "n": 2,
+          "n": 3,
           "views": 0,
           "likes": 0
         },
         "facebook": {
-          "n": 2,
+          "n": 3,
           "views": 0,
           "likes": 0
         },
         "tiktok": {
-          "n": 2,
+          "n": 3,
           "views": 0,
           "likes": 0
         },
         "threads": {
-          "n": 2,
-          "views": 2,
+          "n": 3,
+          "views": 1,
           "likes": 0
         }
       },
       "fanpage": {
         "twitter": {
-          "n": 3,
+          "n": 2,
           "views": 0,
           "likes": 0
         },
         "instagram": {
-          "n": 3,
-          "views": 80,
+          "n": 2,
+          "views": 41,
           "likes": 0
         },
         "threads": {
-          "n": 3,
+          "n": 2,
           "views": 0,
           "likes": 0
         },
         "tiktok": {
-          "n": 3,
+          "n": 2,
           "views": 0,
           "likes": 0
         },
         "facebook": {
-          "n": 3,
-          "views": 300,
-          "likes": 1
+          "n": 2,
+          "views": 251,
+          "likes": 0
         }
       }
     },
     "nejnovejsi": [
       {
         "znacka": "bananas",
+        "klip": "twitch_StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme",
+        "streamer": "banksatkin",
+        "stari_h": 5.5,
+        "views": 0,
+        "views_za_h": 0
+      },
+      {
+        "znacka": "bananas",
         "klip": "twitch_FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
         "streamer": "banksatkin",
-        "stari_h": 0.9,
+        "stari_h": 9.5,
         "views": 0,
         "views_za_h": 0
       },
@@ -209,33 +217,25 @@
         "znacka": "bananas",
         "klip": "twitch_InterestingArbitraryTrayCeilingCat-3QfGX42WbJRVW0Ct",
         "streamer": "banksatkin",
-        "stari_h": 8.7,
+        "stari_h": 17.3,
         "views": 79,
-        "views_za_h": 9
+        "views_za_h": 5
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_RepleteTransparentBillPupper-Rxnnc1lw8SFVxZds",
         "streamer": "ludwig",
-        "stari_h": 9.0,
+        "stari_h": 17.5,
         "views": 323,
-        "views_za_h": 36
+        "views_za_h": 18
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_StormyThankfulHamburgerMoreCowbell-RREUCZR4iWXU7A0Q",
         "streamer": "quin69",
-        "stari_h": 21.2,
+        "stari_h": 29.7,
         "views": 261,
-        "views_za_h": 12
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_ArtsyNeighborlyMarrowJonCarnage-MWIXsfykGLE9nlGt",
-        "streamer": "sypherpk",
-        "stari_h": 39.6,
-        "views": 557,
-        "views_za_h": 14
+        "views_za_h": 9
       }
     ],
     "chybi_klice": 0,
@@ -244,7 +244,7 @@
     "nenalezeno": 0
   },
   "netlify": {
-    "gb_mesic": 6.1,
+    "gb_mesic": 6.2,
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
@@ -254,23 +254,15 @@
   "alerty": [
     {
       "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 168 min (limit 150 min)"
-    },
-    {
-      "klic": "ticho:fanpage",
-      "text": "fanpage: nic nepublikováno 4+ h (poslední post 28.11. 16:51)"
+      "text": "denne-klipy: poslední úspěšný běh před 386 min (limit 150 min)"
     }
   ],
-  "denni_odeslano": "2026-11-21",
+  "denni_odeslano": "2026-11-29",
   "alerty_stav": {
     "denne_stary": {
       "od": "2026-11-27T18:38:29.727797+01:00",
-      "poslano": "2026-11-29T01:49:37+01:00"
-    },
-    "ticho:fanpage": {
-      "od": "2026-11-29T01:49:37.600396+01:00",
-      "poslano": "2026-11-29T01:49:37+01:00"
+      "poslano": "2026-11-29T10:23:20+01:00"
     }
   },
-  "podpis": "denne_stary|ticho:fanpage"
+  "podpis": "denne_stary"
 }
