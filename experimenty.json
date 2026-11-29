@@ -2687,6 +2687,120 @@
           "clicks": 0
         }
       }
+    },
+    "fanpage:twitch_CloudyBeautifulSageAliens-lPvnP92e3db1_lR1": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-11-27T00:49:00+01:00",
+      "due_ts": 1795736940.0,
+      "age_h": 70.2,
+      "views": 170.0,
+      "eng": 0.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 1,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 129,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 9.48,
+          "averageTimeWatched": 5.36,
+          "reach": 106
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 40,
+          "reach": 31,
+          "shares": 0,
+          "clicks": 0
+        }
+      }
+    },
+    "fanpage:twitch_ArtsyNeighborlyMarrowJonCarnage-MWIXsfykGLE9nlGt": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-11-27T10:14:00+01:00",
+      "due_ts": 1795770840.0,
+      "age_h": 60.8,
+      "views": 557.0,
+      "eng": 2.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 0,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 158,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 15.46,
+          "averageTimeWatched": 8.14,
+          "reach": 116
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 2,
+          "comments": 0,
+          "engagementRate": 1,
+          "impressions": 399,
+          "reach": 288,
+          "shares": 0,
+          "clicks": 2
+        }
+      }
     }
   },
   "concepts": {},
@@ -2697,6 +2811,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1795903302.880265,
-  "measured_at": "2026-11-28T22:01:42+00:00"
+  "measured_ts": 1795989680.9019654,
+  "measured_at": "2026-11-29T22:01:20+00:00"
 }
