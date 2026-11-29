@@ -1,29 +1,30 @@
-# Monitor GTA6 klipy – 28.11. 17:23 (Praha)
+# Monitor GTA6 klipy – 29.11. 01:49 (Praha)
 
 ## Problémy
-- denne-klipy: poslední úspěšný běh před 205 min (limit 150 min)
+- denne-klipy: poslední úspěšný běh před 168 min (limit 150 min)
+- fanpage: nic nepublikováno 4+ h (poslední post 28.11. 16:51)
 
 ## Běhy (3 h)
 - denne-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - live-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - long-form: ✔ 0  ✖ 0  ⊘ 0  běží 0
-- denne: poslední úspěch před 205 min; live hlídač NEBĚŽÍ
+- denne: poslední úspěch před 168 min; live hlídač NEBĚŽÍ
 
 ## Publikace (okno 28.11. 12:00 – 29.11. 12:00)
-- bananas: 1/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 28.11. 17:05, další –
+- bananas: 2/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 29.11. 00:55, další –
 - fanpage: 1/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 28.11. 16:51, další –
 
 ## Výkon (Buffer, 48 h)
-- změřeno 30 z 30 postů
+- změřeno 25 z 25 postů
 - top 5:
-  - 650 zhl. · symfuhny · instagram · fanpage · 47.0 h · twitch_TrustworthyWrongSkirretHeyGuys-DMt2o7edaEgPSvMx
-  - 376 zhl. · sypherpk · facebook · fanpage · 31.2 h · twitch_ArtsyNeighborlyMarrowJonCarnage-MWIXsfykGLE9nlGt
-  - 322 zhl. · symfuhny · facebook · fanpage · 47.0 h · twitch_TrustworthyWrongSkirretHeyGuys-DMt2o7edaEgPSvMx
-  - 158 zhl. · sypherpk · instagram · fanpage · 31.2 h · twitch_ArtsyNeighborlyMarrowJonCarnage-MWIXsfykGLE9nlGt
-  - 129 zhl. · joe_bartolozzi · instagram · fanpage · 40.6 h · twitch_CloudyBeautifulSageAliens-lPvnP92e3db1_lR1
-- průměr bananas: facebook 0 (1), instagram 0 (1), threads 0 (1), tiktok 0 (1), twitter 0 (1)
-- průměr fanpage: facebook 148 (5), instagram 191 (5), threads 0 (5), tiktok 0 (5), twitter 0 (5)
-- nejnovější (zhl./h): banksatkin 0/h (0.3 h), ludwig 0/h (0.5 h), quin69 1/h (12.7 h), sypherpk 17/h (31.2 h), joe_bartolozzi 4/h (40.6 h)
+  - 399 zhl. · sypherpk · facebook · fanpage · 39.6 h · twitch_ArtsyNeighborlyMarrowJonCarnage-MWIXsfykGLE9nlGt
+  - 261 zhl. · ludwig · facebook · fanpage · 9.0 h · twitch_RepleteTransparentBillPupper-Rxnnc1lw8SFVxZds
+  - 241 zhl. · quin69 · facebook · fanpage · 21.2 h · twitch_StormyThankfulHamburgerMoreCowbell-RREUCZR4iWXU7A0Q
+  - 158 zhl. · sypherpk · instagram · fanpage · 39.6 h · twitch_ArtsyNeighborlyMarrowJonCarnage-MWIXsfykGLE9nlGt
+  - 76 zhl. · banksatkin · instagram · bananas · 8.7 h · twitch_InterestingArbitraryTrayCeilingCat-3QfGX42WbJRVW0Ct
+- průměr bananas: facebook 0 (2), instagram 38 (2), threads 2 (2), tiktok 0 (2), twitter 0 (2)
+- průměr fanpage: facebook 300 (3), instagram 80 (3), threads 0 (3), tiktok 0 (3), twitter 0 (3)
+- nejnovější (zhl./h): banksatkin 0/h (0.9 h), banksatkin 9/h (8.7 h), ludwig 36/h (9.0 h), quin69 12/h (21.2 h), sypherpk 14/h (39.6 h)
 
 ## Netlify
-- deploye 24 h: 6; měsíc 6.0 GB (soft 85, hard 100, rozpočet 100)
+- deploye 24 h: 7; měsíc 6.1 GB (soft 85, hard 100, rozpočet 100)
