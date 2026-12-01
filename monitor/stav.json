@@ -1,5 +1,5 @@
 {
-  "cas": "2026-11-30T11:33:16+01:00",
+  "cas": "2026-12-01T05:11:29+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-11-30T03:26:43+00:00",
-    "denne_uspech_pred_min": 427,
+    "denne_posledni_uspech": "2026-11-30T15:26:31+00:00",
+    "denne_uspech_pred_min": 765,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "29.11. 12:00 – 30.11. 12:00",
-    "den": "2026-11-29",
+    "okno": "30.11. 12:00 – 01.12. 12:00",
+    "den": "2026-11-30",
     "znacky": {
       "bananas": {
-        "postu": 2,
+        "postu": 1,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -44,7 +44,7 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-11-30T00:36:00+01:00",
+        "posledni": "2026-11-30T16:53:00+01:00",
         "dalsi": null
       },
       "fanpage": {
@@ -62,48 +62,18 @@
     }
   },
   "vykon": {
-    "zmereno": 29,
+    "zmereno": 14,
     "top5": [
       {
         "znacka": "bananas",
-        "klip": "twitch_FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
-        "streamer": "banksatkin",
+        "klip": "youtube_P8L3PMYprAY_2584",
+        "streamer": "terroriser",
         "sit": "facebook",
         "hot": false,
         "live": false,
-        "due": "2026-11-29T00:55:00+01:00",
-        "stari_h": 34.6,
-        "views": 271,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_RepleteTransparentBillPupper-Rxnnc1lw8SFVxZds",
-        "streamer": "ludwig",
-        "sit": "facebook",
-        "hot": false,
-        "live": false,
-        "due": "2026-11-28T16:51:00+01:00",
-        "stari_h": 42.7,
-        "views": 268,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme",
-        "streamer": "banksatkin",
-        "sit": "facebook",
-        "hot": false,
-        "live": false,
-        "due": "2026-11-29T04:54:00+01:00",
-        "stari_h": 30.7,
-        "views": 229,
+        "due": "2026-11-30T00:36:00+01:00",
+        "stari_h": 28.6,
+        "views": 301,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -111,14 +81,14 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
-        "streamer": "banksatkin",
-        "sit": "instagram",
+        "klip": "twitch_AgitatedResourcefulClipzMau5-KGsyZ3kuzMwMqzm7",
+        "streamer": "sashagrey",
+        "sit": "facebook",
         "hot": false,
         "live": false,
-        "due": "2026-11-29T00:55:00+01:00",
-        "stari_h": 34.6,
-        "views": 140,
+        "due": "2026-11-29T23:24:00+01:00",
+        "stari_h": 29.8,
+        "views": 265,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -126,15 +96,45 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme",
-        "streamer": "banksatkin",
+        "klip": "twitch_HandsomePlausibleTermiteVoteNay-Sxda2b6_eoNv3IBF",
+        "streamer": "payo",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2026-11-30T16:53:00+01:00",
+        "stari_h": 12.3,
+        "views": 169,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_HandsomePlausibleTermiteVoteNay-Sxda2b6_eoNv3IBF",
+        "streamer": "payo",
         "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-11-29T04:54:00+01:00",
-        "stari_h": 30.7,
-        "views": 132,
-        "likes": 1,
+        "due": "2026-11-30T16:53:00+01:00",
+        "stari_h": 12.3,
+        "views": 139,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_AgitatedResourcefulClipzMau5-KGsyZ3kuzMwMqzm7",
+        "streamer": "sashagrey",
+        "sit": "instagram",
+        "hot": false,
+        "live": false,
+        "due": "2026-11-29T23:24:00+01:00",
+        "stari_h": 29.8,
+        "views": 135,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -143,55 +143,28 @@
     "prumer": {
       "bananas": {
         "instagram": {
-          "n": 5,
-          "views": 73,
+          "n": 3,
+          "views": 129,
           "likes": 0
         },
         "twitter": {
-          "n": 5,
+          "n": 3,
           "views": 0,
           "likes": 0
         },
         "facebook": {
-          "n": 5,
-          "views": 100,
+          "n": 3,
+          "views": 245,
           "likes": 0
         },
         "tiktok": {
-          "n": 4,
+          "n": 2,
           "views": 0,
           "likes": 0
         },
         "threads": {
-          "n": 5,
-          "views": 2,
-          "likes": 0
-        }
-      },
-      "fanpage": {
-        "twitter": {
-          "n": 1,
+          "n": 3,
           "views": 0,
-          "likes": 0
-        },
-        "instagram": {
-          "n": 1,
-          "views": 123,
-          "likes": 0
-        },
-        "threads": {
-          "n": 1,
-          "views": 0,
-          "likes": 0
-        },
-        "tiktok": {
-          "n": 1,
-          "views": 0,
-          "likes": 0
-        },
-        "facebook": {
-          "n": 1,
-          "views": 268,
           "likes": 0
         }
       }
@@ -199,52 +172,36 @@
     "nejnovejsi": [
       {
         "znacka": "bananas",
+        "klip": "twitch_HandsomePlausibleTermiteVoteNay-Sxda2b6_eoNv3IBF",
+        "streamer": "payo",
+        "stari_h": 12.3,
+        "views": 309,
+        "views_za_h": 25
+      },
+      {
+        "znacka": "bananas",
         "klip": "youtube_P8L3PMYprAY_2584",
         "streamer": "terroriser",
-        "stari_h": 11.0,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 28.6,
+        "views": 415,
+        "views_za_h": 15
       },
       {
         "znacka": "bananas",
         "klip": "twitch_AgitatedResourcefulClipzMau5-KGsyZ3kuzMwMqzm7",
         "streamer": "sashagrey",
-        "stari_h": 12.2,
-        "views": 0,
-        "views_za_h": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme",
-        "streamer": "banksatkin",
-        "stari_h": 30.7,
-        "views": 362,
-        "views_za_h": 12
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n",
-        "streamer": "banksatkin",
-        "stari_h": 34.6,
-        "views": 417,
-        "views_za_h": 12
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_InterestingArbitraryTrayCeilingCat-3QfGX42WbJRVW0Ct",
-        "streamer": "banksatkin",
-        "stari_h": 42.5,
-        "views": 99,
-        "views_za_h": 2
+        "stari_h": 29.8,
+        "views": 400,
+        "views_za_h": 13
       }
     ],
     "chybi_klice": 0,
     "chyby": [],
-    "postu_celkem": 29,
+    "postu_celkem": 14,
     "nenalezeno": 0
   },
   "netlify": {
-    "gb_mesic": 6.4,
+    "gb_mesic": 0.0,
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
@@ -254,14 +211,14 @@
   "alerty": [
     {
       "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 427 min (limit 150 min)"
+      "text": "denne-klipy: poslední úspěšný běh před 765 min (limit 150 min)"
     }
   ],
   "denni_odeslano": "2026-11-30",
   "alerty_stav": {
     "denne_stary": {
       "od": "2026-11-27T18:38:29.727797+01:00",
-      "poslano": "2026-11-30T11:33:16+01:00"
+      "poslano": "2026-12-01T05:11:29+01:00"
     }
   },
   "podpis": "denne_stary"

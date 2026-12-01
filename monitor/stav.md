@@ -1,29 +1,28 @@
-# Monitor GTA6 klipy – 30.11. 11:33 (Praha)
+# Monitor GTA6 klipy – 01.12. 05:11 (Praha)
 
 ## Problémy
-- denne-klipy: poslední úspěšný běh před 427 min (limit 150 min)
+- denne-klipy: poslední úspěšný běh před 765 min (limit 150 min)
 
 ## Běhy (3 h)
 - denne-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - live-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - long-form: ✔ 0  ✖ 0  ⊘ 0  běží 0
-- denne: poslední úspěch před 427 min; live hlídač NEBĚŽÍ
+- denne: poslední úspěch před 765 min; live hlídač NEBĚŽÍ
 
-## Publikace (okno 29.11. 12:00 – 30.11. 12:00)
-- bananas: 2/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 30.11. 00:36, další –
+## Publikace (okno 30.11. 12:00 – 01.12. 12:00)
+- bananas: 1/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 30.11. 16:53, další –
 - fanpage: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 28.11. 16:51, další –
 
 ## Výkon (Buffer, 48 h)
-- změřeno 29 z 29 postů
+- změřeno 14 z 14 postů
 - top 5:
-  - 271 zhl. · banksatkin · facebook · bananas · 34.6 h · twitch_FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n
-  - 268 zhl. · ludwig · facebook · fanpage · 42.7 h · twitch_RepleteTransparentBillPupper-Rxnnc1lw8SFVxZds
-  - 229 zhl. · banksatkin · facebook · bananas · 30.7 h · twitch_StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme
-  - 140 zhl. · banksatkin · instagram · bananas · 34.6 h · twitch_FaithfulRefinedAnteaterCurseLit-mlE3hLPIconBXi6n
-  - 132 zhl. · banksatkin · instagram · bananas · 30.7 h · twitch_StupidCooperativeLatteLitFam-tAJFklqhd6dVkqme
-- průměr bananas: facebook 100 (5), instagram 73 (5), threads 2 (5), tiktok 0 (4), twitter 0 (5)
-- průměr fanpage: facebook 268 (1), instagram 123 (1), threads 0 (1), tiktok 0 (1), twitter 0 (1)
-- nejnovější (zhl./h): terroriser 0/h (11.0 h), sashagrey 0/h (12.2 h), banksatkin 12/h (30.7 h), banksatkin 12/h (34.6 h), banksatkin 2/h (42.5 h)
+  - 301 zhl. · terroriser · facebook · bananas · 28.6 h · youtube_P8L3PMYprAY_2584
+  - 265 zhl. · sashagrey · facebook · bananas · 29.8 h · twitch_AgitatedResourcefulClipzMau5-KGsyZ3kuzMwMqzm7
+  - 169 zhl. · payo · facebook · bananas · 12.3 h · twitch_HandsomePlausibleTermiteVoteNay-Sxda2b6_eoNv3IBF
+  - 139 zhl. · payo · instagram · bananas · 12.3 h · twitch_HandsomePlausibleTermiteVoteNay-Sxda2b6_eoNv3IBF
+  - 135 zhl. · sashagrey · instagram · bananas · 29.8 h · twitch_AgitatedResourcefulClipzMau5-KGsyZ3kuzMwMqzm7
+- průměr bananas: facebook 245 (3), instagram 129 (3), threads 0 (3), tiktok 0 (2), twitter 0 (3)
+- nejnovější (zhl./h): payo 25/h (12.3 h), terroriser 15/h (28.6 h), sashagrey 13/h (29.8 h)
 
 ## Netlify
-- deploye 24 h: 6; měsíc 6.4 GB (soft 85, hard 100, rozpočet 100)
+- deploye 24 h: 6; měsíc 0.0 GB (soft 85, hard 100, rozpočet 100)
