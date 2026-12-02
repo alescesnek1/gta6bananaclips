@@ -66444,13 +66444,91 @@
     "channel": "aryssa614",
     "platform": "twitch",
     "title": "🍎😂 WHEN YOU CATCH THE NEIGHBOR YOU HATE LACKING 💀",
-    "views": 1641,
+    "views": 9164,
     "created": 1795979221,
     "category": "Grand Theft Auto VI",
     "video_id": "2944398883",
     "vod_offset": 11158,
     "cluster": 1,
-    "added": 1796107181
+    "added": 1796188664,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/aryssa614/20261129_twitch_FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP/source.mp4",
+    "peak": 24.0,
+    "cut": [
+      16.97,
+      28.17
+    ],
+    "dur": 35.3,
+    "tags": [
+      "funny",
+      "rage",
+      "wow"
+    ],
+    "tag_scores": {
+      "funny": 1.0,
+      "glitch": 0.0,
+      "chase": 0.2,
+      "crash": 0.0,
+      "rage": 1.0,
+      "first-reaction": 0.0,
+      "wow": 0.86,
+      "_loud": 1.6,
+      "_motion": 22.6
+    },
+    "quote": "with an apple F*** her Hell yeah, oh my god,",
+    "rendered": [
+      "fanpage"
+    ],
+    "cats": {
+      "funny": 1.0,
+      "rage": 0.7,
+      "fail": 0.0,
+      "physics": 0.0,
+      "glitch": 0.0,
+      "chase": 0.25,
+      "crash": 0.0,
+      "stunt": 0.25,
+      "escape": 0.25,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.35
+    },
+    "primary": "funny",
+    "proven": [],
+    "evidence": {
+      "funny": [
+        "text"
+      ],
+      "rage": [
+        "text"
+      ],
+      "chase": [
+        "motion"
+      ],
+      "stunt": [
+        "motion"
+      ],
+      "escape": [
+        "motion"
+      ],
+      "wow": [
+        "text"
+      ]
+    },
+    "fun": 0.53,
+    "signals": {
+      "siren": 0.0,
+      "impact": 19.2,
+      "loud": 1.5,
+      "motion": 18.2,
+      "sustained": 0.71,
+      "spike": 2.2,
+      "laugh": 0,
+      "static": 0.07,
+      "letterbox": 0.0,
+      "luma": 75.7,
+      "dark": 0.0
+    }
   },
   "twitch_FuriousLazyMilk4Head--31EAU-xirYSJWx9": {
     "id": "twitch_FuriousLazyMilk4Head--31EAU-xirYSJWx9",
@@ -66860,13 +66938,86 @@
     "channel": "ohnepixel",
     "platform": "twitch",
     "title": "ohnePixel zap",
-    "views": 8865,
+    "views": 16737,
     "created": 1796048142,
     "category": "Grand Theft Auto VI",
     "video_id": "2945234870",
     "vod_offset": 1901,
     "cluster": 1,
-    "added": 1796107181
+    "added": 1796188065,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/ohnepixel/20261130_twitch_WildDeliciousStarVoteNay-wqeCzYPrB53PbXMg/source.mp4",
+    "peak": 20.25,
+    "cut": [
+      8.47,
+      23.97
+    ],
+    "dur": 29.14,
+    "tags": [
+      "wow"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 0.0,
+      "crash": 0.0,
+      "rage": 0.15,
+      "first-reaction": 0.0,
+      "wow": 0.41,
+      "_loud": 5.5,
+      "_motion": 2.8
+    },
+    "quote": "What the hell?",
+    "rendered": [
+      "bananas"
+    ],
+    "cats": {
+      "funny": 0.25,
+      "rage": 0.25,
+      "fail": 0.25,
+      "physics": 0.0,
+      "glitch": 0.0,
+      "chase": 0.0,
+      "crash": 0.0,
+      "stunt": 0.0,
+      "escape": 0.0,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.6
+    },
+    "primary": "wow",
+    "proven": [
+      "wow"
+    ],
+    "evidence": {
+      "funny": [
+        "loud"
+      ],
+      "rage": [
+        "loud"
+      ],
+      "fail": [
+        "loud"
+      ],
+      "wow": [
+        "loud",
+        "text"
+      ]
+    },
+    "fun": 0.0,
+    "signals": {
+      "siren": 0.0,
+      "impact": 21.3,
+      "loud": 6.6,
+      "motion": 2.3,
+      "sustained": 0.0,
+      "spike": 2.4,
+      "laugh": 0,
+      "static": 0.66,
+      "letterbox": 0.0,
+      "luma": 22.5,
+      "dark": 0.0
+    }
   },
   "youtube_uEfHp6FhKk4_123": {
     "id": "youtube_uEfHp6FhKk4_123",
@@ -67230,5 +67381,1160 @@
     "src_mb": 12.2,
     "source": "https://6b0de2228dd4f2699588fc12--gta6bananaclips-media.netlify.app/yt/youtube_uEfHp6FhKk4_63_16x9.mp4",
     "yt_url": "https://www.youtube.com/watch?v=uEfHp6FhKk4"
+  },
+  "twitch_AbnegateScrumptiousTortoiseCorgiDerp-K5J_UXnQ7ZaSxhm_": {
+    "id": "twitch_AbnegateScrumptiousTortoiseCorgiDerp-K5J_UXnQ7ZaSxhm_",
+    "url": "https://www.twitch.tv/ahmpy/clip/AbnegateScrumptiousTortoiseCorgiDerp-K5J_UXnQ7ZaSxhm_",
+    "channel": "ahmpy",
+    "platform": "twitch",
+    "title": "Mages are BiS",
+    "views": 775,
+    "created": 1796060456,
+    "category": "World of Warcraft",
+    "video_id": "2945089153",
+    "vod_offset": 36463,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_AffluentFamousPuppyVoHiYo-PXDrib_LcagVmLnx": {
+    "id": "twitch_AffluentFamousPuppyVoHiYo-PXDrib_LcagVmLnx",
+    "url": "https://www.twitch.tv/parkenharbor/clip/AffluentFamousPuppyVoHiYo-PXDrib_LcagVmLnx",
+    "channel": "parkenharbor",
+    "platform": "twitch",
+    "title": "mission went well",
+    "views": 1689,
+    "created": 1796021272,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2944748050",
+    "vod_offset": 30180,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_AgreeableBlushingKangarooPeteZaroll-LRS7IXQIHP646py8": {
+    "id": "twitch_AgreeableBlushingKangarooPeteZaroll-LRS7IXQIHP646py8",
+    "url": "https://www.twitch.tv/realkatieb/clip/AgreeableBlushingKangarooPeteZaroll-LRS7IXQIHP646py8",
+    "channel": "realkatieb",
+    "platform": "twitch",
+    "title": "schlatt LMAOO",
+    "views": 629,
+    "created": 1796076914,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945569625",
+    "vod_offset": 4242,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_AmorphousTangibleTrollBudBlast-FO-JJn51VR3D6LAF": {
+    "id": "twitch_AmorphousTangibleTrollBudBlast-FO-JJn51VR3D6LAF",
+    "url": "https://www.twitch.tv/jlcs2/clip/AmorphousTangibleTrollBudBlast-FO-JJn51VR3D6LAF",
+    "channel": "jlcs2",
+    "platform": "twitch",
+    "title": "j-AWPer",
+    "views": 1132,
+    "created": 1796071179,
+    "category": "Counter-Strike",
+    "video_id": "2945374325",
+    "vod_offset": 12381,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_BigManlyPterodactylHeyGuys-pIOLkQFrYhoWP2D6": {
+    "id": "twitch_BigManlyPterodactylHeyGuys-pIOLkQFrYhoWP2D6",
+    "url": "https://www.twitch.tv/pgl_cs2/clip/BigManlyPterodactylHeyGuys-pIOLkQFrYhoWP2D6",
+    "channel": "pgl_cs2",
+    "platform": "twitch",
+    "title": "poiii dismantles another B play with an ace",
+    "views": 941,
+    "created": 1796045878,
+    "category": "Counter-Strike",
+    "video_id": "2945043566",
+    "vod_offset": 29188,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_BusyTubularGiraffeVoteYea-038PjE8kJBhX1VTH": {
+    "id": "twitch_BusyTubularGiraffeVoteYea-038PjE8kJBhX1VTH",
+    "url": "https://www.twitch.tv/burn/clip/BusyTubularGiraffeVoteYea-038PjE8kJBhX1VTH",
+    "channel": "burn",
+    "platform": "twitch",
+    "title": "Burn when he's not streaming",
+    "views": 632,
+    "created": 1796080190,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945582385",
+    "vod_offset": 6458,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_CautiousFunHeronVoHiYo-UnUlQ3Hu3d8J6PMI": {
+    "id": "twitch_CautiousFunHeronVoHiYo-UnUlQ3Hu3d8J6PMI",
+    "url": "https://www.twitch.tv/giantbomb/clip/CautiousFunHeronVoHiYo-UnUlQ3Hu3d8J6PMI",
+    "channel": "giantbomb",
+    "platform": "twitch",
+    "title": "not for you",
+    "views": 637,
+    "created": 1796136324,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2946153129",
+    "vod_offset": 2745,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_CloudyBumblingClintmullinsSwiftRage-NcjjZTohemXOa4bx": {
+    "id": "twitch_CloudyBumblingClintmullinsSwiftRage-NcjjZTohemXOa4bx",
+    "url": "https://www.twitch.tv/kruzadar/clip/CloudyBumblingClintmullinsSwiftRage-NcjjZTohemXOa4bx",
+    "channel": "kruzadar",
+    "platform": "twitch",
+    "title": "just a push",
+    "views": 785,
+    "created": 1795996672,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2944781235",
+    "vod_offset": 2905,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_CogentLuckyMelonYouWHY-Yj8y0TBCA7oGjj2N": {
+    "id": "twitch_CogentLuckyMelonYouWHY-Yj8y0TBCA7oGjj2N",
+    "url": "https://www.twitch.tv/stormfall33/clip/CogentLuckyMelonYouWHY-Yj8y0TBCA7oGjj2N",
+    "channel": "stormfall33",
+    "platform": "twitch",
+    "title": "Bonk!",
+    "views": 622,
+    "created": 1795995080,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2944577068",
+    "vod_offset": 15468,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_ConfidentBlindingLatteBloodTrail-3BalNqlGalrGf77S": {
+    "id": "twitch_ConfidentBlindingLatteBloodTrail-3BalNqlGalrGf77S",
+    "url": "https://www.twitch.tv/captainsparklez/clip/ConfidentBlindingLatteBloodTrail-3BalNqlGalrGf77S",
+    "channel": "captainsparklez",
+    "platform": "twitch",
+    "title": "balls",
+    "views": 711,
+    "created": 1795998029,
+    "category": "Minecraft",
+    "video_id": "2944728677",
+    "vod_offset": 8358,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_CorrectSullenFoxShadyLulu-xtyeuqtUa10BOQMC": {
+    "id": "twitch_CorrectSullenFoxShadyLulu-xtyeuqtUa10BOQMC",
+    "url": "https://www.twitch.tv/banksatkin/clip/CorrectSullenFoxShadyLulu-xtyeuqtUa10BOQMC",
+    "channel": "banksatkin",
+    "platform": "twitch",
+    "title": "NPC Plane Crash in GTA6",
+    "views": 660,
+    "created": 1796062169,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945371399",
+    "vod_offset": 3736,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_CredulousDepressedRavenNinjaGrumpy-NuLlO1hKLTdxIyWf": {
+    "id": "twitch_CredulousDepressedRavenNinjaGrumpy-NuLlO1hKLTdxIyWf",
+    "url": "https://www.twitch.tv/badgalshay/clip/CredulousDepressedRavenNinjaGrumpy-NuLlO1hKLTdxIyWf",
+    "channel": "badgalshay",
+    "platform": "twitch",
+    "title": "GG DRIVER LMFAO",
+    "views": 679,
+    "created": 1795931045,
+    "category": "Grand Theft Auto VI",
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_CuriousAcceptableChickpeaDoggo-gJaQA3n2VcpotZLt": {
+    "id": "twitch_CuriousAcceptableChickpeaDoggo-gJaQA3n2VcpotZLt",
+    "url": "https://www.twitch.tv/charlyne/clip/CuriousAcceptableChickpeaDoggo-gJaQA3n2VcpotZLt",
+    "channel": "charlyne",
+    "platform": "twitch",
+    "title": "♾️ [NA PVP] - Hello ^^ I am sick be kind ! (Use my RestedXP link !guide) #ad",
+    "views": 784,
+    "created": 1796061186,
+    "category": "World of Warcraft",
+    "video_id": "2945251583",
+    "vod_offset": 13515,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_DaintyCrowdedSushiPogChamp-9YcGwaN-pOIBme7F": {
+    "id": "twitch_DaintyCrowdedSushiPogChamp-9YcGwaN-pOIBme7F",
+    "url": "https://www.twitch.tv/roflgator/clip/DaintyCrowdedSushiPogChamp-9YcGwaN-pOIBme7F",
+    "channel": "roflgator",
+    "platform": "twitch",
+    "title": "Final Destination comes to Los Santos",
+    "views": 1626,
+    "created": 1796112108,
+    "category": "Grand Theft Auto V",
+    "video_id": "2945858519",
+    "vod_offset": 17841,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_DarkDirtyDonkey4Head-G60m8Ncq4sL2hOhU": {
+    "id": "twitch_DarkDirtyDonkey4Head-G60m8Ncq4sL2hOhU",
+    "url": "https://www.twitch.tv/swifty/clip/DarkDirtyDonkey4Head-G60m8Ncq4sL2hOhU",
+    "channel": "swifty",
+    "platform": "twitch",
+    "title": "Swifty - 🦃Happy Thanksgiving🦃 Warrior PVP ⚔️ 35% off all 🎁 Gift Subs🎁",
+    "views": 614,
+    "created": 1795991291,
+    "category": "World of Warcraft",
+    "video_id": "2944737732",
+    "vod_offset": 1034,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_DeterminedSucculentCatSSSsss-ewlGEAxSZRTPwp8q": {
+    "id": "twitch_DeterminedSucculentCatSSSsss-ewlGEAxSZRTPwp8q",
+    "url": "https://www.twitch.tv/charlyne/clip/DeterminedSucculentCatSSSsss-ewlGEAxSZRTPwp8q",
+    "channel": "charlyne",
+    "platform": "twitch",
+    "title": "I'm gonna miss you so much guys",
+    "views": 1290,
+    "created": 1796065691,
+    "category": "World of Warcraft",
+    "video_id": "2945251583",
+    "vod_offset": 11228,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_EmpathicResourcefulPuddingNerfBlueBlaster-i35Zcf4CHA1e-W0Q": {
+    "id": "twitch_EmpathicResourcefulPuddingNerfBlueBlaster-i35Zcf4CHA1e-W0Q",
+    "url": "https://www.twitch.tv/chloeyummyyy/clip/EmpathicResourcefulPuddingNerfBlueBlaster-i35Zcf4CHA1e-W0Q",
+    "channel": "chloeyummyyy",
+    "platform": "twitch",
+    "title": "Chloe's Lovely Little Pajama Outfit Check for this new GTA Session",
+    "views": 717,
+    "created": 1796017718,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945048882",
+    "vod_offset": 143,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_EndearingBenevolentKiwiDansGame-uSfYtK932TAZuclh": {
+    "id": "twitch_EndearingBenevolentKiwiDansGame-uSfYtK932TAZuclh",
+    "url": "https://www.twitch.tv/luckychamu/clip/EndearingBenevolentKiwiDansGame-uSfYtK932TAZuclh",
+    "channel": "luckychamu",
+    "platform": "twitch",
+    "title": "I probably won't be playing COD ever again",
+    "views": 645,
+    "created": 1795939915,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2943662845",
+    "vod_offset": 12231,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_EnthusiasticMiniatureAntSpicyBoy-Vb4cRUgHvzrtxdDB": {
+    "id": "twitch_EnthusiasticMiniatureAntSpicyBoy-Vb4cRUgHvzrtxdDB",
+    "url": "https://www.twitch.tv/nixstah/clip/EnthusiasticMiniatureAntSpicyBoy-Vb4cRUgHvzrtxdDB",
+    "channel": "nixstah",
+    "platform": "twitch",
+    "title": "Nothing to see here, everybody",
+    "views": 941,
+    "created": 1795960799,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2944139357",
+    "vod_offset": 2118,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_EnticingRenownedStarlingUncleNox-QlFQEi4l2aEV7m2n": {
+    "id": "twitch_EnticingRenownedStarlingUncleNox-QlFQEi4l2aEV7m2n",
+    "url": "https://www.twitch.tv/grian/clip/EnticingRenownedStarlingUncleNox-QlFQEi4l2aEV7m2n",
+    "channel": "grian",
+    "platform": "twitch",
+    "title": "We got the most Tom and Jerry scream I've heard",
+    "views": 1616,
+    "created": 1796005223,
+    "category": "Minecraft",
+    "video_id": "2944738655",
+    "vod_offset": 846,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_EsteemedSolidShallotWTRuck-GDvzgs-S8UKJYe2C": {
+    "id": "twitch_EsteemedSolidShallotWTRuck-GDvzgs-S8UKJYe2C",
+    "url": "https://www.twitch.tv/cohhcarnage/clip/EsteemedSolidShallotWTRuck-GDvzgs-S8UKJYe2C",
+    "channel": "cohhcarnage",
+    "platform": "twitch",
+    "title": "Cohh witnesses the most Florida Man moment in GTA 6",
+    "views": 6318,
+    "created": 1796141015,
+    "category": "Grand Theft Auto VI",
+    "added": 1796190004
+  },
+  "twitch_GeniusCourageousVelociraptorHotPokket-FbG0-a98xz-wB6IO": {
+    "id": "twitch_GeniusCourageousVelociraptorHotPokket-FbG0-a98xz-wB6IO",
+    "url": "https://www.twitch.tv/sonii/clip/GeniusCourageousVelociraptorHotPokket-FbG0-a98xz-wB6IO",
+    "channel": "sonii",
+    "platform": "twitch",
+    "title": "2 MAGES",
+    "views": 722,
+    "created": 1796081620,
+    "category": "World of Warcraft",
+    "video_id": "2945506313",
+    "vod_offset": 13355,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_GoldenRoughFiddleheadsWutFace-0gBUdZMJ-V63PsB1": {
+    "id": "twitch_GoldenRoughFiddleheadsWutFace-0gBUdZMJ-V63PsB1",
+    "url": "https://www.twitch.tv/flowtives/clip/GoldenRoughFiddleheadsWutFace-0gBUdZMJ-V63PsB1",
+    "channel": "flowtives",
+    "platform": "twitch",
+    "title": "toan kill",
+    "views": 630,
+    "created": 1796020404,
+    "category": "Minecraft",
+    "video_id": "2945012739",
+    "vod_offset": 7547,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9": {
+    "id": "twitch_GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+    "url": "https://www.twitch.tv/nickeh30/clip/GrossEnchantingSparrowAllenHuhu-QyNuVscXEuS6bJl9",
+    "channel": "nickeh30",
+    "platform": "twitch",
+    "title": "PSYCHO NICK",
+    "views": 1455,
+    "created": 1796068687,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945368698",
+    "vod_offset": 10356,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_GrotesqueGenerousClamJebaited-Wzt7VpTnfA-v_Wjm": {
+    "id": "twitch_GrotesqueGenerousClamJebaited-Wzt7VpTnfA-v_Wjm",
+    "url": "https://www.twitch.tv/missmikkaa/clip/GrotesqueGenerousClamJebaited-Wzt7VpTnfA-v_Wjm",
+    "channel": "missmikkaa",
+    "platform": "twitch",
+    "title": "Gravity fought back",
+    "views": 1020,
+    "created": 1796077271,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945260842",
+    "vod_offset": 28521,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_GrotesqueResourcefulCheeseStoneLightning-uc71RIZi3XpbzZ1J": {
+    "id": "twitch_GrotesqueResourcefulCheeseStoneLightning-uc71RIZi3XpbzZ1J",
+    "url": "https://www.twitch.tv/chiblee/clip/GrotesqueResourcefulCheeseStoneLightning-uc71RIZi3XpbzZ1J",
+    "channel": "chiblee",
+    "platform": "twitch",
+    "title": "HEYQTYEAH",
+    "views": 632,
+    "created": 1796007402,
+    "category": "Counter-Strike",
+    "video_id": "2944683018",
+    "vod_offset": 20858,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_HappyEmpathicMarrowSwiftRage-LER3oh4ElSk-m9cN": {
+    "id": "twitch_HappyEmpathicMarrowSwiftRage-LER3oh4ElSk-m9cN",
+    "url": "https://www.twitch.tv/hydramist/clip/HappyEmpathicMarrowSwiftRage-LER3oh4ElSk-m9cN",
+    "channel": "hydramist",
+    "platform": "twitch",
+    "title": "🔮Shadowy BOi World PvP🔮 !talents🔥!GuildPortal !Guide | !AMD BLACK FRIDAY",
+    "views": 653,
+    "created": 1795984352,
+    "category": "World of Warcraft",
+    "video_id": "2944405011",
+    "vod_offset": 16036,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_HardTawdryPterodactylOSkomodo-OgFNry8janT_6idU": {
+    "id": "twitch_HardTawdryPterodactylOSkomodo-OgFNry8janT_6idU",
+    "url": "https://www.twitch.tv/kyedae/clip/HardTawdryPterodactylOSkomodo-OgFNry8janT_6idU",
+    "channel": "kyedae",
+    "platform": "twitch",
+    "title": "where tf r u lookin lmao",
+    "views": 739,
+    "created": 1796004830,
+    "category": "VALORANT",
+    "video_id": "2944658484",
+    "vod_offset": 20070,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_HorribleDistinctHornetTBTacoRight-f90zqyij-oDywjnK": {
+    "id": "twitch_HorribleDistinctHornetTBTacoRight-f90zqyij-oDywjnK",
+    "url": "https://www.twitch.tv/happyhappygal/clip/HorribleDistinctHornetTBTacoRight-f90zqyij-oDywjnK",
+    "channel": "happyhappygal",
+    "platform": "twitch",
+    "title": "Happys first game on btw :D",
+    "views": 903,
+    "created": 1796101228,
+    "category": "Fortnite",
+    "video_id": "2945669724",
+    "vod_offset": 3022,
+    "cluster": 2,
+    "added": 1796190004
+  },
+  "twitch_ImpossibleAssiduousChickpeaLitty-Mbwj8_J4c6yYNDvx": {
+    "id": "twitch_ImpossibleAssiduousChickpeaLitty-Mbwj8_J4c6yYNDvx",
+    "url": "https://www.twitch.tv/symfuhny/clip/ImpossibleAssiduousChickpeaLitty-Mbwj8_J4c6yYNDvx",
+    "channel": "symfuhny",
+    "platform": "twitch",
+    "title": "WWWWW",
+    "views": 717,
+    "created": 1796133218,
+    "category": "ROB RUN",
+    "video_id": "2946064325",
+    "vod_offset": 10610,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_InexpensiveAlluringWebChefFrank-LdC22UryYV712Jic": {
+    "id": "twitch_InexpensiveAlluringWebChefFrank-LdC22UryYV712Jic",
+    "url": "https://www.twitch.tv/nickeh30/clip/InexpensiveAlluringWebChefFrank-LdC22UryYV712Jic",
+    "channel": "nickeh30",
+    "platform": "twitch",
+    "title": "NickEh30 got the Breakup + Failed Penthouse Ending",
+    "views": 1184,
+    "created": 1796007356,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2944332558",
+    "vod_offset": 36193,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_InnocentSwissHedgehogCharlietheUnicorn-CQr3_XYIuQLEYy91": {
+    "id": "twitch_InnocentSwissHedgehogCharlietheUnicorn-CQr3_XYIuQLEYy91",
+    "url": "https://www.twitch.tv/aryssa614/clip/InnocentSwissHedgehogCharlietheUnicorn-CQr3_XYIuQLEYy91",
+    "channel": "aryssa614",
+    "platform": "twitch",
+    "title": "🛩️💥☠️ IS THIS PILOT EVEN CERTIFIED 😂",
+    "views": 2713,
+    "created": 1795979846,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2944398883",
+    "vod_offset": 11840,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_LitigiousMoldyHamKappaPride-6z2Y3GioCPyNfWcA": {
+    "id": "twitch_LitigiousMoldyHamKappaPride-6z2Y3GioCPyNfWcA",
+    "url": "https://www.twitch.tv/psherotv/clip/LitigiousMoldyHamKappaPride-6z2Y3GioCPyNfWcA",
+    "channel": "psherotv",
+    "platform": "twitch",
+    "title": "I mean that's just an IQ check, man",
+    "views": 830,
+    "created": 1796059514,
+    "category": "World of Warcraft",
+    "video_id": "2945063393",
+    "vod_offset": 11851,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_LuckySaltyPuppyDancingBanana-U-Aj5WPWs_KxbLah": {
+    "id": "twitch_LuckySaltyPuppyDancingBanana-U-Aj5WPWs_KxbLah",
+    "url": "https://www.twitch.tv/realkatieb/clip/LuckySaltyPuppyDancingBanana-U-Aj5WPWs_KxbLah",
+    "channel": "realkatieb",
+    "platform": "twitch",
+    "title": "LMAO",
+    "views": 1167,
+    "created": 1796076659,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945569625",
+    "vod_offset": 3994,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS": {
+    "id": "twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS",
+    "url": "https://www.twitch.tv/swagg/clip/MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS",
+    "channel": "swagg",
+    "platform": "twitch",
+    "title": "dont drive slow",
+    "views": 1651,
+    "created": 1796075148,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945468838",
+    "vod_offset": 9552,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_ObliviousLazyNightingalePipeHype-X7-ayYpObm9vpfVh": {
+    "id": "twitch_ObliviousLazyNightingalePipeHype-X7-ayYpObm9vpfVh",
+    "url": "https://www.twitch.tv/ramez05/clip/ObliviousLazyNightingalePipeHype-X7-ayYpObm9vpfVh",
+    "channel": "ramez05",
+    "platform": "twitch",
+    "title": "GTA FIGHT CLUB!",
+    "views": 1489,
+    "created": 1796015422,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2944885105",
+    "vod_offset": 10580,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_ObliviousSaltyJackalBibleThump-iKZU5bL5RlWGkw44": {
+    "id": "twitch_ObliviousSaltyJackalBibleThump-iKZU5bL5RlWGkw44",
+    "url": "https://www.twitch.tv/behzinga/clip/ObliviousSaltyJackalBibleThump-iKZU5bL5RlWGkw44",
+    "channel": "behzinga",
+    "platform": "twitch",
+    "title": "🔥 GTA VI IS HERE 🔥 CHAPTER 4 - 77% 🔥 BEHZINGA FROM THE SIDEMEN BTW 🔥 GAMER OF THE YEAR RIGHT HERE 🔥",
+    "views": 625,
+    "created": 1796081075,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945385656",
+    "vod_offset": 21478,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_PreciousPreciousZucchiniYouWHY-jMyVlD-_N2D8U2ea": {
+    "id": "twitch_PreciousPreciousZucchiniYouWHY-jMyVlD-_N2D8U2ea",
+    "url": "https://www.twitch.tv/grian/clip/PreciousPreciousZucchiniYouWHY-jMyVlD-_N2D8U2ea",
+    "channel": "grian",
+    "platform": "twitch",
+    "title": "50 gifted, the dabbing German",
+    "views": 866,
+    "created": 1796005197,
+    "category": "Minecraft",
+    "video_id": "2944738655",
+    "vod_offset": 9332,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_RealFurtiveBibimbapPartyTime-XnaMWUK59AQcYDql": {
+    "id": "twitch_RealFurtiveBibimbapPartyTime-XnaMWUK59AQcYDql",
+    "url": "https://www.twitch.tv/minhee929/clip/RealFurtiveBibimbapPartyTime-XnaMWUK59AQcYDql",
+    "channel": "minhee929",
+    "platform": "twitch",
+    "title": "Climb Mode ON♥Taking Back My MMR♥Chinese & English with subtitles♥ Support 5800mmr ♥Female♥",
+    "views": 1450,
+    "created": 1796019339,
+    "category": "Dota 2",
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_ResourcefulBashfulRadicchioPipeHype-x6L9ev4qBv-7dz6e": {
+    "id": "twitch_ResourcefulBashfulRadicchioPipeHype-x6L9ev4qBv-7dz6e",
+    "url": "https://www.twitch.tv/squeex/clip/ResourcefulBashfulRadicchioPipeHype-x6L9ev4qBv-7dz6e",
+    "channel": "squeex",
+    "platform": "twitch",
+    "title": "EEK",
+    "views": 681,
+    "created": 1796078575,
+    "category": "Minecraft",
+    "video_id": "2945514581",
+    "vod_offset": 9808,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_RudePunchyTarsierWutFace-RsJC6-CcaLmizq0-": {
+    "id": "twitch_RudePunchyTarsierWutFace-RsJC6-CcaLmizq0-",
+    "url": "https://www.twitch.tv/chiblee/clip/RudePunchyTarsierWutFace-RsJC6-CcaLmizq0-",
+    "channel": "chiblee",
+    "platform": "twitch",
+    "title": "watch out...",
+    "views": 651,
+    "created": 1796105693,
+    "category": "Counter-Strike",
+    "video_id": "2945542597",
+    "vod_offset": 26087,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_SecretiveInventiveSwallowDBstyle-zAUb-uRCWJZCkvPd": {
+    "id": "twitch_SecretiveInventiveSwallowDBstyle-zAUb-uRCWJZCkvPd",
+    "url": "https://www.twitch.tv/kungentv/clip/SecretiveInventiveSwallowDBstyle-zAUb-uRCWJZCkvPd",
+    "channel": "kungentv",
+    "platform": "twitch",
+    "title": "Skullflame!",
+    "views": 649,
+    "created": 1795951915,
+    "category": "World of Warcraft",
+    "video_id": "2944177809",
+    "vod_offset": 4727,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_SneakyColdDuckPartyTime-77zyTTjO95e5eygT": {
+    "id": "twitch_SneakyColdDuckPartyTime-77zyTTjO95e5eygT",
+    "url": "https://www.twitch.tv/ahmpy/clip/SneakyColdDuckPartyTime-77zyTTjO95e5eygT",
+    "channel": "ahmpy",
+    "platform": "twitch",
+    "title": "Triple Multibox Setup",
+    "views": 975,
+    "created": 1796079104,
+    "category": "World of Warcraft",
+    "video_id": "2945089153",
+    "vod_offset": 20005,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_SneakySlickChoughSwiftRage-hn8XoytA6VHn5F39": {
+    "id": "twitch_SneakySlickChoughSwiftRage-hn8XoytA6VHn5F39",
+    "url": "https://www.twitch.tv/payo/clip/SneakySlickChoughSwiftRage-hn8XoytA6VHn5F39",
+    "channel": "payo",
+    "platform": "twitch",
+    "title": "Back to back insane crits",
+    "views": 898,
+    "created": 1796073079,
+    "category": "World of Warcraft",
+    "video_id": "2945526710",
+    "vod_offset": 3435,
+    "cluster": 2,
+    "added": 1796190004
+  },
+  "twitch_SoftSmellyGarlicNotLikeThis-krSLz8XEMd0zFVyt": {
+    "id": "twitch_SoftSmellyGarlicNotLikeThis-krSLz8XEMd0zFVyt",
+    "url": "https://www.twitch.tv/aryssa614/clip/SoftSmellyGarlicNotLikeThis-krSLz8XEMd0zFVyt",
+    "channel": "aryssa614",
+    "platform": "twitch",
+    "title": "🏆 #1ST PLACE REACTION 🎊🏁",
+    "views": 2309,
+    "created": 1795981258,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2944398883",
+    "vod_offset": 13278,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_SpookyAthleticBulgogiEleGiggle-VK0ES6hWY7mncXAK": {
+    "id": "twitch_SpookyAthleticBulgogiEleGiggle-VK0ES6hWY7mncXAK",
+    "url": "https://www.twitch.tv/chiblee/clip/SpookyAthleticBulgogiEleGiggle-VK0ES6hWY7mncXAK",
+    "channel": "chiblee",
+    "platform": "twitch",
+    "title": "chib's got jokes",
+    "views": 862,
+    "created": 1796114193,
+    "category": "Counter-Strike",
+    "video_id": "2945542597",
+    "vod_offset": 15259,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_StrongObliviousElephantThisIsSparta-ml-Dv3aG13OsvtDT": {
+    "id": "twitch_StrongObliviousElephantThisIsSparta-ml-Dv3aG13OsvtDT",
+    "url": "https://www.twitch.tv/yoon_froggy/clip/StrongObliviousElephantThisIsSparta-ml-Dv3aG13OsvtDT",
+    "channel": "yoon_froggy",
+    "platform": "twitch",
+    "title": "mental breakdown MONKA",
+    "views": 1077,
+    "created": 1796061159,
+    "category": "Grand Theft Auto VI",
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_StupidTsundereTitanCoolCat--zK6s4Cfh28Xuu1v": {
+    "id": "twitch_StupidTsundereTitanCoolCat--zK6s4Cfh28Xuu1v",
+    "url": "https://www.twitch.tv/epicvoyages/clip/StupidTsundereTitanCoolCat--zK6s4Cfh28Xuu1v",
+    "channel": "epicvoyages",
+    "platform": "twitch",
+    "title": "Is this thing on?",
+    "views": 1233,
+    "created": 1796128386,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2946040207",
+    "vod_offset": 9592,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_StylishHilariousBatteryPJSugar-qQROt3MenkBjpS69": {
+    "id": "twitch_StylishHilariousBatteryPJSugar-qQROt3MenkBjpS69",
+    "url": "https://www.twitch.tv/ozzyxy/clip/StylishHilariousBatteryPJSugar-qQROt3MenkBjpS69",
+    "channel": "ozzyxy",
+    "platform": "twitch",
+    "title": "HUGE DAMAGE",
+    "views": 702,
+    "created": 1795933042,
+    "category": "World of Warcraft",
+    "video_id": "2943760401",
+    "vod_offset": 25047,
+    "cluster": 2,
+    "added": 1796190004
+  },
+  "twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW": {
+    "id": "twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW",
+    "url": "https://www.twitch.tv/charlyne/clip/SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW",
+    "channel": "charlyne",
+    "platform": "twitch",
+    "title": "What is going on?",
+    "views": 4396,
+    "created": 1796065639,
+    "category": "World of Warcraft",
+    "video_id": "2945251583",
+    "vod_offset": 11154,
+    "cluster": 1,
+    "added": 1796188818,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/charlyne/20261130_twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW/source.mp4",
+    "peak": 17.25,
+    "cut": [
+      7.07,
+      20.27
+    ],
+    "dur": 26.69,
+    "tags": [
+      "rage",
+      "wow"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 0.0,
+      "crash": 0.0,
+      "rage": 0.82,
+      "first-reaction": 0.0,
+      "wow": 0.52,
+      "_loud": 7.6,
+      "_motion": 12.1
+    },
+    "quote": "But what in the F***?",
+    "rendered": [
+      "bananas"
+    ],
+    "cats": {
+      "funny": 0.25,
+      "rage": 0.6,
+      "fail": 0.25,
+      "physics": 0.25,
+      "glitch": 0.0,
+      "chase": 0.25,
+      "crash": 0.25,
+      "stunt": 0.6,
+      "escape": 0.25,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.6
+    },
+    "primary": "rage",
+    "proven": [
+      "rage",
+      "wow"
+    ],
+    "evidence": {
+      "funny": [
+        "loud"
+      ],
+      "rage": [
+        "loud",
+        "text"
+      ],
+      "fail": [
+        "impact",
+        "loud"
+      ],
+      "physics": [
+        "impact"
+      ],
+      "chase": [
+        "motion"
+      ],
+      "crash": [
+        "impact"
+      ],
+      "stunt": [
+        "impact",
+        "motion"
+      ],
+      "escape": [
+        "motion"
+      ],
+      "wow": [
+        "loud",
+        "text"
+      ]
+    },
+    "fun": 0.6,
+    "signals": {
+      "siren": 0.0,
+      "impact": 61.6,
+      "loud": 5.1,
+      "motion": 12.8,
+      "sustained": 0.53,
+      "spike": 1.4,
+      "laugh": 0,
+      "static": 0.17,
+      "letterbox": 0.0,
+      "luma": 102.3,
+      "dark": 0.0
+    }
+  },
+  "twitch_SuspiciousElatedPenguinPlanking-pJNaZm9CfHNqD3VF": {
+    "id": "twitch_SuspiciousElatedPenguinPlanking-pJNaZm9CfHNqD3VF",
+    "url": "https://www.twitch.tv/missmikkaa/clip/SuspiciousElatedPenguinPlanking-pJNaZm9CfHNqD3VF",
+    "channel": "missmikkaa",
+    "platform": "twitch",
+    "title": "Gravity did it",
+    "views": 1301,
+    "created": 1796076090,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945260842",
+    "vod_offset": 27316,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_SwissConcernedSandwichDeIlluminati-7q8L8L9CwWiFCqGV": {
+    "id": "twitch_SwissConcernedSandwichDeIlluminati-7q8L8L9CwWiFCqGV",
+    "url": "https://www.twitch.tv/payo/clip/SwissConcernedSandwichDeIlluminati-7q8L8L9CwWiFCqGV",
+    "channel": "payo",
+    "platform": "twitch",
+    "title": "BG berserker rampage oneshot",
+    "views": 1676,
+    "created": 1796071580,
+    "category": "World of Warcraft",
+    "video_id": "2945526710",
+    "vod_offset": 1938,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_TrustworthySuccessfulPlumberYouWHY-SxxM5FfUt0sK89uO": {
+    "id": "twitch_TrustworthySuccessfulPlumberYouWHY-SxxM5FfUt0sK89uO",
+    "url": "https://www.twitch.tv/banksatkin/clip/TrustworthySuccessfulPlumberYouWHY-SxxM5FfUt0sK89uO",
+    "channel": "banksatkin",
+    "platform": "twitch",
+    "title": "Bank Robbery GLITCH GTA6",
+    "views": 1005,
+    "created": 1796063744,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2945371399",
+    "vod_offset": 5287,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "twitch_WealthyColorfulCrowNotATK-LctJQ3T7h3HP6_q2": {
+    "id": "twitch_WealthyColorfulCrowNotATK-LctJQ3T7h3HP6_q2",
+    "url": "https://www.twitch.tv/braeden/clip/WealthyColorfulCrowNotATK-LctJQ3T7h3HP6_q2",
+    "channel": "braeden",
+    "platform": "twitch",
+    "title": "...",
+    "views": 780,
+    "created": 1795996929,
+    "category": "VALORANT",
+    "video_id": "2944776770",
+    "vod_offset": 3684,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_WealthyEncouragingPuppyWutFace-1ekQNJ56Z27Hjjf-": {
+    "id": "twitch_WealthyEncouragingPuppyWutFace-1ekQNJ56Z27Hjjf-",
+    "url": "https://www.twitch.tv/kreekcraft/clip/WealthyEncouragingPuppyWutFace-1ekQNJ56Z27Hjjf-",
+    "channel": "kreekcraft",
+    "platform": "twitch",
+    "title": "GTA 6 JUPITER INCIDENT (PART 2) - Clip 1",
+    "views": 824,
+    "created": 1796011589,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2944924498",
+    "vod_offset": 646,
+    "cluster": 1,
+    "added": 1796190005
+  },
+  "twitch_WiseCrowdedKathyHeyGuys-vIf088z-yS-k_B62": {
+    "id": "twitch_WiseCrowdedKathyHeyGuys-vIf088z-yS-k_B62",
+    "url": "https://www.twitch.tv/symfuhny/clip/WiseCrowdedKathyHeyGuys-vIf088z-yS-k_B62",
+    "channel": "symfuhny",
+    "platform": "twitch",
+    "title": "lololol",
+    "views": 794,
+    "created": 1796052763,
+    "category": "ROB RUN",
+    "video_id": "2945161599",
+    "vod_offset": 16177,
+    "cluster": 1,
+    "added": 1796190004
+  },
+  "youtube_whXWL5cEWbI_2143": {
+    "id": "youtube_whXWL5cEWbI_2143",
+    "url": "https://6b0edbfc60a3e175ab41c769--gta6bananaclips-media.netlify.app/yt/youtube_whXWL5cEWbI_2143_16x9.mp4",
+    "channel": "technogamerzofficial",
+    "platform": "youtube",
+    "title": "THE POLICE CAUGHT US! | GTA 6 GAMEPLAY #7",
+    "views": 3053431,
+    "created": 1796095822,
+    "category": "THE POLICE CAUGHT US! | GTA 6 GAMEPLAY #7 GTA 6 GTA ONLINE PC gta 6 gameplay gta vi hindi gameplay gta 6 funny moments gta 6 wins gta 6 lamborghini gta 6 stealing supercar gta 6 stunts gta 6 thug life grand theft auto vi gta vi online gta 6 gta 6 epic moments gta vi funny moments awesome gta 6 stunts best moments techno gamerz ujjwal",
+    "signal_score": 0.44,
+    "added": 1796190008,
+    "peak": 26.05,
+    "cut": [
+      0.0,
+      32.6
+    ],
+    "dur": 32.6,
+    "tags": [
+      "chase",
+      "first-reaction"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 1.0,
+      "crash": 0.0,
+      "rage": 0.0,
+      "first-reaction": 0.99,
+      "wow": 0.0,
+      "_loud": 1.5,
+      "_motion": 23.6
+    },
+    "quote": "",
+    "rendered": [
+      "fanpage"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 0.0,
+      "fail": 0.0,
+      "physics": 0.25,
+      "glitch": 0.25,
+      "chase": 0.95,
+      "crash": 0.25,
+      "stunt": 0.25,
+      "escape": 0.25,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.7,
+      "wow": 0.0
+    },
+    "primary": "chase",
+    "proven": [
+      "chase"
+    ],
+    "evidence": {
+      "physics": [
+        "motion-spike"
+      ],
+      "glitch": [
+        "motion-spike"
+      ],
+      "chase": [
+        "motion",
+        "text"
+      ],
+      "crash": [
+        "motion-spike"
+      ],
+      "stunt": [
+        "motion",
+        "motion-spike"
+      ],
+      "escape": [
+        "motion"
+      ],
+      "first-reaction": [
+        "text"
+      ]
+    },
+    "fun": 0.42,
+    "signals": {
+      "siren": 0.0,
+      "impact": 17.8,
+      "loud": 1.6,
+      "motion": 17.8,
+      "sustained": 0.62,
+      "spike": 6.1,
+      "laugh": 0,
+      "static": 0.03,
+      "letterbox": 0.03,
+      "luma": 42.4,
+      "dark": 0.0
+    },
+    "seg_from": 0.0,
+    "src_mb": 10.2,
+    "source": "https://6b0edbfc60a3e175ab41c769--gta6bananaclips-media.netlify.app/yt/youtube_whXWL5cEWbI_2143_16x9.mp4",
+    "yt_url": "https://www.youtube.com/watch?v=whXWL5cEWbI"
+  },
+  "youtube_whXWL5cEWbI_263": {
+    "id": "youtube_whXWL5cEWbI_263",
+    "url": "https://6b0edbfc60a3e175ab41c769--gta6bananaclips-media.netlify.app/yt/youtube_whXWL5cEWbI_263_16x9.mp4",
+    "channel": "technogamerzofficial",
+    "platform": "youtube",
+    "title": "THE POLICE CAUGHT US! | GTA 6 GAMEPLAY #7",
+    "views": 2575842,
+    "created": 1796095822,
+    "category": "THE POLICE CAUGHT US! | GTA 6 GAMEPLAY #7 GTA 6 GTA ONLINE PC gta 6 gameplay gta vi hindi gameplay gta 6 funny moments gta 6 wins gta 6 lamborghini gta 6 stealing supercar gta 6 stunts gta 6 thug life grand theft auto vi gta vi online gta 6 gta 6 epic moments gta vi funny moments awesome gta 6 stunts best moments techno gamerz ujjwal",
+    "signal_score": 1.0,
+    "added": 1796190008,
+    "peak": 22.95,
+    "cut": [
+      0.0,
+      35.72
+    ],
+    "dur": 35.72,
+    "tags": [
+      "chase",
+      "first-reaction"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 1.0,
+      "crash": 0.0,
+      "rage": 0.0,
+      "first-reaction": 0.99,
+      "wow": 0.0,
+      "_loud": 1.3,
+      "_motion": 26.3
+    },
+    "quote": "",
+    "rendered": [
+      "fanpage"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 0.0,
+      "fail": 0.0,
+      "physics": 0.0,
+      "glitch": 0.0,
+      "chase": 0.95,
+      "crash": 0.0,
+      "stunt": 0.25,
+      "escape": 0.25,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.7,
+      "wow": 0.0
+    },
+    "primary": "chase",
+    "proven": [
+      "chase"
+    ],
+    "evidence": {
+      "chase": [
+        "motion",
+        "text"
+      ],
+      "stunt": [
+        "motion"
+      ],
+      "escape": [
+        "motion"
+      ],
+      "first-reaction": [
+        "text"
+      ]
+    },
+    "fun": 0.41,
+    "signals": {
+      "siren": 0.0,
+      "impact": 16.5,
+      "loud": 1.3,
+      "motion": 20.4,
+      "sustained": 0.67,
+      "spike": 2.9,
+      "laugh": 0,
+      "static": 0.02,
+      "letterbox": 0.0,
+      "luma": 76.1,
+      "dark": 0.0
+    },
+    "seg_from": 0.0,
+    "src_mb": 12.4,
+    "source": "https://6b0edbfc60a3e175ab41c769--gta6bananaclips-media.netlify.app/yt/youtube_whXWL5cEWbI_263_16x9.mp4",
+    "yt_url": "https://www.youtube.com/watch?v=whXWL5cEWbI"
+  },
+  "youtube_whXWL5cEWbI_43": {
+    "id": "youtube_whXWL5cEWbI_43",
+    "url": "https://6b0edbfc60a3e175ab41c769--gta6bananaclips-media.netlify.app/yt/youtube_whXWL5cEWbI_43_16x9.mp4",
+    "channel": "technogamerzofficial",
+    "platform": "youtube",
+    "title": "THE POLICE CAUGHT US! | GTA 6 GAMEPLAY #7",
+    "views": 2575842,
+    "created": 1796095822,
+    "category": "THE POLICE CAUGHT US! | GTA 6 GAMEPLAY #7 GTA 6 GTA ONLINE PC gta 6 gameplay gta vi hindi gameplay gta 6 funny moments gta 6 wins gta 6 lamborghini gta 6 stealing supercar gta 6 stunts gta 6 thug life grand theft auto vi gta vi online gta 6 gta 6 epic moments gta vi funny moments awesome gta 6 stunts best moments techno gamerz ujjwal",
+    "signal_score": 0.39,
+    "added": 1796190008,
+    "peak": 35.85,
+    "cut": [
+      0.0,
+      40.33
+    ],
+    "dur": 40.33,
+    "tags": [
+      "chase",
+      "first-reaction"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 1.0,
+      "crash": 0.0,
+      "rage": 0.0,
+      "first-reaction": 0.99,
+      "wow": 0.0,
+      "_loud": 1.3,
+      "_motion": 21.5
+    },
+    "quote": "",
+    "rendered": [
+      "fanpage"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 0.0,
+      "fail": 0.0,
+      "physics": 0.25,
+      "glitch": 0.25,
+      "chase": 0.95,
+      "crash": 0.25,
+      "stunt": 0.25,
+      "escape": 0.25,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.7,
+      "wow": 0.0
+    },
+    "primary": "chase",
+    "proven": [
+      "chase"
+    ],
+    "evidence": {
+      "physics": [
+        "motion-spike"
+      ],
+      "glitch": [
+        "motion-spike"
+      ],
+      "chase": [
+        "motion",
+        "text"
+      ],
+      "crash": [
+        "motion-spike"
+      ],
+      "stunt": [
+        "motion",
+        "motion-spike"
+      ],
+      "escape": [
+        "motion"
+      ],
+      "first-reaction": [
+        "text"
+      ]
+    },
+    "fun": 0.37,
+    "signals": {
+      "siren": 0.0,
+      "impact": 22.4,
+      "loud": 1.3,
+      "motion": 15.0,
+      "sustained": 0.51,
+      "spike": 6.3,
+      "laugh": 0,
+      "static": 0.0,
+      "letterbox": 0.0,
+      "luma": 55.3,
+      "dark": 0.0
+    },
+    "seg_from": 0.0,
+    "src_mb": 12.3,
+    "source": "https://6b0edbfc60a3e175ab41c769--gta6bananaclips-media.netlify.app/yt/youtube_whXWL5cEWbI_43_16x9.mp4",
+    "yt_url": "https://www.youtube.com/watch?v=whXWL5cEWbI"
   }
 }
