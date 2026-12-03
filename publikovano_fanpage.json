@@ -698,5 +698,40 @@
     "nudity": false,
     "category": "Grand Theft Auto VI",
     "slot": "2026-12-02T08:00:00+01:00"
+  },
+  "twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS": {
+    "url": "https://6b1118e4aff1ce42d93871f6--gta6bananaclips-media.netlify.app/20261202/twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS.mp4",
+    "path": "20261202/twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS.mp4",
+    "due": "2026-12-03T09:58:00+01:00",
+    "draft": false,
+    "posts": {
+      "6afc433aece6dfde5ff6749b": "6b1118eef0f85dd52c6746d0",
+      "6afc42e6ece6dfde5ff66dca": "6b1118eef0f85dd52c674702",
+      "6afc4429ece6dfde5ff683db": "6b1118eff2ff418fa8bdd57d",
+      "6afc4413ece6dfde5ff68286": "6b1118ef29c7a3183cddf73a",
+      "6afc43ffece6dfde5ff68162": "6b1118f029c7a3183cddf767"
+    },
+    "mb": 12.5,
+    "channel": "swagg",
+    "platform": "twitch",
+    "score": 592.6,
+    "hot": false,
+    "rating": 5,
+    "views": 3025,
+    "golden": false,
+    "title": "Swagg Gets Into A WILD Chase In GTA 6! 💀",
+    "video_id": "2945468838",
+    "vod_offset": 9552,
+    "created": 1796075148,
+    "payoff": "https://6b1118e4aff1ce42d93871f6--gta6bananaclips-media.netlify.app/20261202/twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS_payoff.mp4",
+    "funny": 0.0,
+    "tags": [
+      "chase",
+      "rage"
+    ],
+    "quote": "Please, I got it.",
+    "nudity": false,
+    "category": "Grand Theft Auto VI",
+    "slot": "2026-12-03T10:00:00+01:00"
   }
 }
