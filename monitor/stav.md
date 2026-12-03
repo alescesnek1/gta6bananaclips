@@ -1,28 +1,29 @@
-# Monitor GTA6 klipy – 02.12. 05:57 (Praha)
+# Monitor GTA6 klipy – 03.12. 10:24 (Praha)
 
 ## Problémy
-- denne-klipy: poslední úspěšný běh před 1325 min (limit 150 min)
+- žádné
 
 ## Běhy (3 h)
-- denne-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
+- denne-klipy: ✔ 1  ✖ 0  ⊘ 0  běží 0
 - live-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - long-form: ✔ 0  ✖ 0  ⊘ 0  běží 0
-- denne: poslední úspěch před 1325 min; live hlídač NEBĚŽÍ
+- denne: poslední úspěch před 20 min; live hlídač NEBĚŽÍ
 
-## Publikace (okno 01.12. 12:00 – 02.12. 12:00)
-- bananas: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 01.12. 08:07, další –
-- fanpage: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 28.11. 16:51, další –
+## Publikace (okno 02.12. 12:00 – 03.12. 12:00)
+- bananas: 2/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 03.12. 09:46, další 03.12. 10:43
+- fanpage: 1/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 03.12. 09:58, další –
 
 ## Výkon (Buffer, 48 h)
-- změřeno 10 z 10 postů
+- změřeno 20 z 20 postů
 - top 5:
-  - 300 zhl. · payo · facebook · bananas · 37.1 h · twitch_HandsomePlausibleTermiteVoteNay-Sxda2b6_eoNv3IBF
-  - 139 zhl. · payo · instagram · bananas · 37.1 h · twitch_HandsomePlausibleTermiteVoteNay-Sxda2b6_eoNv3IBF
-  - 121 zhl. · chloeyummyyy · facebook · bananas · 21.8 h · twitch_SmellyHardCrabKappaPride-ltjnMUTJWLcKNa3m
-  - 118 zhl. · chloeyummyyy · instagram · bananas · 21.8 h · twitch_SmellyHardCrabKappaPride-ltjnMUTJWLcKNa3m
-  - 1 zhl. · payo · threads · bananas · 37.1 h · twitch_HandsomePlausibleTermiteVoteNay-Sxda2b6_eoNv3IBF
-- průměr bananas: facebook 210 (2), instagram 128 (2), threads 1 (2), tiktok 0 (2), twitter 0 (2)
-- nejnovější (zhl./h): chloeyummyyy 11/h (21.8 h), payo 12/h (37.1 h)
+  - 266 zhl. · aryssa614 · facebook · fanpage · 26.4 h · twitch_FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP
+  - 232 zhl. · charlyne · facebook · bananas · 26.2 h · twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW
+  - 143 zhl. · aryssa614 · instagram · fanpage · 26.4 h · twitch_FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP
+  - 140 zhl. · charlyne · instagram · bananas · 26.2 h · twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW
+  - 2 zhl. · charlyne · threads · bananas · 26.2 h · twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW
+- průměr bananas: facebook 116 (2), instagram 70 (2), threads 1 (2), tiktok 0 (2), twitter 0 (2)
+- průměr fanpage: facebook 133 (2), instagram 72 (2), threads 0 (2), tiktok 0 (2), twitter 0 (2)
+- nejnovější (zhl./h): swagg 0/h (0.4 h), realkatieb 0/h (0.6 h), charlyne 14/h (26.2 h), aryssa614 15/h (26.4 h)
 
 ## Netlify
-- deploye 24 h: 3; měsíc 0.1 GB (soft 85, hard 100, rozpočet 100)
+- deploye 24 h: 5; měsíc 0.6 GB (soft 85, hard 100, rozpočet 100)
