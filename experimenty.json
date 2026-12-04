@@ -3304,6 +3304,120 @@
           "reposts": 0
         }
       }
+    },
+    "bananas:twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-02T08:14:00+01:00",
+      "due_ts": 1796195640.0,
+      "age_h": 48.9,
+      "views": 378.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 140,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 10.87,
+          "averageTimeWatched": 5.67,
+          "reach": 113
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 3,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 233,
+          "reach": 190,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 2,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "fanpage:twitch_FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-02T08:03:00+01:00",
+      "due_ts": 1796194980.0,
+      "age_h": 49.1,
+      "views": 412.0,
+      "eng": 1.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 0,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 143,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 13.01,
+          "averageTimeWatched": 6.51,
+          "reach": 121
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.37,
+          "impressions": 269,
+          "reach": 215,
+          "shares": 0,
+          "clicks": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -3314,6 +3428,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1796288665.0894904,
-  "measured_at": "2026-12-03T09:04:25+00:00"
+  "measured_ts": 1796371658.2030041,
+  "measured_at": "2026-12-04T08:07:38+00:00"
 }
