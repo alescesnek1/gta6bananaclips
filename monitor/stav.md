@@ -1,29 +1,31 @@
-# Monitor GTA6 klipy – 04.12. 09:22 (Praha)
+# Monitor GTA6 klipy – 04.12. 22:38 (Praha)
 
 ## Problémy
-- žádné
+- denne-klipy: poslední úspěšný běh před 270 min (limit 150 min)
+- bananas: nic nepublikováno 4+ h (poslední post 04.12. 10:17)
+- fanpage: nic nepublikováno 4+ h (poslední post 04.12. 10:53)
 
 ## Běhy (3 h)
-- denne-klipy: ✔ 1  ✖ 0  ⊘ 0  běží 1
+- denne-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - live-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - long-form: ✔ 0  ✖ 0  ⊘ 0  běží 0
-- denne: poslední úspěch před 15 min; live hlídač NEBĚŽÍ
+- denne: poslední úspěch před 270 min; live hlídač NEBĚŽÍ
 
-## Publikace (okno 03.12. 12:00 – 04.12. 12:00)
-- bananas: 1/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 03.12. 10:43, další 04.12. 10:17
-- fanpage: 1/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 03.12. 09:58, další 04.12. 10:06
+## Publikace (okno 04.12. 12:00 – 05.12. 12:00)
+- bananas: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 04.12. 10:17, další –
+- fanpage: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 04.12. 10:53, další –
 
 ## Výkon (Buffer, 48 h)
-- změřeno 14 z 14 postů
+- změřeno 28 z 28 postů
 - top 5:
-  - 751 zhl. · swagg · facebook · fanpage · 23.4 h · twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS
-  - 351 zhl. · realkatieb · facebook · bananas · 23.6 h · twitch_HonestYawningWormFeelsBadMan-P2IV7Jd1iwAWaqJZ
-  - 150 zhl. · swagg · instagram · fanpage · 23.4 h · twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS
-  - 136 zhl. · payo · facebook · bananas · 22.7 h · twitch_SwissConcernedSandwichDeIlluminati-7q8L8L9CwWiFCqGV
-  - 130 zhl. · payo · instagram · bananas · 22.7 h · twitch_SwissConcernedSandwichDeIlluminati-7q8L8L9CwWiFCqGV
-- průměr bananas: facebook 244 (2), instagram 123 (2), threads 0 (2), tiktok 0 (1), twitter 4 (2)
-- průměr fanpage: facebook 751 (1), instagram 150 (1), threads 0 (1), tiktok 0 (1), twitter 0 (1)
-- nejnovější (zhl./h): payo 12/h (22.7 h), swagg 39/h (23.4 h), realkatieb 20/h (23.6 h)
+  - 887 zhl. · swagg · facebook · fanpage · 36.7 h · twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS
+  - 713 zhl. · kalei · facebook · fanpage · 12.5 h · twitch_ProtectiveAnimatedSandpiperRuleFive-_M1gW-X4u61wW1w7
+  - 392 zhl. · realkatieb · facebook · bananas · 36.9 h · twitch_HonestYawningWormFeelsBadMan-P2IV7Jd1iwAWaqJZ
+  - 251 zhl. · xqcow · facebook · fanpage · 11.8 h · youtube_mZqrPf71STc_424
+  - 212 zhl. · aryssa614 · facebook · bananas · 12.4 h · twitch_ClumsyAmusedBurritoKappaClaus--aSGGrU-NWuGkC65
+- průměr bananas: facebook 269 (3), instagram 124 (3), threads 0 (3), tiktok 0 (2), twitter 4 (3)
+- průměr fanpage: facebook 617 (3), instagram 154 (3), threads 0 (3), tiktok 0 (2), twitter 0 (3)
+- nejnovější (zhl./h): xqcow 33/h (11.8 h), aryssa614 28/h (12.4 h), kalei 71/h (12.5 h), payo 9/h (35.9 h), swagg 28/h (36.7 h)
 
 ## Netlify
-- deploye 24 h: 6; měsíc 0.8 GB (soft 85, hard 100, rozpočet 100)
+- deploye 24 h: 12; měsíc 1.0 GB (soft 85, hard 100, rozpočet 100)
