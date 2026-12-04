@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-03T10:24:41+01:00",
+  "cas": "2026-12-04T09:22:58+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -7,7 +7,7 @@
         "success": 1,
         "failure": 0,
         "cancelled": 0,
-        "bezi": 0,
+        "bezi": 1,
         "jine": 0
       },
       "live-klipy": {
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-03T09:04:34+00:00",
-    "denne_uspech_pred_min": 20,
+    "denne_posledni_uspech": "2026-12-04T08:07:50+00:00",
+    "denne_uspech_pred_min": 15,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "02.12. 12:00 – 03.12. 12:00",
-    "den": "2026-12-02",
+    "okno": "03.12. 12:00 – 04.12. 12:00",
+    "den": "2026-12-03",
     "znacky": {
       "bananas": {
-        "postu": 2,
+        "postu": 1,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -44,8 +44,8 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-12-03T09:46:00+01:00",
-        "dalsi": "2026-12-03T10:43:00+01:00"
+        "posledni": "2026-12-03T10:43:00+01:00",
+        "dalsi": "2026-12-04T10:17:00+01:00"
       },
       "fanpage": {
         "postu": 1,
@@ -57,23 +57,53 @@
         "live": 0,
         "drafty": 0,
         "posledni": "2026-12-03T09:58:00+01:00",
-        "dalsi": null
+        "dalsi": "2026-12-04T10:06:00+01:00"
       }
     }
   },
   "vykon": {
-    "zmereno": 20,
+    "zmereno": 14,
     "top5": [
       {
         "znacka": "fanpage",
-        "klip": "twitch_FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP",
-        "streamer": "aryssa614",
+        "klip": "twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS",
+        "streamer": "swagg",
         "sit": "facebook",
         "hot": false,
         "live": false,
-        "due": "2026-12-02T08:03:00+01:00",
-        "stari_h": 26.4,
-        "views": 266,
+        "due": "2026-12-03T09:58:00+01:00",
+        "stari_h": 23.4,
+        "views": 751,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_HonestYawningWormFeelsBadMan-P2IV7Jd1iwAWaqJZ",
+        "streamer": "realkatieb",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-03T09:46:00+01:00",
+        "stari_h": 23.6,
+        "views": 351,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "fanpage",
+        "klip": "twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS",
+        "streamer": "swagg",
+        "sit": "instagram",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-03T09:58:00+01:00",
+        "stari_h": 23.4,
+        "views": 150,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -81,29 +111,14 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW",
-        "streamer": "charlyne",
+        "klip": "twitch_SwissConcernedSandwichDeIlluminati-7q8L8L9CwWiFCqGV",
+        "streamer": "payo",
         "sit": "facebook",
         "hot": false,
         "live": false,
-        "due": "2026-12-02T08:14:00+01:00",
-        "stari_h": 26.2,
-        "views": 232,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP",
-        "streamer": "aryssa614",
-        "sit": "instagram",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-02T08:03:00+01:00",
-        "stari_h": 26.4,
-        "views": 143,
+        "due": "2026-12-03T10:43:00+01:00",
+        "stari_h": 22.7,
+        "views": 136,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -111,29 +126,14 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW",
-        "streamer": "charlyne",
+        "klip": "twitch_SwissConcernedSandwichDeIlluminati-7q8L8L9CwWiFCqGV",
+        "streamer": "payo",
         "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-12-02T08:14:00+01:00",
-        "stari_h": 26.2,
-        "views": 140,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW",
-        "streamer": "charlyne",
-        "sit": "threads",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-02T08:14:00+01:00",
-        "stari_h": 26.2,
-        "views": 2,
+        "due": "2026-12-03T10:43:00+01:00",
+        "stari_h": 22.7,
+        "views": 130,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -144,107 +144,99 @@
       "bananas": {
         "instagram": {
           "n": 2,
-          "views": 70,
+          "views": 123,
           "likes": 0
         },
         "twitter": {
           "n": 2,
-          "views": 0,
+          "views": 4,
           "likes": 0
         },
         "facebook": {
           "n": 2,
-          "views": 116,
+          "views": 244,
           "likes": 0
         },
         "tiktok": {
-          "n": 2,
+          "n": 1,
           "views": 0,
           "likes": 0
         },
         "threads": {
           "n": 2,
-          "views": 1,
+          "views": 0,
           "likes": 0
         }
       },
       "fanpage": {
         "twitter": {
-          "n": 2,
+          "n": 1,
           "views": 0,
           "likes": 0
         },
         "instagram": {
-          "n": 2,
-          "views": 72,
-          "likes": 0
+          "n": 1,
+          "views": 150,
+          "likes": 1
         },
         "threads": {
-          "n": 2,
+          "n": 1,
           "views": 0,
           "likes": 0
         },
         "tiktok": {
-          "n": 2,
+          "n": 1,
           "views": 0,
           "likes": 0
         },
         "facebook": {
-          "n": 2,
-          "views": 133,
+          "n": 1,
+          "views": 751,
           "likes": 0
         }
       }
     },
     "nejnovejsi": [
       {
+        "znacka": "bananas",
+        "klip": "twitch_SwissConcernedSandwichDeIlluminati-7q8L8L9CwWiFCqGV",
+        "streamer": "payo",
+        "stari_h": 22.7,
+        "views": 271,
+        "views_za_h": 12
+      },
+      {
         "znacka": "fanpage",
         "klip": "twitch_MoistNaiveSrirachaYouWHY-oknSoFkYE3OIWJaS",
         "streamer": "swagg",
-        "stari_h": 0.4,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 23.4,
+        "views": 901,
+        "views_za_h": 39
       },
       {
         "znacka": "bananas",
         "klip": "twitch_HonestYawningWormFeelsBadMan-P2IV7Jd1iwAWaqJZ",
         "streamer": "realkatieb",
-        "stari_h": 0.6,
-        "views": 0,
-        "views_za_h": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_SuaveBlindingSandwichThunBeast-faSXk8mGpZtfBIgW",
-        "streamer": "charlyne",
-        "stari_h": 26.2,
-        "views": 374,
-        "views_za_h": 14
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_FitStupidMosquitoPeanutButterJellyTime-gG6Vlr8v-UbtvPlP",
-        "streamer": "aryssa614",
-        "stari_h": 26.4,
-        "views": 409,
-        "views_za_h": 15
+        "stari_h": 23.6,
+        "views": 470,
+        "views_za_h": 20
       }
     ],
     "chybi_klice": 0,
     "chyby": [],
-    "postu_celkem": 20,
+    "postu_celkem": 14,
     "nenalezeno": 0
   },
   "netlify": {
-    "gb_mesic": 0.6,
+    "gb_mesic": 0.8,
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 5
+    "deploye_24h": 6
   },
   "sit_data": null,
   "alerty": [],
-  "denni_odeslano": "2026-12-03",
+  "denni_odeslano": "2026-12-04",
   "alerty_stav": {},
   "podpis": ""
 }
