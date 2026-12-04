@@ -579,6 +579,21 @@
           }
         },
         "built": "2026-12-02T06:40+01:00"
+      },
+      "2026-12-04": {
+        "items": {
+          "stories/20261204/bananas_1_rate.jpg": {
+            "kind": "rate",
+            "due": "2026-12-05T07:08:00+01:00",
+            "url": "https://6b12f3445faa032f7f7a1621--gta6bananaclips-media.netlify.app/stories/20261204/bananas_1_rate.jpg",
+            "alt": "Rate yesterday's #1 clip Aryssa614 Reply with a number from 1 to 10",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b12f34b9220c29b36dfffd0"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-04T18:07+01:00"
       }
     },
     "pool": {
@@ -1052,6 +1067,21 @@
       "2026-12-01": {
         "items": {},
         "built": "2026-12-02T06:40+01:00"
+      },
+      "2026-12-04": {
+        "items": {
+          "stories/20261204/fanpage_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-04T18:59:00+01:00",
+            "url": "https://6b12f3445faa032f7f7a1621--gta6bananaclips-media.netlify.app/stories/20261204/fanpage_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b12f34bff336df634f293c4"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-04T18:07+01:00"
       }
     },
     "pool": {
@@ -1064,7 +1094,8 @@
       "fanpage_20.jpg": "2026-11-26",
       "fanpage_13.jpg": "2026-11-28",
       "fanpage_16.jpg": "2026-11-29",
-      "fanpage_11.jpg": "2026-11-30"
+      "fanpage_11.jpg": "2026-11-30",
+      "fanpage_10.jpg": "2026-12-04"
     },
     "long": {
       "top-week#2@202611251731": {
