@@ -1,10 +1,10 @@
 {
-  "cas": "2026-12-05T10:45:38+01:00",
+  "cas": "2026-12-05T22:28:12+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
       "denne-klipy": {
-        "success": 0,
+        "success": 2,
         "failure": 0,
         "cancelled": 0,
         "bezi": 0,
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-05T00:57:26+00:00",
-    "denne_uspech_pred_min": 528,
+    "denne_posledni_uspech": "2026-12-05T20:28:41+00:00",
+    "denne_uspech_pred_min": 60,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "04.12. 12:00 – 05.12. 12:00",
-    "den": "2026-12-04",
+    "okno": "05.12. 12:00 – 06.12. 12:00",
+    "den": "2026-12-05",
     "znacky": {
       "bananas": {
-        "postu": 0,
+        "postu": 1,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -45,10 +45,10 @@
         "live": 0,
         "drafty": 0,
         "posledni": "2026-12-04T10:17:00+01:00",
-        "dalsi": null
+        "dalsi": "2026-12-05T22:55:00+01:00"
       },
       "fanpage": {
-        "postu": 0,
+        "postu": 1,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -57,7 +57,7 @@
         "live": 0,
         "drafty": 0,
         "posledni": "2026-12-04T10:53:00+01:00",
-        "dalsi": null
+        "dalsi": "2026-12-05T23:12:00+01:00"
       }
     }
   },
@@ -72,9 +72,9 @@
         "hot": false,
         "live": false,
         "due": "2026-12-04T10:06:00+01:00",
-        "stari_h": 24.7,
-        "views": 713,
-        "likes": 0,
+        "stari_h": 36.4,
+        "views": 971,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -87,8 +87,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-04T10:53:00+01:00",
-        "stari_h": 23.9,
-        "views": 251,
+        "stari_h": 35.6,
+        "views": 253,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -102,8 +102,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-04T10:17:00+01:00",
-        "stari_h": 24.5,
-        "views": 212,
+        "stari_h": 36.2,
+        "views": 218,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -117,8 +117,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-04T10:06:00+01:00",
-        "stari_h": 24.7,
-        "views": 169,
+        "stari_h": 36.4,
+        "views": 170,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -132,8 +132,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-04T10:53:00+01:00",
-        "stari_h": 23.9,
-        "views": 143,
+        "stari_h": 35.6,
+        "views": 144,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -154,7 +154,7 @@
         },
         "facebook": {
           "n": 1,
-          "views": 212,
+          "views": 218,
           "likes": 1
         },
         "tiktok": {
@@ -176,7 +176,7 @@
         },
         "instagram": {
           "n": 2,
-          "views": 156,
+          "views": 157,
           "likes": 0
         },
         "threads": {
@@ -191,8 +191,8 @@
         },
         "facebook": {
           "n": 2,
-          "views": 482,
-          "likes": 0
+          "views": 612,
+          "likes": 1
         }
       }
     },
@@ -201,25 +201,25 @@
         "znacka": "fanpage",
         "klip": "youtube_mZqrPf71STc_424",
         "streamer": "xqcow",
-        "stari_h": 23.9,
-        "views": 394,
-        "views_za_h": 16
+        "stari_h": 35.6,
+        "views": 397,
+        "views_za_h": 11
       },
       {
         "znacka": "bananas",
         "klip": "twitch_ClumsyAmusedBurritoKappaClaus--aSGGrU-NWuGkC65",
         "streamer": "aryssa614",
-        "stari_h": 24.5,
-        "views": 343,
-        "views_za_h": 14
+        "stari_h": 36.2,
+        "views": 349,
+        "views_za_h": 10
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_ProtectiveAnimatedSandpiperRuleFive-_M1gW-X4u61wW1w7",
         "streamer": "kalei",
-        "stari_h": 24.7,
-        "views": 882,
-        "views_za_h": 36
+        "stari_h": 36.4,
+        "views": 1141,
+        "views_za_h": 31
       }
     ],
     "chybi_klice": 0,
@@ -228,25 +228,33 @@
     "nenalezeno": 0
   },
   "netlify": {
-    "gb_mesic": 1.1,
+    "gb_mesic": 1.2,
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 6
+    "deploye_24h": 4
   },
   "sit_data": null,
   "alerty": [
     {
-      "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 528 min (limit 150 min)"
+      "klic": "ticho:bananas",
+      "text": "bananas: nic nepublikováno 4+ h (poslední post 04.12. 10:17)"
+    },
+    {
+      "klic": "ticho:fanpage",
+      "text": "fanpage: nic nepublikováno 4+ h (poslední post 04.12. 10:53)"
     }
   ],
   "denni_odeslano": "2026-12-05",
   "alerty_stav": {
-    "denne_stary": {
-      "od": "2026-12-04T22:38:03.902772+01:00",
-      "poslano": "2026-12-05T10:45:38+01:00"
+    "ticho:bananas": {
+      "od": "2026-12-05T22:28:12.155683+01:00",
+      "poslano": "2026-12-05T22:28:12+01:00"
+    },
+    "ticho:fanpage": {
+      "od": "2026-12-05T22:28:12.155683+01:00",
+      "poslano": "2026-12-05T22:28:12+01:00"
     }
   },
-  "podpis": "denne_stary"
+  "podpis": "ticho:bananas|ticho:fanpage"
 }
