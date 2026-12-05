@@ -1458,5 +1458,41 @@
     "nudity": false,
     "category": "Grand Theft Auto VI",
     "slot": "2026-12-04T10:00:00+01:00"
+  },
+  "twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z": {
+    "url": "https://6b1472f067ada8418d9c948e--gta6bananaclips-media.netlify.app/20261205/twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z.mp4",
+    "path": "20261205/twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z.mp4",
+    "due": "2026-12-05T22:55:00+01:00",
+    "draft": false,
+    "posts": {
+      "6af7142262b70b94b01ac608": "6b1472fc917a597feb5627ec",
+      "6af713b962b70b94b01ac27e": "6b1472fd917a597feb56281d",
+      "6af7130a62b70b94b01abcc9": "6b1472fd6f7991d6c5dd6fd5",
+      "6af7155e62b70b94b01ad06f": "6b1472fe1835e1e9e9e2a909",
+      "6af714e862b70b94b01acc7f": "6b1472feb4760ec00e126a69",
+      "6af714d062b70b94b01acbbc": "6b1472ff8f3fff7d7286b54b"
+    },
+    "mb": 11.8,
+    "channel": "cohhcarnage",
+    "platform": "twitch",
+    "score": 4607.9,
+    "hot": false,
+    "rating": 6,
+    "views": 8327,
+    "golden": false,
+    "title": "Cohhcarnage: Cohh absolutely LOST it after meeting this Cyclist in GTA 6! 😭",
+    "video_id": "2949851855",
+    "vod_offset": 3859,
+    "created": 1796479404,
+    "payoff": "https://6b1472f067ada8418d9c948e--gta6bananaclips-media.netlify.app/20261205/twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z_payoff.mp4",
+    "funny": 1.0,
+    "tags": [
+      "funny",
+      "wow"
+    ],
+    "quote": "I I can't, I can't.",
+    "nudity": false,
+    "category": "Grand Theft Auto VI",
+    "slot": "2026-12-05T23:00:00+01:00"
   }
 }
