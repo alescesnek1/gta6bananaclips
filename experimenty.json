@@ -3579,6 +3579,120 @@
           "clicks": 0
         }
       }
+    },
+    "bananas:twitch_ClumsyAmusedBurritoKappaClaus--aSGGrU-NWuGkC65": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-04T10:17:00+01:00",
+      "due_ts": 1796375820.0,
+      "age_h": 48.6,
+      "views": 349.0,
+      "eng": 1.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 126,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 9.74,
+          "averageTimeWatched": 5.32,
+          "reach": 109
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 4,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.46,
+          "impressions": 218,
+          "reach": 186,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "fanpage:twitch_ProtectiveAnimatedSandpiperRuleFive-_M1gW-X4u61wW1w7": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-04T10:06:00+01:00",
+      "due_ts": 1796375160.0,
+      "age_h": 48.8,
+      "views": 1141.0,
+      "eng": 1.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 0,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 170,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 20.13,
+          "averageTimeWatched": 8.56,
+          "reach": 142
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.21,
+          "impressions": 971,
+          "reach": 800,
+          "shares": 0,
+          "clicks": 1
+        }
+      }
     }
   },
   "concepts": {},
@@ -3589,6 +3703,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1796465395.9238122,
-  "measured_at": "2026-12-05T10:09:55+00:00"
+  "measured_ts": 1796550736.3724754,
+  "measured_at": "2026-12-06T09:52:16+00:00"
 }
