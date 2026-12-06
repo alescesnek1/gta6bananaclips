@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-06T10:27:39+01:00",
+  "cas": "2026-12-06T22:28:41+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-06T03:47:09+00:00",
-    "denne_uspech_pred_min": 341,
+    "denne_posledni_uspech": "2026-12-06T18:38:24+00:00",
+    "denne_uspech_pred_min": 170,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "05.12. 12:00 – 06.12. 12:00",
-    "den": "2026-12-05",
+    "okno": "06.12. 12:00 – 07.12. 12:00",
+    "den": "2026-12-06",
     "znacky": {
       "bananas": {
-        "postu": 2,
+        "postu": 1,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -44,7 +44,7 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-12-06T03:51:00+01:00",
+        "posledni": "2026-12-06T16:49:00+01:00",
         "dalsi": null
       },
       "fanpage": {
@@ -56,24 +56,54 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-12-05T23:12:00+01:00",
+        "posledni": "2026-12-06T16:43:00+01:00",
         "dalsi": null
       }
     }
   },
   "vykon": {
-    "zmereno": 20,
+    "zmereno": 26,
     "top5": [
       {
-        "znacka": "fanpage",
-        "klip": "youtube_mZqrPf71STc_424",
-        "streamer": "xqcow",
+        "znacka": "bananas",
+        "klip": "twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
+        "streamer": "cohhcarnage",
         "sit": "facebook",
         "hot": false,
         "live": false,
-        "due": "2026-12-04T10:53:00+01:00",
-        "stari_h": 47.6,
-        "views": 253,
+        "due": "2026-12-05T22:55:00+01:00",
+        "stari_h": 23.6,
+        "views": 971,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "fanpage",
+        "klip": "twitch_RamshacklePolishedIguanaDBstyle-2EAhtVfq2K2kC2ZX",
+        "streamer": "payo",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-05T23:12:00+01:00",
+        "stari_h": 23.3,
+        "views": 333,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_SpotlessEphemeralTriangleGingerPower-_HAp3ornb3r1Vhny",
+        "streamer": "pikabooirl",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-06T03:51:00+01:00",
+        "stari_h": 18.6,
+        "views": 258,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -81,14 +111,14 @@
       },
       {
         "znacka": "fanpage",
-        "klip": "youtube_mZqrPf71STc_424",
-        "streamer": "xqcow",
+        "klip": "twitch_RamshacklePolishedIguanaDBstyle-2EAhtVfq2K2kC2ZX",
+        "streamer": "payo",
         "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-12-04T10:53:00+01:00",
-        "stari_h": 47.6,
-        "views": 144,
+        "due": "2026-12-05T23:12:00+01:00",
+        "stari_h": 23.3,
+        "views": 157,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -96,44 +126,14 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
-        "streamer": "cohhcarnage",
+        "klip": "twitch_SpotlessEphemeralTriangleGingerPower-_HAp3ornb3r1Vhny",
+        "streamer": "pikabooirl",
         "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-12-05T22:55:00+01:00",
-        "stari_h": 11.5,
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
-        "streamer": "cohhcarnage",
-        "sit": "twitter",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-05T22:55:00+01:00",
-        "stari_h": 11.5,
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
-        "streamer": "cohhcarnage",
-        "sit": "youtube",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-05T22:55:00+01:00",
-        "stari_h": 11.5,
-        "views": 0,
+        "due": "2026-12-06T03:51:00+01:00",
+        "stari_h": 18.6,
+        "views": 150,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -143,13 +143,13 @@
     "prumer": {
       "bananas": {
         "instagram": {
-          "n": 2,
-          "views": 0,
+          "n": 3,
+          "views": 83,
           "likes": 0
         },
         "twitter": {
-          "n": 2,
-          "views": 0,
+          "n": 3,
+          "views": 3,
           "likes": 0
         },
         "youtube": {
@@ -158,17 +158,17 @@
           "likes": 0
         },
         "facebook": {
-          "n": 2,
-          "views": 0,
-          "likes": 0
+          "n": 3,
+          "views": 410,
+          "likes": 1
         },
         "tiktok": {
-          "n": 2,
+          "n": 3,
           "views": 0,
           "likes": 0
         },
         "threads": {
-          "n": 2,
+          "n": 3,
           "views": 0,
           "likes": 0
         }
@@ -181,7 +181,7 @@
         },
         "instagram": {
           "n": 2,
-          "views": 72,
+          "views": 78,
           "likes": 0
         },
         "threads": {
@@ -189,14 +189,14 @@
           "views": 0,
           "likes": 0
         },
-        "facebook": {
+        "tiktok": {
           "n": 2,
-          "views": 126,
+          "views": 0,
           "likes": 0
         },
-        "tiktok": {
-          "n": 1,
-          "views": 0,
+        "facebook": {
+          "n": 2,
+          "views": 166,
           "likes": 0
         }
       }
@@ -204,62 +204,86 @@
     "nejnovejsi": [
       {
         "znacka": "bananas",
-        "klip": "twitch_SpotlessEphemeralTriangleGingerPower-_HAp3ornb3r1Vhny",
-        "streamer": "pikabooirl",
-        "stari_h": 6.6,
+        "klip": "twitch_SpeedyEasyGrouseCclamChamp-FR4YG5sUnmYtG4Sh",
+        "streamer": "missmikkaa",
+        "stari_h": 5.7,
         "views": 0,
         "views_za_h": 0
       },
       {
         "znacka": "fanpage",
-        "klip": "twitch_RamshacklePolishedIguanaDBstyle-2EAhtVfq2K2kC2ZX",
-        "streamer": "payo",
-        "stari_h": 11.3,
+        "klip": "twitch_CarefulFuriousCourgetteAsianGlow-u4Zsq9SajPnm3sff",
+        "streamer": "yinsu",
+        "stari_h": 5.8,
         "views": 0,
         "views_za_h": 0
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
-        "streamer": "cohhcarnage",
-        "stari_h": 11.5,
-        "views": 0,
-        "views_za_h": 0
+        "klip": "twitch_SpotlessEphemeralTriangleGingerPower-_HAp3ornb3r1Vhny",
+        "streamer": "pikabooirl",
+        "stari_h": 18.6,
+        "views": 411,
+        "views_za_h": 22
       },
       {
         "znacka": "fanpage",
-        "klip": "youtube_mZqrPf71STc_424",
-        "streamer": "xqcow",
-        "stari_h": 47.6,
-        "views": 397,
-        "views_za_h": 8
+        "klip": "twitch_RamshacklePolishedIguanaDBstyle-2EAhtVfq2K2kC2ZX",
+        "streamer": "payo",
+        "stari_h": 23.3,
+        "views": 490,
+        "views_za_h": 21
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z",
+        "streamer": "cohhcarnage",
+        "stari_h": 23.6,
+        "views": 1077,
+        "views_za_h": 46
       }
     ],
     "chybi_klice": 0,
     "chyby": [],
-    "postu_celkem": 20,
+    "postu_celkem": 26,
     "nenalezeno": 0
   },
   "netlify": {
-    "gb_mesic": 1.3,
+    "gb_mesic": 1.5,
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 7
+    "deploye_24h": 9
   },
   "sit_data": null,
   "alerty": [
     {
       "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 341 min (limit 150 min)"
+      "text": "denne-klipy: poslední úspěšný běh před 170 min (limit 150 min)"
+    },
+    {
+      "klic": "ticho:bananas",
+      "text": "bananas: nic nepublikováno 4+ h (poslední post 06.12. 16:49)"
+    },
+    {
+      "klic": "ticho:fanpage",
+      "text": "fanpage: nic nepublikováno 4+ h (poslední post 06.12. 16:43)"
     }
   ],
   "denni_odeslano": "2026-12-06",
   "alerty_stav": {
     "denne_stary": {
       "od": "2026-12-06T10:27:39.750185+01:00",
-      "poslano": "2026-12-06T10:27:39+01:00"
+      "poslano": "2026-12-06T22:28:41+01:00"
+    },
+    "ticho:bananas": {
+      "od": "2026-12-06T22:28:41.591973+01:00",
+      "poslano": "2026-12-06T22:28:41+01:00"
+    },
+    "ticho:fanpage": {
+      "od": "2026-12-06T22:28:41.591973+01:00",
+      "poslano": "2026-12-06T22:28:41+01:00"
     }
   },
-  "podpis": "denne_stary"
+  "podpis": "denne_stary|ticho:bananas|ticho:fanpage"
 }
