@@ -71819,13 +71819,13 @@
     "channel": "patstaresat",
     "platform": "twitch",
     "title": "Jason accidentally the whole waterfall",
-    "views": 515,
+    "views": 1565,
     "created": 1796352013,
     "category": "Grand Theft Auto VI",
     "video_id": "2948546057",
     "vod_offset": 2398,
     "cluster": 1,
-    "added": 1796375867
+    "added": 1796565061
   },
   "youtube_OEmOjGxUh4E_2284": {
     "id": "youtube_OEmOjGxUh4E_2284",
@@ -72412,13 +72412,13 @@
     "channel": "sashagrey",
     "platform": "twitch",
     "title": "Angry NPC, but there is Russian with Mexican accent",
-    "views": 519,
+    "views": 1202,
     "created": 1796331636,
     "category": "Grand Theft Auto VI",
     "video_id": "2947640594",
     "vod_offset": 11587,
     "cluster": 1,
-    "added": 1796404027
+    "added": 1796565061
   },
   "twitch_TiredWildTitanImGlitch-WLu-Q49EtsFox5Z9": {
     "id": "twitch_TiredWildTitanImGlitch-WLu-Q49EtsFox5Z9",
@@ -72906,13 +72906,13 @@
     "channel": "payo",
     "platform": "twitch",
     "title": "ZENTEWEZENWEWE",
-    "views": 518,
+    "views": 928,
     "created": 1796328370,
     "category": "World of Warcraft",
     "video_id": "2948200996",
     "vod_offset": 3905,
     "cluster": 1,
-    "added": 1796431852
+    "added": 1796565062
   },
   "twitch_CrowdedFrailBaguetteTakeNRG-KI3AmLiCUl-_OwB9": {
     "id": "twitch_CrowdedFrailBaguetteTakeNRG-KI3AmLiCUl-_OwB9",
@@ -73816,13 +73816,13 @@
     "channel": "bigex",
     "platform": "twitch",
     "title": "CHRONIC EX IS BACK , LACY/CLIX FORTNITE TOURNEY | !com !socials !mealprep !hummusfit",
-    "views": 522,
+    "views": 857,
     "created": 1796333944,
     "category": "Fortnite",
     "video_id": "2948295219",
     "vod_offset": 3069,
     "cluster": 1,
-    "added": 1796465389
+    "added": 1796565062
   },
   "twitch_KathishCooperativePicklesTBTacoLeft-Ff0Lh-m80IeokU6j": {
     "id": "twitch_KathishCooperativePicklesTBTacoLeft-Ff0Lh-m80IeokU6j",
@@ -74710,13 +74710,100 @@
     "channel": "missmikkaa",
     "platform": "twitch",
     "title": "MissMikkaa in \"The Great Escape\"",
-    "views": 1162,
+    "views": 2677,
     "created": 1796397823,
     "category": "Grand Theft Auto VI",
     "video_id": "2948916539",
     "vod_offset": 3038,
     "cluster": 1,
-    "added": 1796502251
+    "added": 1796564730,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/missmikkaa/20261204_twitch_SpeedyEasyGrouseCclamChamp-FR4YG5sUnmYtG4Sh/source.mp4",
+    "peak": 24.0,
+    "cut": [
+      15.0,
+      27.0
+    ],
+    "dur": 35.33,
+    "tags": [
+      "chase",
+      "rage",
+      "wow",
+      "crash"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 1.0,
+      "crash": 0.3,
+      "rage": 0.59,
+      "first-reaction": 0.0,
+      "wow": 0.56,
+      "_loud": 5.8,
+      "_motion": 24.0
+    },
+    "quote": "S***?! What was",
+    "rendered": [
+      "bananas"
+    ],
+    "cats": {
+      "funny": 0.25,
+      "rage": 0.6,
+      "fail": 0.25,
+      "physics": 0.0,
+      "glitch": 0.0,
+      "chase": 0.25,
+      "crash": 0.0,
+      "stunt": 0.25,
+      "escape": 0.95,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.25
+    },
+    "primary": "escape",
+    "proven": [
+      "rage",
+      "escape"
+    ],
+    "evidence": {
+      "funny": [
+        "loud"
+      ],
+      "rage": [
+        "loud",
+        "text"
+      ],
+      "fail": [
+        "loud"
+      ],
+      "chase": [
+        "motion"
+      ],
+      "stunt": [
+        "motion"
+      ],
+      "escape": [
+        "motion",
+        "text"
+      ],
+      "wow": [
+        "loud"
+      ]
+    },
+    "fun": 0.74,
+    "signals": {
+      "siren": 0.0,
+      "impact": 48.4,
+      "loud": 7.1,
+      "motion": 20.5,
+      "sustained": 0.98,
+      "spike": 1.9,
+      "laugh": 0,
+      "static": 0.03,
+      "letterbox": 0.0,
+      "luma": 55.1,
+      "dark": 0.0
+    }
   },
   "twitch_SpicySquareBisonCharlieBitMe-h6FDYfdtj9opzPfc": {
     "id": "twitch_SpicySquareBisonCharlieBitMe-h6FDYfdtj9opzPfc",
@@ -74972,13 +75059,13 @@
     "channel": "dansgaming",
     "platform": "twitch",
     "title": "DIDNT GO AS PLANNED",
-    "views": 524,
+    "views": 648,
     "created": 1796344059,
     "category": "Grand Theft Auto VI",
     "video_id": "2948410991",
     "vod_offset": 4201,
     "cluster": 1,
-    "added": 1796521873
+    "added": 1796565062
   },
   "twitch_FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ": {
     "id": "twitch_FrigidEnthusiasticMartenArgieB8-t5A4xf-zomSMruhQ",
@@ -75902,5 +75989,341 @@
     "vod_offset": 12778,
     "cluster": 1,
     "added": 1796550728
+  },
+  "twitch_AlertEsteemedDogeTBTacoRight-RVJghgP94gqmDzhp": {
+    "id": "twitch_AlertEsteemedDogeTBTacoRight-RVJghgP94gqmDzhp",
+    "url": "https://www.twitch.tv/pikabooirl/clip/AlertEsteemedDogeTBTacoRight-RVJghgP94gqmDzhp",
+    "channel": "pikabooirl",
+    "platform": "twitch",
+    "title": "pika loves the devs",
+    "views": 569,
+    "created": 1796472420,
+    "category": "World of Warcraft",
+    "video_id": "2949356527",
+    "vod_offset": 673,
+    "cluster": 1,
+    "added": 1796565062
+  },
+  "twitch_AwkwardAnimatedBarracudaKappaRoss-vKGIXHvorjJguJpz": {
+    "id": "twitch_AwkwardAnimatedBarracudaKappaRoss-vKGIXHvorjJguJpz",
+    "url": "https://www.twitch.tv/pgl/clip/AwkwardAnimatedBarracudaKappaRoss-vKGIXHvorjJguJpz",
+    "channel": "pgl",
+    "platform": "twitch",
+    "title": "m0NESY (T) lands an outlandish no scope wallbang kill as he falls back from a successful bomb plant",
+    "views": 1786,
+    "created": 1796312874,
+    "category": "Counter-Strike",
+    "video_id": "2947703041",
+    "vod_offset": 26307,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_CarefulFuriousCourgetteAsianGlow-u4Zsq9SajPnm3sff": {
+    "id": "twitch_CarefulFuriousCourgetteAsianGlow-u4Zsq9SajPnm3sff",
+    "url": "https://www.twitch.tv/yinsu/clip/CarefulFuriousCourgetteAsianGlow-u4Zsq9SajPnm3sff",
+    "channel": "yinsu",
+    "platform": "twitch",
+    "title": "Hushhhhhh",
+    "views": 573,
+    "created": 1796555573,
+    "category": "VALORANT",
+    "video_id": "2950843957",
+    "vod_offset": 11728,
+    "cluster": 1,
+    "added": 1796565061,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/yinsu/20261206_twitch_CarefulFuriousCourgetteAsianGlow-u4Zsq9SajPnm3sff/source.mp4",
+    "peak": 24.0,
+    "cut": [
+      15.53,
+      28.0
+    ],
+    "dur": 33.9,
+    "tags": [
+      "rage",
+      "wow"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 0.2,
+      "crash": 0.0,
+      "rage": 1.0,
+      "first-reaction": 0.0,
+      "wow": 0.62,
+      "_loud": 1.4,
+      "_motion": 26.5
+    },
+    "quote": "What am I seeing?",
+    "rendered": [
+      "fanpage"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 1.0,
+      "fail": 0.0,
+      "physics": 0.0,
+      "glitch": 0.0,
+      "chase": 0.25,
+      "crash": 0.0,
+      "stunt": 0.25,
+      "escape": 0.25,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.35
+    },
+    "primary": "rage",
+    "proven": [],
+    "evidence": {
+      "rage": [
+        "text"
+      ],
+      "chase": [
+        "motion"
+      ],
+      "stunt": [
+        "motion"
+      ],
+      "escape": [
+        "motion"
+      ],
+      "wow": [
+        "text"
+      ]
+    },
+    "fun": 0.52,
+    "signals": {
+      "siren": 0.0,
+      "impact": 16.9,
+      "loud": 1.2,
+      "motion": 22.4,
+      "sustained": 0.8,
+      "spike": 2.7,
+      "laugh": 0,
+      "static": 0.05,
+      "letterbox": 0.0,
+      "luma": 69.6,
+      "dark": 0.0
+    }
+  },
+  "twitch_ColorfulLuckySharkPrimeMe-fENrZUmvN8UpOvWZ": {
+    "id": "twitch_ColorfulLuckySharkPrimeMe-fENrZUmvN8UpOvWZ",
+    "url": "https://www.twitch.tv/worldoftanks/clip/ColorfulLuckySharkPrimeMe-fENrZUmvN8UpOvWZ",
+    "channel": "worldoftanks",
+    "platform": "twitch",
+    "title": "Support a Streamer 2027",
+    "views": 1075,
+    "created": 1796402868,
+    "category": "World of Tanks",
+    "video_id": "2948980556",
+    "vod_offset": 2351,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_ConfidentVibrantOwlCoolStoryBro-BR3X1nTlo6fCK4hA": {
+    "id": "twitch_ConfidentVibrantOwlCoolStoryBro-BR3X1nTlo6fCK4hA",
+    "url": "https://www.twitch.tv/savoolii/clip/ConfidentVibrantOwlCoolStoryBro-BR3X1nTlo6fCK4hA",
+    "channel": "savoolii",
+    "platform": "twitch",
+    "title": "\"Sav's judgement\" 🏹⚡ draws first blood!!!!!!! POINT",
+    "views": 807,
+    "created": 1796515885,
+    "category": "Minecraft",
+    "video_id": "2950279130",
+    "vod_offset": 9103,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_FreezingPoliteNeanderthalWOOP-LzOWtiuFyAO4ekdX": {
+    "id": "twitch_FreezingPoliteNeanderthalWOOP-LzOWtiuFyAO4ekdX",
+    "url": "https://www.twitch.tv/pikabooirl/clip/FreezingPoliteNeanderthalWOOP-LzOWtiuFyAO4ekdX",
+    "channel": "pikabooirl",
+    "platform": "twitch",
+    "title": "LOL",
+    "views": 533,
+    "created": 1796342248,
+    "category": "World of Warcraft",
+    "video_id": "2948387094",
+    "vod_offset": 4161,
+    "cluster": 1,
+    "added": 1796565062
+  },
+  "twitch_GrotesqueSpeedyPonyKeyboardCat-1DYKICv18NHwzUiZ": {
+    "id": "twitch_GrotesqueSpeedyPonyKeyboardCat-1DYKICv18NHwzUiZ",
+    "url": "https://www.twitch.tv/pgl_cs2/clip/GrotesqueSpeedyPonyKeyboardCat-1DYKICv18NHwzUiZ",
+    "channel": "pgl_cs2",
+    "platform": "twitch",
+    "title": "Jimi outplays m0nesy",
+    "views": 1085,
+    "created": 1796468822,
+    "category": "Counter-Strike",
+    "video_id": "2949638022",
+    "vod_offset": 20686,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_IncredulousFaintMinkPunchTrees-zPxrVdeTjxzgXmTz": {
+    "id": "twitch_IncredulousFaintMinkPunchTrees-zPxrVdeTjxzgXmTz",
+    "url": "https://www.twitch.tv/chica/clip/IncredulousFaintMinkPunchTrees-zPxrVdeTjxzgXmTz",
+    "channel": "chica",
+    "platform": "twitch",
+    "title": "Chica gets token",
+    "views": 542,
+    "created": 1796489723,
+    "category": "Fortnite",
+    "video_id": "2950015917",
+    "vod_offset": 2680,
+    "cluster": 1,
+    "added": 1796565062
+  },
+  "twitch_IncredulousHardLemurKippa-sUT7OJomk_2sOYvb": {
+    "id": "twitch_IncredulousHardLemurKippa-sUT7OJomk_2sOYvb",
+    "url": "https://www.twitch.tv/ow_esports/clip/IncredulousHardLemurKippa-sUT7OJomk_2sOYvb",
+    "channel": "ow_esports",
+    "platform": "twitch",
+    "title": "s",
+    "views": 565,
+    "created": 1796530840,
+    "category": "Overwatch",
+    "video_id": "2950711597",
+    "vod_offset": 1590,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_IncredulousMoistBatteryWOOP-fMQXG5hDlc83m6xU": {
+    "id": "twitch_IncredulousMoistBatteryWOOP-fMQXG5hDlc83m6xU",
+    "url": "https://www.twitch.tv/frost/clip/IncredulousMoistBatteryWOOP-fMQXG5hDlc83m6xU",
+    "channel": "frost",
+    "platform": "twitch",
+    "title": "oce",
+    "views": 562,
+    "created": 1796382715,
+    "category": "VALORANT",
+    "cluster": 1,
+    "added": 1796565062
+  },
+  "twitch_MistyStrangeMonitorDancingBanana-PPbVC3vULvqNzc9g": {
+    "id": "twitch_MistyStrangeMonitorDancingBanana-PPbVC3vULvqNzc9g",
+    "url": "https://www.twitch.tv/pgl/clip/MistyStrangeMonitorDancingBanana-PPbVC3vULvqNzc9g",
+    "channel": "pgl",
+    "platform": "twitch",
+    "title": "apex fut",
+    "views": 1654,
+    "created": 1796457033,
+    "category": "Counter-Strike",
+    "video_id": "2949636103",
+    "vod_offset": 9086,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_OriginalCaringWolfOMGScoots-fOk3zu0cBejFJABb": {
+    "id": "twitch_OriginalCaringWolfOMGScoots-fOk3zu0cBejFJABb",
+    "url": "https://www.twitch.tv/nyanners/clip/OriginalCaringWolfOMGScoots-fOk3zu0cBejFJABb",
+    "channel": "nyanners",
+    "platform": "twitch",
+    "title": "VTuber farts live on stream",
+    "views": 566,
+    "created": 1796521564,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2950440825",
+    "vod_offset": 11470,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_PlacidBusyRadishDancingBaby-0ZtOO-5IDkOHz6hb": {
+    "id": "twitch_PlacidBusyRadishDancingBaby-0ZtOO-5IDkOHz6hb",
+    "url": "https://www.twitch.tv/aryssa614/clip/PlacidBusyRadishDancingBaby-0ZtOO-5IDkOHz6hb",
+    "channel": "aryssa614",
+    "platform": "twitch",
+    "title": "classic littering",
+    "views": 963,
+    "created": 1796485539,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2949959268",
+    "vod_offset": 1681,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_RefinedConcernedCarrotPanicVis-FYMJ-tmaCYD4kWGL": {
+    "id": "twitch_RefinedConcernedCarrotPanicVis-FYMJ-tmaCYD4kWGL",
+    "url": "https://www.twitch.tv/charlyne/clip/RefinedConcernedCarrotPanicVis-FYMJ-tmaCYD4kWGL",
+    "channel": "charlyne",
+    "platform": "twitch",
+    "title": "you are appreciated you are loved you are unique the way you are",
+    "views": 1288,
+    "created": 1796421599,
+    "category": "World of Warcraft",
+    "video_id": "2948938024",
+    "vod_offset": 1592,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_SmoggySteamyHumanCorgiDerp-xMmUGGteIsLsX5fM": {
+    "id": "twitch_SmoggySteamyHumanCorgiDerp-xMmUGGteIsLsX5fM",
+    "url": "https://www.twitch.tv/fl0m/clip/SmoggySteamyHumanCorgiDerp-xMmUGGteIsLsX5fM",
+    "channel": "fl0m",
+    "platform": "twitch",
+    "title": "Streamer Moment",
+    "views": 560,
+    "created": 1796392096,
+    "category": "Counter-Strike",
+    "video_id": "2948624186",
+    "vod_offset": 36106,
+    "cluster": 1,
+    "added": 1796565062
+  },
+  "twitch_SquareCleverKoupreyFreakinStinkin-kuJsELEOSV6JLPpq": {
+    "id": "twitch_SquareCleverKoupreyFreakinStinkin-kuJsELEOSV6JLPpq",
+    "url": "https://www.twitch.tv/playoverwatch/clip/SquareCleverKoupreyFreakinStinkin-kuJsELEOSV6JLPpq",
+    "channel": "playoverwatch",
+    "platform": "twitch",
+    "title": "bliss teabags proper and runs away",
+    "views": 1263,
+    "created": 1796556600,
+    "category": "Overwatch",
+    "video_id": "2950711596",
+    "vod_offset": 27278,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_SquareZealousGiraffeHassaanChop-bSoFy5gJ9aCPRbAN": {
+    "id": "twitch_SquareZealousGiraffeHassaanChop-bSoFy5gJ9aCPRbAN",
+    "url": "https://www.twitch.tv/quickybaby/clip/SquareZealousGiraffeHassaanChop-bSoFy5gJ9aCPRbAN",
+    "channel": "quickybaby",
+    "platform": "twitch",
+    "title": "QB Is Suddenly Good at Chinese",
+    "views": 706,
+    "created": 1796402608,
+    "category": "World of Tanks",
+    "video_id": "2948856405",
+    "vod_offset": 14062,
+    "cluster": 1,
+    "added": 1796565062
+  },
+  "twitch_TriangularStormyIguanaAMPTropPunch-ly5c_4-vCIk453hL": {
+    "id": "twitch_TriangularStormyIguanaAMPTropPunch-ly5c_4-vCIk453hL",
+    "url": "https://www.twitch.tv/ohnepixel/clip/TriangularStormyIguanaAMPTropPunch-ly5c_4-vCIk453hL",
+    "channel": "ohnepixel",
+    "platform": "twitch",
+    "title": "event",
+    "views": 722,
+    "created": 1796504828,
+    "category": "Fortnite",
+    "video_id": "2949940903",
+    "vod_offset": 15020,
+    "cluster": 1,
+    "added": 1796565061
+  },
+  "twitch_WealthySneakyWalrusCharlietheUnicorn-fyS9ivfUmL_mi_Ya": {
+    "id": "twitch_WealthySneakyWalrusCharlietheUnicorn-fyS9ivfUmL_mi_Ya",
+    "url": "https://www.twitch.tv/saruei/clip/WealthySneakyWalrusCharlietheUnicorn-fyS9ivfUmL_mi_Ya",
+    "channel": "saruei",
+    "platform": "twitch",
+    "title": "❄️⌠NEW OUTFIT⌡ -  BLBLABABLABLABAL - !gg !cheeky",
+    "views": 620,
+    "created": 1796496652,
+    "category": "Grand Theft Auto VI",
+    "cluster": 1,
+    "added": 1796565062
   }
 }
