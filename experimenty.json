@@ -3693,6 +3693,53 @@
           "clicks": 1
         }
       }
+    },
+    "fanpage:youtube_mZqrPf71STc_424": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-04T10:53:00+01:00",
+      "due_ts": 1796377980.0,
+      "age_h": 72.7,
+      "views": 398.0,
+      "eng": 1.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 0,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 144,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 20.27,
+          "averageTimeWatched": 9.89,
+          "reach": 123
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "facebook": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.39,
+          "impressions": 254,
+          "reach": 202,
+          "shares": 0,
+          "clicks": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -3703,6 +3750,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1796550736.3724754,
-  "measured_at": "2026-12-06T09:52:16+00:00"
+  "measured_ts": 1796639812.7708645,
+  "measured_at": "2026-12-07T10:36:52+00:00"
 }
