@@ -762,5 +762,15 @@
     ],
     "auto": true,
     "ok": 1
+  },
+  "adrianachechik_": {
+    "cam": [
+      0.1,
+      33.78,
+      23.59,
+      24.86
+    ],
+    "auto": true,
+    "ok": 1
   }
 }
