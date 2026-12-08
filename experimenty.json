@@ -3740,6 +3740,183 @@
           "clicks": 0
         }
       }
+    },
+    "bananas:twitch_CoyTenderDelicataSaltBae-i8lQdxreDY67gR1z": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-05T22:55:00+01:00",
+      "due_ts": 1796507700.0,
+      "age_h": 62.8,
+      "views": 2637.0,
+      "eng": 4.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 102,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 6.25,
+          "averageTimeWatched": 4.03,
+          "reach": 93
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 839,
+          "clicks": 0
+        },
+        "youtube": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0
+        },
+        "facebook": {
+          "reactions": 4,
+          "comments": 0,
+          "engagementRate": 0.29,
+          "impressions": 1695,
+          "reach": 1355,
+          "shares": 0,
+          "clicks": 1
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "bananas:twitch_SpotlessEphemeralTriangleGingerPower-_HAp3ornb3r1Vhny": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-06T03:51:00+01:00",
+      "due_ts": 1796525460.0,
+      "age_h": 57.9,
+      "views": 1779.0,
+      "eng": 1.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 150,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 17.65,
+          "averageTimeWatched": 9.46,
+          "reach": 112
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 1303,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.31,
+          "impressions": 326,
+          "reach": 270,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "fanpage:twitch_RamshacklePolishedIguanaDBstyle-2EAhtVfq2K2kC2ZX": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-05T23:12:00+01:00",
+      "due_ts": 1796508720.0,
+      "age_h": 62.6,
+      "views": 491.0,
+      "eng": 1.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 0,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 157,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 12.61,
+          "averageTimeWatched": 5.69,
+          "reach": 133
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.3,
+          "impressions": 334,
+          "reach": 253,
+          "shares": 0,
+          "clicks": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -3750,6 +3927,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1796639812.7708645,
-  "measured_at": "2026-12-07T10:36:52+00:00"
+  "measured_ts": 1796733937.0015345,
+  "measured_at": "2026-12-08T12:45:37+00:00"
 }
