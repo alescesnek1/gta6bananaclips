@@ -714,6 +714,31 @@
           }
         },
         "built": "2026-12-07T16:49+01:00"
+      },
+      "2026-12-08": {
+        "items": {
+          "stories/20261208/bananas_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-08T18:09:00+01:00",
+            "url": "https://6b17fbe6f5177b9e3f494500--gta6bananaclips-media.netlify.app/stories/20261208/bananas_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b17fbeda3f379b28c9dd31a"
+            },
+            "draft": false
+          },
+          "stories/20261208/bananas_1_rate.jpg": {
+            "kind": "rate",
+            "due": "2026-12-08T23:45:00+01:00",
+            "url": "https://6b17fbe6f5177b9e3f494500--gta6bananaclips-media.netlify.app/stories/20261208/bananas_1_rate.jpg",
+            "alt": "Rate yesterday's #1 clip Sodapoppin Reply with a number from 1 to 10",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b17fbed64c225a48727493f"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-08T13:45+01:00"
       }
     },
     "pool": {
@@ -728,7 +753,8 @@
       "bananas_18.jpg": "2026-11-29",
       "bananas_16.jpg": "2026-11-30",
       "bananas_10.jpg": "2026-12-05",
-      "bananas_08.jpg": "2026-12-06"
+      "bananas_08.jpg": "2026-12-06",
+      "bananas_05.jpg": "2026-12-08"
     },
     "long": {
       "funny-day#1@202611181907": {
@@ -1285,6 +1311,31 @@
           }
         },
         "built": "2026-12-07T16:49+01:00"
+      },
+      "2026-12-08": {
+        "items": {
+          "stories/20261208/fanpage_0_rate.jpg": {
+            "kind": "rate",
+            "due": "2026-12-08T18:03:00+01:00",
+            "url": "https://6b17fbe6f5177b9e3f494500--gta6bananaclips-media.netlify.app/stories/20261208/fanpage_0_rate.jpg",
+            "alt": "Rate this one Caedrel, yesterday Send me a number, 1 to 10",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b17fbee039f2c689bf5e5ef"
+            },
+            "draft": false
+          },
+          "stories/20261208/fanpage_1_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-08T22:06:00+01:00",
+            "url": "https://6b17fbe6f5177b9e3f494500--gta6bananaclips-media.netlify.app/stories/20261208/fanpage_1_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b17fbeea4ce09588b227489"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-08T13:45+01:00"
       }
     },
     "pool": {
@@ -1300,7 +1351,8 @@
       "fanpage_11.jpg": "2026-11-30",
       "fanpage_10.jpg": "2026-12-04",
       "fanpage_06.jpg": "2026-12-06",
-      "fanpage_05.jpg": "2026-12-07"
+      "fanpage_05.jpg": "2026-12-07",
+      "fanpage_02.jpg": "2026-12-08"
     },
     "long": {
       "top-week#2@202611251731": {
