@@ -944,5 +944,40 @@
     "nudity": false,
     "category": "Grand Theft Auto VI",
     "slot": "2026-12-08T14:00:00+01:00"
+  },
+  "twitch_HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99": {
+    "url": "https://6b184edfd78d957148ff9bf6--gta6bananaclips-media.netlify.app/20261208/twitch_HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99.mp4",
+    "path": "20261208/twitch_HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99.mp4",
+    "due": "2026-12-08T20:04:00+01:00",
+    "draft": false,
+    "posts": {
+      "6afc433aece6dfde5ff6749b": "6b184eec7c0d254cb121cf46",
+      "6afc42e6ece6dfde5ff66dca": "6b184eec5c20a29e3c58dbbf",
+      "6afc4429ece6dfde5ff683db": "6b184eed7c0d254cb121cfc6",
+      "6afc4413ece6dfde5ff68286": "6b184eee92559be29290b109",
+      "6afc43ffece6dfde5ff68162": "6b184eeea80e1f4a25cd39c2"
+    },
+    "mb": 7.1,
+    "channel": "samwitch",
+    "platform": "twitch",
+    "score": 1826.1,
+    "hot": false,
+    "rating": 5,
+    "views": 3235,
+    "golden": false,
+    "title": "Samwitch: Showering with jacket on in GTA 6! 😭",
+    "video_id": "2952568024",
+    "vod_offset": 3577,
+    "created": 1796701572,
+    "payoff": "https://6b184edfd78d957148ff9bf6--gta6bananaclips-media.netlify.app/20261208/twitch_HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99_payoff.mp4",
+    "funny": 0.0,
+    "tags": [
+      "rage",
+      "crash"
+    ],
+    "quote": "F*** these hoes.",
+    "nudity": false,
+    "category": "Grand Theft Auto VI",
+    "slot": "2026-12-08T20:00:00+01:00"
   }
 }
