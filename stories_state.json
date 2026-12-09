@@ -757,6 +757,31 @@
           }
         },
         "built": "2026-12-08T13:45+01:00"
+      },
+      "2026-12-09": {
+        "items": {
+          "stories/20261209/bananas_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-09T18:06:00+01:00",
+            "url": "https://6b195d5e3cf0bfcf56f42b11--gta6bananaclips-media.netlify.app/stories/20261209/bananas_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b195d64313d50c2da109b3b"
+            },
+            "draft": false
+          },
+          "stories/20261209/bananas_1_question.jpg": {
+            "kind": "question",
+            "due": "2026-12-10T04:34:00+01:00",
+            "url": "https://6b195d5e3cf0bfcf56f42b11--gta6bananaclips-media.netlify.app/stories/20261209/bananas_1_question.jpg",
+            "alt": "Who was funnier yesterday? Caedrel or Pikabooirl Reply with a name",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b195d65356f3c99d6fcde24"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-09T14:53+01:00"
       }
     },
     "pool": {
@@ -772,7 +797,8 @@
       "bananas_16.jpg": "2026-11-30",
       "bananas_10.jpg": "2026-12-05",
       "bananas_08.jpg": "2026-12-06",
-      "bananas_05.jpg": "2026-12-08"
+      "bananas_05.jpg": "2026-12-08",
+      "bananas_03.jpg": "2026-12-09"
     },
     "long": {
       "funny-day#1@202611181907": {
@@ -1372,6 +1398,41 @@
           }
         },
         "built": "2026-12-08T13:45+01:00"
+      },
+      "2026-12-09": {
+        "items": {
+          "stories/20261209/fanpage_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-09T19:06:00+01:00",
+            "url": "https://6b195d5e3cf0bfcf56f42b11--gta6bananaclips-media.netlify.app/stories/20261209/fanpage_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b195d664d68563c8a04af5e"
+            },
+            "draft": false
+          },
+          "stories/20261209/fanpage_1_rate.jpg": {
+            "kind": "rate",
+            "due": "2026-12-09T22:31:00+01:00",
+            "url": "https://6b195d5e3cf0bfcf56f42b11--gta6bananaclips-media.netlify.app/stories/20261209/fanpage_1_rate.jpg",
+            "alt": "Rate this one Nyanners, yesterday Send me a number, 1 to 10",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b195d66313d50c2da109c55"
+            },
+            "draft": false
+          },
+          "stories/20261209/fanpage_2_question.jpg": {
+            "kind": "question",
+            "due": "2026-12-10T02:56:00+01:00",
+            "url": "https://6b195d5e3cf0bfcf56f42b11--gta6bananaclips-media.netlify.app/stories/20261209/fanpage_2_question.jpg",
+            "alt": "Who made you laugh more? Nyanners or Samwitch Tell me in the replies",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b195d664d68563c8a04afac"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-09T14:53+01:00"
       }
     },
     "pool": {
@@ -1388,7 +1449,8 @@
       "fanpage_10.jpg": "2026-12-04",
       "fanpage_06.jpg": "2026-12-06",
       "fanpage_05.jpg": "2026-12-07",
-      "fanpage_02.jpg": "2026-12-08"
+      "fanpage_02.jpg": "2026-12-08",
+      "fanpage_18.jpg": "2026-12-09"
     },
     "long": {
       "top-week#2@202611251731": {
