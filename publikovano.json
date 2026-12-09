@@ -1709,5 +1709,40 @@
     "nudity": false,
     "category": "World of Warcraft",
     "slot": "2026-12-08T17:00:00+01:00"
+  },
+  "twitch_SmoothExquisitePterodactylTinyFace-PO59GkuhsoUnOHr0": {
+    "url": "https://6b18a19bc80fb06da8ac6063--gta6bananaclips-media.netlify.app/20261208/twitch_SmoothExquisitePterodactylTinyFace-PO59GkuhsoUnOHr0.mp4",
+    "path": "20261208/twitch_SmoothExquisitePterodactylTinyFace-PO59GkuhsoUnOHr0.mp4",
+    "due": "2026-12-09T03:36:00+01:00",
+    "draft": false,
+    "posts": {
+      "6af7142262b70b94b01ac608": "6b18a1a4db94c08c06d93246",
+      "6af713b962b70b94b01ac27e": "6b18a1a5db94c08c06d93283",
+      "6af7155e62b70b94b01ad06f": "6b18a1a6b49ffbcc70611b56",
+      "6af714e862b70b94b01acc7f": "6b18a1a6b87eb98b6dab328a",
+      "6af714d062b70b94b01acbbc": "6b18a1a7c3b2b8bca20581d0"
+    },
+    "mb": 12.2,
+    "channel": "caedrel",
+    "platform": "twitch",
+    "score": 313.7,
+    "hot": false,
+    "rating": 4,
+    "views": 1181,
+    "golden": false,
+    "title": "Caedrel Hits BREAKING POINT In League! 😭",
+    "video_id": "2952763717",
+    "vod_offset": 5094,
+    "created": 1796728909,
+    "payoff": "https://6b18a19bc80fb06da8ac6063--gta6bananaclips-media.netlify.app/20261208/twitch_SmoothExquisitePterodactylTinyFace-PO59GkuhsoUnOHr0_payoff.mp4",
+    "funny": 0.0,
+    "tags": [
+      "rage",
+      "wow"
+    ],
+    "quote": "She's dead and barons in 20 seconds.",
+    "nudity": false,
+    "category": "League of Legends",
+    "slot": "2026-12-09T03:30:00+01:00"
   }
 }
