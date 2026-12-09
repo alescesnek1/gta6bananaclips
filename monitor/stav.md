@@ -1,29 +1,29 @@
-# Monitor GTA6 klipy – 08.12. 20:45 (Praha)
+# Monitor GTA6 klipy – 09.12. 14:35 (Praha)
 
 ## Problémy
-- žádné
+- denne-klipy: poslední úspěšný běh před 524 min (limit 150 min)
 
 ## Běhy (3 h)
-- denne-klipy: ✔ 1  ✖ 0  ⊘ 0  běží 0
+- denne-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - live-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - long-form: ✔ 0  ✖ 0  ⊘ 0  běží 0
-- denne: poslední úspěch před 65 min; live hlídač NEBĚŽÍ
+- denne: poslední úspěch před 524 min; live hlídač NEBĚŽÍ
 
-## Publikace (okno 08.12. 12:00 – 09.12. 12:00)
-- bananas: 1/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 08.12. 17:08, další –
-- fanpage: 2/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 08.12. 20:04, další –
+## Publikace (okno 09.12. 12:00 – 10.12. 12:00)
+- bananas: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 09.12. 03:36, další –
+- fanpage: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 08.12. 20:04, další –
 
 ## Výkon (Buffer, 48 h)
-- změřeno 35 z 35 postů
+- změřeno 30 z 30 postů
 - top 5:
-  - 56 251 zhl. · goddesstota · twitter · bananas · 44.6 h · twitch_AstuteRudeHareVoHiYo-BZs9vjhr1rdulRph
-  - 2 784 zhl. · goddesstota · facebook · bananas · 44.6 h · twitch_AstuteRudeHareVoHiYo-BZs9vjhr1rdulRph
-  - 2 267 zhl. · adrianachechik_ · twitter · bananas · 37.0 h · twitch_PiliableTsundereWoodcockHumbleLife-FxPjok91vmAkhXTl
-  - 871 zhl. · sodapoppin · twitter · bananas · 25.9 h · twitch_SpunkyTacitHornetPoooound-RuSXWG2uq7-lvxiV
-  - 291 zhl. · caedrel · facebook · fanpage · 17.3 h · twitch_TentativeLivelyGazelleRickroll-Gow9tsFeo2rMsr9W
-- průměr bananas: facebook 810 (4), instagram 96 (4), threads 0 (4), tiktok 0 (4), twitter 14 847 (4)
-- průměr fanpage: facebook 97 (3), instagram 52 (3), threads 0 (3), tiktok 0 (3), twitter 1 (3)
-- nejnovější (zhl./h): samwitch 0/h (0.7 h), pikabooirl 0/h (3.6 h), nyanners 4/h (6.6 h), caedrel 24/h (17.3 h), sodapoppin 48/h (25.9 h)
+  - 1 430 zhl. · sodapoppin · twitter · bananas · 43.7 h · twitch_SpunkyTacitHornetPoooound-RuSXWG2uq7-lvxiV
+  - 1 264 zhl. · samwitch · facebook · fanpage · 18.5 h · twitch_HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99
+  - 733 zhl. · pikabooirl · facebook · bananas · 21.5 h · twitch_StrangeModernPanUnSane-NN_7nROjafEr6dFd
+  - 509 zhl. · pikabooirl · twitter · bananas · 21.5 h · twitch_StrangeModernPanUnSane-NN_7nROjafEr6dFd
+  - 300 zhl. · caedrel · facebook · fanpage · 35.1 h · twitch_TentativeLivelyGazelleRickroll-Gow9tsFeo2rMsr9W
+- průměr bananas: facebook 389 (3), instagram 154 (3), threads 0 (3), tiktok 0 (3), twitter 727 (3)
+- průměr fanpage: facebook 542 (3), instagram 148 (3), threads 0 (3), tiktok 0 (3), twitter 4 (3)
+- nejnovější (zhl./h): caedrel 55/h (11.0 h), samwitch 78/h (18.5 h), pikabooirl 65/h (21.5 h), nyanners 9/h (24.4 h), caedrel 12/h (35.1 h)
 
 ## Netlify
-- deploye 24 h: 8; měsíc 2.0 GB (soft 85, hard 100, rozpočet 100)
+- deploye 24 h: 6; měsíc 2.1 GB (soft 85, hard 100, rozpočet 100)

@@ -1,10 +1,10 @@
 {
-  "cas": "2026-12-08T20:45:32+01:00",
+  "cas": "2026-12-09T14:35:12+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
       "denne-klipy": {
-        "success": 1,
+        "success": 0,
         "failure": 0,
         "cancelled": 0,
         "bezi": 0,
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-08T18:40:30+00:00",
-    "denne_uspech_pred_min": 65,
+    "denne_posledni_uspech": "2026-12-09T04:51:25+00:00",
+    "denne_uspech_pred_min": 524,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "08.12. 12:00 – 09.12. 12:00",
-    "den": "2026-12-08",
+    "okno": "09.12. 12:00 – 10.12. 12:00",
+    "den": "2026-12-09",
     "znacky": {
       "bananas": {
-        "postu": 1,
+        "postu": 0,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -44,11 +44,11 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-12-08T17:08:00+01:00",
+        "posledni": "2026-12-09T03:36:00+01:00",
         "dalsi": null
       },
       "fanpage": {
-        "postu": 2,
+        "postu": 0,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -62,53 +62,8 @@
     }
   },
   "vykon": {
-    "zmereno": 35,
+    "zmereno": 30,
     "top5": [
-      {
-        "znacka": "bananas",
-        "klip": "twitch_AstuteRudeHareVoHiYo-BZs9vjhr1rdulRph",
-        "streamer": "goddesstota",
-        "sit": "twitter",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-07T00:11:00+01:00",
-        "stari_h": 44.6,
-        "views": 56251,
-        "likes": 1182,
-        "comments": 0,
-        "shares": 74,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_AstuteRudeHareVoHiYo-BZs9vjhr1rdulRph",
-        "streamer": "goddesstota",
-        "sit": "facebook",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-07T00:11:00+01:00",
-        "stari_h": 44.6,
-        "views": 2784,
-        "likes": 10,
-        "comments": 1,
-        "shares": 1,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_PiliableTsundereWoodcockHumbleLife-FxPjok91vmAkhXTl",
-        "streamer": "adrianachechik_",
-        "sit": "twitter",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-07T07:44:00+01:00",
-        "stari_h": 37.0,
-        "views": 2267,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
       {
         "znacka": "bananas",
         "klip": "twitch_SpunkyTacitHornetPoooound-RuSXWG2uq7-lvxiV",
@@ -117,8 +72,53 @@
         "hot": false,
         "live": false,
         "due": "2026-12-07T18:52:00+01:00",
-        "stari_h": 25.9,
-        "views": 871,
+        "stari_h": 43.7,
+        "views": 1430,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "fanpage",
+        "klip": "twitch_HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99",
+        "streamer": "samwitch",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-08T20:04:00+01:00",
+        "stari_h": 18.5,
+        "views": 1264,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_StrangeModernPanUnSane-NN_7nROjafEr6dFd",
+        "streamer": "pikabooirl",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-08T17:08:00+01:00",
+        "stari_h": 21.5,
+        "views": 733,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_StrangeModernPanUnSane-NN_7nROjafEr6dFd",
+        "streamer": "pikabooirl",
+        "sit": "twitter",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-08T17:08:00+01:00",
+        "stari_h": 21.5,
+        "views": 509,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -132,8 +132,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-08T03:28:00+01:00",
-        "stari_h": 17.3,
-        "views": 291,
+        "stari_h": 35.1,
+        "views": 300,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -143,27 +143,27 @@
     "prumer": {
       "bananas": {
         "instagram": {
-          "n": 4,
-          "views": 96,
+          "n": 3,
+          "views": 154,
           "likes": 0
         },
         "twitter": {
-          "n": 4,
-          "views": 14847,
-          "likes": 296
+          "n": 3,
+          "views": 727,
+          "likes": 0
         },
         "facebook": {
-          "n": 4,
-          "views": 810,
-          "likes": 3
+          "n": 3,
+          "views": 389,
+          "likes": 0
         },
         "tiktok": {
-          "n": 4,
+          "n": 3,
           "views": 0,
           "likes": 0
         },
         "threads": {
-          "n": 4,
+          "n": 3,
           "views": 0,
           "likes": 0
         }
@@ -171,12 +171,12 @@
       "fanpage": {
         "twitter": {
           "n": 3,
-          "views": 1,
+          "views": 4,
           "likes": 0
         },
         "instagram": {
           "n": 3,
-          "views": 52,
+          "views": 148,
           "likes": 0
         },
         "threads": {
@@ -191,68 +191,78 @@
         },
         "facebook": {
           "n": 3,
-          "views": 97,
+          "views": 542,
           "likes": 0
         }
       }
     },
     "nejnovejsi": [
       {
+        "znacka": "bananas",
+        "klip": "twitch_SmoothExquisitePterodactylTinyFace-PO59GkuhsoUnOHr0",
+        "streamer": "caedrel",
+        "stari_h": 11.0,
+        "views": 610,
+        "views_za_h": 55
+      },
+      {
         "znacka": "fanpage",
         "klip": "twitch_HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99",
         "streamer": "samwitch",
-        "stari_h": 0.7,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 18.5,
+        "views": 1438,
+        "views_za_h": 78
       },
       {
         "znacka": "bananas",
         "klip": "twitch_StrangeModernPanUnSane-NN_7nROjafEr6dFd",
         "streamer": "pikabooirl",
-        "stari_h": 3.6,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 21.5,
+        "views": 1404,
+        "views_za_h": 65
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_CarelessRenownedAntelopeBuddhaBar-C_5bY42mz0bqBxL6",
         "streamer": "nyanners",
-        "stari_h": 6.6,
-        "views": 26,
-        "views_za_h": 4
+        "stari_h": 24.4,
+        "views": 211,
+        "views_za_h": 9
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_TentativeLivelyGazelleRickroll-Gow9tsFeo2rMsr9W",
         "streamer": "caedrel",
-        "stari_h": 17.3,
-        "views": 423,
-        "views_za_h": 24
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_SpunkyTacitHornetPoooound-RuSXWG2uq7-lvxiV",
-        "streamer": "sodapoppin",
-        "stari_h": 25.9,
-        "views": 1238,
-        "views_za_h": 48
+        "stari_h": 35.1,
+        "views": 435,
+        "views_za_h": 12
       }
     ],
     "chybi_klice": 0,
     "chyby": [],
-    "postu_celkem": 35,
+    "postu_celkem": 30,
     "nenalezeno": 0
   },
   "netlify": {
-    "gb_mesic": 2.0,
+    "gb_mesic": 2.1,
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 8
+    "deploye_24h": 6
   },
   "sit_data": null,
-  "alerty": [],
+  "alerty": [
+    {
+      "klic": "denne_stary",
+      "text": "denne-klipy: poslední úspěšný běh před 524 min (limit 150 min)"
+    }
+  ],
   "denni_odeslano": "2026-12-07",
-  "alerty_stav": {},
-  "podpis": ""
+  "alerty_stav": {
+    "denne_stary": {
+      "od": "2026-12-09T14:35:12.445069+01:00",
+      "poslano": "2026-12-09T14:35:12+01:00"
+    }
+  },
+  "podpis": "denne_stary"
 }
