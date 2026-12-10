@@ -4145,6 +4145,120 @@
           "clicks": 0
         }
       }
+    },
+    "bananas:twitch_SpunkyTacitHornetPoooound-RuSXWG2uq7-lvxiV": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-07T18:52:00+01:00",
+      "due_ts": 1796665920.0,
+      "age_h": 64.6,
+      "views": 2199.0,
+      "eng": 1.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 147,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 12.77,
+          "averageTimeWatched": 7.51,
+          "reach": 102
+        },
+        "twitter": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.16,
+          "reposts": 0,
+          "impressions": 1830,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 222,
+          "reach": 188,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "fanpage:twitch_TentativeLivelyGazelleRickroll-Gow9tsFeo2rMsr9W": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-08T03:28:00+01:00",
+      "due_ts": 1796696880.0,
+      "age_h": 56.0,
+      "views": 435.0,
+      "eng": 0.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 0,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 135,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 11.07,
+          "averageTimeWatched": 6.21,
+          "reach": 106
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 300,
+          "reach": 243,
+          "shares": 0,
+          "clicks": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -4155,6 +4269,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1796824424.7502983,
-  "measured_at": "2026-12-09T13:53:44+00:00"
+  "measured_ts": 1796898418.1590817,
+  "measured_at": "2026-12-10T10:26:58+00:00"
 }
