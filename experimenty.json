@@ -4259,6 +4259,234 @@
           "clicks": 0
         }
       }
+    },
+    "bananas:twitch_StrangeModernPanUnSane-NN_7nROjafEr6dFd": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-08T17:08:00+01:00",
+      "due_ts": 1796746080.0,
+      "age_h": 62.3,
+      "views": 2005.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 161,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 19.59,
+          "averageTimeWatched": 10.69,
+          "reach": 109
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 1059,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 784,
+          "reach": 585,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "bananas:twitch_SmoothExquisitePterodactylTinyFace-PO59GkuhsoUnOHr0": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-09T03:36:00+01:00",
+      "due_ts": 1796783760.0,
+      "age_h": 51.9,
+      "views": 1278.0,
+      "eng": 1.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 154,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 14.99,
+          "averageTimeWatched": 8.18,
+          "reach": 111
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0.11,
+          "reposts": 0,
+          "impressions": 908,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.93,
+          "impressions": 216,
+          "reach": 197,
+          "shares": 0,
+          "clicks": 1
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "fanpage:twitch_CarelessRenownedAntelopeBuddhaBar-C_5bY42mz0bqBxL6": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-08T14:10:00+01:00",
+      "due_ts": 1796735400.0,
+      "age_h": 65.3,
+      "views": 215.0,
+      "eng": 1.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 14.29,
+          "reposts": 0,
+          "impressions": 7,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.83,
+          "views": 145,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 11.94,
+          "averageTimeWatched": 5.97,
+          "reach": 120
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 63,
+          "reach": 46,
+          "shares": 0,
+          "clicks": 0
+        }
+      }
+    },
+    "fanpage:twitch_HeadstrongCarelessFungusKeepo-phapPP5kzJLOua99": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-08T20:04:00+01:00",
+      "due_ts": 1796756640.0,
+      "age_h": 59.4,
+      "views": 1455.0,
+      "eng": 0.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 17,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 167,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 16.63,
+          "averageTimeWatched": 7.73,
+          "reach": 128
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0.31,
+          "impressions": 1271,
+          "reach": 943,
+          "shares": 0,
+          "clicks": 4
+        }
+      }
     }
   },
   "concepts": {},
@@ -4269,6 +4497,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1796898418.1590817,
-  "measured_at": "2026-12-10T10:26:58+00:00"
+  "measured_ts": 1796970519.0876217,
+  "measured_at": "2026-12-11T06:28:39+00:00"
 }
