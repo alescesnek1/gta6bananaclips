@@ -834,6 +834,41 @@
           }
         },
         "built": "2026-12-11T12:39+01:00"
+      },
+      "2026-12-12": {
+        "items": {
+          "stories/20261212/bananas_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-12T19:41:00+01:00",
+            "url": "https://6b1d65085e09feb04fbabb6a--gta6bananaclips-media.netlify.app/stories/20261212/bananas_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b1d650ff30f22d706d2d958"
+            },
+            "draft": false
+          },
+          "stories/20261212/bananas_1_guess.jpg": {
+            "kind": "guess",
+            "due": "2026-12-12T22:43:00+01:00",
+            "url": "https://6b1d65085e09feb04fbabb6a--gta6bananaclips-media.netlify.app/stories/20261212/bananas_1_guess.jpg",
+            "alt": "Guess the banana score Tminnzy's clip from yesterday Reply with your guess, 1 to 10",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b1d6510e4127730e16b15bc"
+            },
+            "draft": false
+          },
+          "stories/20261212/bananas_2_question.jpg": {
+            "kind": "question",
+            "due": "2026-12-13T02:14:00+01:00",
+            "url": "https://6b1d65085e09feb04fbabb6a--gta6bananaclips-media.netlify.app/stories/20261212/bananas_2_question.jpg",
+            "alt": "Who was funnier yesterday? CaseOh or Erobb221 Reply with a name",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b1d65106424bceeb223b6cb"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-12T16:15+01:00"
       }
     },
     "pool": {
@@ -851,7 +886,8 @@
       "bananas_08.jpg": "2026-12-06",
       "bananas_05.jpg": "2026-12-08",
       "bananas_03.jpg": "2026-12-09",
-      "bananas_13.jpg": "2026-12-11"
+      "bananas_13.jpg": "2026-12-11",
+      "bananas_17.jpg": "2026-12-12"
     },
     "long": {
       "funny-day#1@202611181907": {
@@ -1510,6 +1546,31 @@
           }
         },
         "built": "2026-12-11T12:39+01:00"
+      },
+      "2026-12-12": {
+        "items": {
+          "stories/20261212/fanpage_0_rate.jpg": {
+            "kind": "rate",
+            "due": "2026-12-12T17:38:00+01:00",
+            "url": "https://6b1d65085e09feb04fbabb6a--gta6bananaclips-media.netlify.app/stories/20261212/fanpage_0_rate.jpg",
+            "alt": "Rate this one Bewitching, yesterday Send me a number, 1 to 10",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b1d6511669944ad5fdf1892"
+            },
+            "draft": false
+          },
+          "stories/20261212/fanpage_1_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-12T21:09:00+01:00",
+            "url": "https://6b1d65085e09feb04fbabb6a--gta6bananaclips-media.netlify.app/stories/20261212/fanpage_1_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b1d6511f30f22d706d2dc07"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-12T16:15+01:00"
       }
     },
     "pool": {
@@ -1528,7 +1589,8 @@
       "fanpage_05.jpg": "2026-12-07",
       "fanpage_02.jpg": "2026-12-08",
       "fanpage_18.jpg": "2026-12-09",
-      "fanpage_04.jpg": "2026-12-11"
+      "fanpage_04.jpg": "2026-12-11",
+      "fanpage_09.jpg": "2026-12-12"
     },
     "long": {
       "top-week#2@202611251731": {
