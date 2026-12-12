@@ -4487,6 +4487,69 @@
           "clicks": 4
         }
       }
+    },
+    "bananas:twitch_TiredDifferentNikudonNinjaGrumpy-UjU1M6xdzYvoxolS": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-09T16:57:00+01:00",
+      "due_ts": 1796831820.0,
+      "age_h": 61.1,
+      "views": 1179.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 168,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 19.04,
+          "averageTimeWatched": 11.2,
+          "reach": 102
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 755,
+          "clicks": 0
+        },
+        "youtube": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 256,
+          "reach": 227,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -4497,6 +4560,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1796970519.0876217,
-  "measured_at": "2026-12-11T06:28:39+00:00"
+  "measured_ts": 1797051800.9451792,
+  "measured_at": "2026-12-12T05:03:20+00:00"
 }
