@@ -1,30 +1,29 @@
-# Monitor GTA6 klipy – 11.12. 18:06 (Praha)
+# Monitor GTA6 klipy – 12.12. 11:17 (Praha)
 
 ## Problémy
-- denne-klipy: poslední úspěšný běh před 327 min (limit 150 min)
-- bananas: nic nepublikováno 4+ h (poslední post 11.12. 13:50)
-- fanpage: nic nepublikováno 4+ h (poslední post 08.12. 20:04)
+- denne-klipy: poslední úspěšný běh před 314 min (limit 150 min)
 
 ## Běhy (3 h)
 - denne-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - live-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - long-form: ✔ 0  ✖ 0  ⊘ 0  běží 0
-- denne: poslední úspěch před 327 min; live hlídač NEBĚŽÍ
+- denne: poslední úspěch před 314 min; live hlídač NEBĚŽÍ
 
 ## Publikace (okno 11.12. 12:00 – 12.12. 12:00)
-- bananas: 1/10–12 (+0 navíc), hot 0, hvězdy 1, live 0; poslední 11.12. 13:50, další –
-- fanpage: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 08.12. 20:04, další –
+- bananas: 3/10–12 (+0 navíc), hot 0, hvězdy 1, live 0; poslední 12.12. 07:51, další –
+- fanpage: 1/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 12.12. 02:17, další –
 
 ## Výkon (Buffer, 48 h)
-- změřeno 10 z 10 postů
+- změřeno 25 z 25 postů
 - top 5:
-  - 67 zhl. · charlyne · instagram · bananas · 9.7 h · twitch_DeterminedArbitrarySlothCoolStoryBro-HxF9cpayEXNMatfp
-  - 50 zhl. · charlyne · twitter · bananas · 9.7 h · twitch_DeterminedArbitrarySlothCoolStoryBro-HxF9cpayEXNMatfp
-  - 8 zhl. · charlyne · facebook · bananas · 9.7 h · twitch_DeterminedArbitrarySlothCoolStoryBro-HxF9cpayEXNMatfp
-  - 1 zhl. · charlyne · threads · bananas · 9.7 h · twitch_DeterminedArbitrarySlothCoolStoryBro-HxF9cpayEXNMatfp
-  - 0 zhl. · caseoh_ · instagram · bananas · 4.3 h · twitch_LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ
-- průměr bananas: facebook 4 (2), instagram 34 (2), threads 0 (2), tiktok 0 (2), twitter 25 (2)
-- nejnovější (zhl./h): caseoh_ 0/h (4.3 h), charlyne 13/h (9.7 h)
+  - 235 zhl. · bewitching · facebook · fanpage · 9.0 h · twitch_GeniusLitigiousBillOSfrog-fKiRQNgs_8GSWun_
+  - 233 zhl. · charlyne · twitter · bananas · 26.9 h · twitch_DeterminedArbitrarySlothCoolStoryBro-HxF9cpayEXNMatfp
+  - 226 zhl. · tminnzy · facebook · bananas · 9.0 h · twitch_OnerousLuckyWatermelonRedCoat-6L6_8TXgCrzVFvRl
+  - 221 zhl. · charlyne · facebook · bananas · 26.9 h · twitch_DeterminedArbitrarySlothCoolStoryBro-HxF9cpayEXNMatfp
+  - 157 zhl. · caseoh_ · twitter · bananas · 21.5 h · twitch_LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ
+- průměr bananas: facebook 112 (4), instagram 74 (4), threads 0 (4), tiktok 0 (4), twitter 112 (4)
+- průměr fanpage: facebook 235 (1), instagram 93 (1), threads 0 (1), tiktok 0 (1), twitter 75 (1)
+- nejnovější (zhl./h): erobb221 4/h (3.4 h), tminnzy 35/h (9.0 h), bewitching 45/h (9.0 h), caseoh_ 14/h (21.5 h), charlyne 21/h (26.9 h)
 
 ## Netlify
-- deploye 24 h: 4; měsíc 2.4 GB (soft 85, hard 100, rozpočet 100)
+- deploye 24 h: 8; měsíc 2.6 GB (soft 85, hard 100, rozpočet 100)
