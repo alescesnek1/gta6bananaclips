@@ -887,6 +887,31 @@
           }
         },
         "built": "2026-12-12T16:15+01:00"
+      },
+      "2026-12-13": {
+        "items": {
+          "stories/20261213/bananas_1_guess.jpg": {
+            "kind": "guess",
+            "due": "2026-12-14T02:13:00+01:00",
+            "url": "https://6b1f3445c48105037dfee4af--gta6bananaclips-media.netlify.app/stories/20261213/bananas_1_guess.jpg",
+            "alt": "Guess the banana score Ronarray's clip from yesterday Reply with your guess, 1 to 10",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b1f344e5f81751efe39df12"
+            },
+            "draft": false
+          },
+          "stories/20261213/bananas_2_question.jpg": {
+            "kind": "question",
+            "due": "2026-12-14T07:48:00+01:00",
+            "url": "https://6b1f3445c48105037dfee4af--gta6bananaclips-media.netlify.app/stories/20261213/bananas_2_question.jpg",
+            "alt": "Who was funnier yesterday? Alkaizerx or Angormus Reply with a name",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b1f344ecc218f1d97d79795"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-14T01:11+01:00"
       }
     },
     "pool": {
@@ -1598,6 +1623,31 @@
           }
         },
         "built": "2026-12-12T16:15+01:00"
+      },
+      "2026-12-13": {
+        "items": {
+          "stories/20261213/fanpage_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-14T02:57:00+01:00",
+            "url": "https://6b1f3445c48105037dfee4af--gta6bananaclips-media.netlify.app/stories/20261213/fanpage_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b1f344f5764005428abd34c"
+            },
+            "draft": false
+          },
+          "stories/20261213/fanpage_1_rate.jpg": {
+            "kind": "rate",
+            "due": "2026-12-14T07:48:00+01:00",
+            "url": "https://6b1f3445c48105037dfee4af--gta6bananaclips-media.netlify.app/stories/20261213/fanpage_1_rate.jpg",
+            "alt": "Rate this one Happyhappygal, yesterday Send me a number, 1 to 10",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b1f344fbee0e9daae0ff2e6"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-14T01:11+01:00"
       }
     },
     "pool": {
@@ -1617,7 +1667,8 @@
       "fanpage_02.jpg": "2026-12-08",
       "fanpage_18.jpg": "2026-12-09",
       "fanpage_04.jpg": "2026-12-11",
-      "fanpage_09.jpg": "2026-12-12"
+      "fanpage_09.jpg": "2026-12-12",
+      "fanpage_14.jpg": "2026-12-13"
     },
     "long": {
       "top-week#2@202611251731": {
