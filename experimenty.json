@@ -4835,6 +4835,240 @@
           "clicks": 0
         }
       }
+    },
+    "bananas:twitch_AbstemiousDiligentPorcupineHassaanChop-ymD9Tp30gDg05Wm7": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-12T16:48:00+01:00",
+      "due_ts": 1797090480.0,
+      "age_h": 68.2,
+      "views": 642.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 117,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 8.46,
+          "averageTimeWatched": 5.13,
+          "reach": 100
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0.33,
+          "reposts": 0,
+          "impressions": 299,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 218,
+          "reach": 193,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 8,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "bananas:twitch_ImportantRamshackleEchidnaHumbleLife-CsO6HObaBdfn5u_f": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-12T23:16:00+01:00",
+      "due_ts": 1797113760.0,
+      "age_h": 61.8,
+      "views": 1366.0,
+      "eng": 4.0,
+      "nets": {
+        "instagram": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.96,
+          "views": 122,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 9.99,
+          "averageTimeWatched": 5.6,
+          "reach": 104
+        },
+        "twitter": {
+          "reactions": 1,
+          "comments": 1,
+          "engagementRate": 0.88,
+          "reposts": 0,
+          "impressions": 340,
+          "clicks": 0
+        },
+        "youtube": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.17,
+          "views": 573
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 2.13,
+          "impressions": 329,
+          "reach": 309,
+          "shares": 0,
+          "clicks": 7
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0.05,
+          "averageTimeWatched": 3.42
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "bananas:twitch_GorgeousCrunchyWhaleImGlitch-wRMXDSJprYn650DN": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-13T08:14:00+01:00",
+      "due_ts": 1797146040.0,
+      "age_h": 52.8,
+      "views": 637.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 115,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 7.18,
+          "averageTimeWatched": 4.22,
+          "reach": 101
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 314,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 205,
+          "reach": 180,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0.02,
+          "averageTimeWatched": 1.04
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 2,
+          "quotes": 0,
+          "reposts": 0
+        }
+      }
+    },
+    "fanpage:twitch_DeadInspiringSoymilkAsianGlow-DEsJWoXK9FGtP4m6": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-13T08:20:00+01:00",
+      "due_ts": 1797146400.0,
+      "age_h": 52.7,
+      "views": 565.0,
+      "eng": 0.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 57,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 204,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 16.19,
+          "averageTimeWatched": 6.56,
+          "reach": 147
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0.33,
+          "impressions": 304,
+          "reach": 221,
+          "shares": 0,
+          "clicks": 1
+        }
+      }
     }
   },
   "concepts": {},
@@ -4845,6 +5079,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1797258066.8295803,
-  "measured_at": "2026-12-14T14:21:06+00:00"
+  "measured_ts": 1797336122.869521,
+  "measured_at": "2026-12-15T12:02:02+00:00"
 }
