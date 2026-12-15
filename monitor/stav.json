@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-14T17:20:26+01:00",
+  "cas": "2026-12-15T15:48:19+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-14T14:21:13+00:00",
-    "denne_uspech_pred_min": 119,
+    "denne_posledni_uspech": "2026-12-15T13:38:12+00:00",
+    "denne_uspech_pred_min": 70,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "14.12. 12:00 – 15.12. 12:00",
-    "den": "2026-12-14",
+    "okno": "15.12. 12:00 – 16.12. 12:00",
+    "den": "2026-12-15",
     "znacky": {
       "bananas": {
-        "postu": 0,
+        "postu": 1,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -44,7 +44,7 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-12-14T01:48:00+01:00",
+        "posledni": "2026-12-15T13:56:00+01:00",
         "dalsi": null
       },
       "fanpage": {
@@ -62,7 +62,7 @@
     }
   },
   "vykon": {
-    "zmereno": 27,
+    "zmereno": 16,
     "top5": [
       {
         "znacka": "bananas",
@@ -72,7 +72,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-14T01:31:00+01:00",
-        "stari_h": 15.8,
+        "stari_h": 38.3,
         "views": 962,
         "likes": 6,
         "comments": 0,
@@ -81,14 +81,14 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_ImportantRamshackleEchidnaHumbleLife-CsO6HObaBdfn5u_f",
-        "streamer": "ronarray",
-        "sit": "youtube",
+        "klip": "top4_2026-12-13_1",
+        "streamer": "top4",
+        "sit": "facebook",
         "hot": false,
         "live": false,
-        "due": "2026-12-12T23:16:00+01:00",
-        "stari_h": 42.1,
-        "views": 573,
+        "due": "2026-12-14T01:31:00+01:00",
+        "stari_h": 38.3,
+        "views": 939,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -96,46 +96,46 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_ImportantRamshackleEchidnaHumbleLife-CsO6HObaBdfn5u_f",
-        "streamer": "ronarray",
+        "klip": "twitch_IcyEmpathicEggKAPOW-MFQi4Y1pdmdu9-bf",
+        "streamer": "yogscast",
         "sit": "facebook",
         "hot": false,
         "live": false,
-        "due": "2026-12-12T23:16:00+01:00",
-        "stari_h": 42.1,
-        "views": 329,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_DeadInspiringSoymilkAsianGlow-DEsJWoXK9FGtP4m6",
-        "streamer": "happyhappygal",
-        "sit": "facebook",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-13T08:20:00+01:00",
-        "stari_h": 33.0,
-        "views": 297,
-        "likes": 0,
+        "due": "2026-12-14T01:48:00+01:00",
+        "stari_h": 38.0,
+        "views": 200,
+        "likes": 2,
         "comments": 0,
         "shares": 0,
         "saves": 0
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_ImportantRamshackleEchidnaHumbleLife-CsO6HObaBdfn5u_f",
-        "streamer": "ronarray",
+        "klip": "twitch_IcyEmpathicEggKAPOW-MFQi4Y1pdmdu9-bf",
+        "streamer": "yogscast",
         "sit": "twitter",
         "hot": false,
         "live": false,
-        "due": "2026-12-12T23:16:00+01:00",
-        "stari_h": 42.1,
-        "views": 292,
+        "due": "2026-12-14T01:48:00+01:00",
+        "stari_h": 38.0,
+        "views": 131,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_IcyEmpathicEggKAPOW-MFQi4Y1pdmdu9-bf",
+        "streamer": "yogscast",
+        "sit": "instagram",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-14T01:48:00+01:00",
+        "stari_h": 38.0,
+        "views": 126,
         "likes": 1,
-        "comments": 1,
+        "comments": 0,
         "shares": 0,
         "saves": 0
       }
@@ -143,60 +143,33 @@
     "prumer": {
       "bananas": {
         "instagram": {
-          "n": 4,
-          "views": 112,
+          "n": 3,
+          "views": 79,
           "likes": 0
         },
         "twitter": {
-          "n": 4,
-          "views": 149,
+          "n": 3,
+          "views": 85,
           "likes": 0
         },
         "youtube": {
-          "n": 2,
-          "views": 768,
-          "likes": 4
+          "n": 1,
+          "views": 962,
+          "likes": 6
         },
         "facebook": {
-          "n": 4,
-          "views": 82,
-          "likes": 0
+          "n": 3,
+          "views": 380,
+          "likes": 1
         },
         "tiktok": {
-          "n": 4,
+          "n": 3,
           "views": 1,
           "likes": 0
         },
         "threads": {
-          "n": 4,
-          "views": 1,
-          "likes": 0
-        }
-      },
-      "fanpage": {
-        "twitter": {
-          "n": 1,
-          "views": 38,
-          "likes": 0
-        },
-        "instagram": {
-          "n": 1,
-          "views": 204,
-          "likes": 0
-        },
-        "threads": {
-          "n": 1,
+          "n": 3,
           "views": 0,
-          "likes": 0
-        },
-        "tiktok": {
-          "n": 1,
-          "views": 0,
-          "likes": 0
-        },
-        "facebook": {
-          "n": 1,
-          "views": 297,
           "likes": 0
         }
       }
@@ -204,56 +177,40 @@
     "nejnovejsi": [
       {
         "znacka": "bananas",
+        "klip": "twitch_FlaccidSplendidFerretGOWSkull-Xsk-g7860Xxp54Yo",
+        "streamer": "payo",
+        "stari_h": 1.9,
+        "views": 0,
+        "views_za_h": 0
+      },
+      {
+        "znacka": "bananas",
         "klip": "twitch_IcyEmpathicEggKAPOW-MFQi4Y1pdmdu9-bf",
         "streamer": "yogscast",
-        "stari_h": 15.5,
-        "views": 158,
-        "views_za_h": 10
+        "stari_h": 38.0,
+        "views": 458,
+        "views_za_h": 12
       },
       {
         "znacka": "bananas",
         "klip": "top4_2026-12-13_1",
         "streamer": "top4",
-        "stari_h": 15.8,
-        "views": 1077,
-        "views_za_h": 68
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_DeadInspiringSoymilkAsianGlow-DEsJWoXK9FGtP4m6",
-        "streamer": "happyhappygal",
-        "stari_h": 33.0,
-        "views": 539,
-        "views_za_h": 16
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_GorgeousCrunchyWhaleImGlitch-wRMXDSJprYn650DN",
-        "streamer": "alkaizerx",
-        "stari_h": 33.1,
-        "views": 360,
-        "views_za_h": 11
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_ImportantRamshackleEchidnaHumbleLife-CsO6HObaBdfn5u_f",
-        "streamer": "ronarray",
-        "stari_h": 42.1,
-        "views": 1318,
-        "views_za_h": 31
+        "stari_h": 38.3,
+        "views": 2139,
+        "views_za_h": 56
       }
     ],
     "chybi_klice": 0,
     "chyby": [],
-    "postu_celkem": 27,
+    "postu_celkem": 16,
     "nenalezeno": 0
   },
   "netlify": {
-    "gb_mesic": 3.1,
+    "gb_mesic": 3.2,
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 4
+    "deploye_24h": 3
   },
   "sit_data": null,
   "alerty": [],

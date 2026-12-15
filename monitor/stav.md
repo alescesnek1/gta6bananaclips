@@ -1,4 +1,4 @@
-# Monitor GTA6 klipy – 14.12. 17:20 (Praha)
+# Monitor GTA6 klipy – 15.12. 15:48 (Praha)
 
 ## Problémy
 - žádné
@@ -7,23 +7,22 @@
 - denne-klipy: ✔ 1  ✖ 0  ⊘ 0  běží 0
 - live-klipy: ✔ 0  ✖ 0  ⊘ 0  běží 0
 - long-form: ✔ 0  ✖ 0  ⊘ 0  běží 0
-- denne: poslední úspěch před 119 min; live hlídač NEBĚŽÍ
+- denne: poslední úspěch před 70 min; live hlídač NEBĚŽÍ
 
-## Publikace (okno 14.12. 12:00 – 15.12. 12:00)
-- bananas: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 14.12. 01:48, další –
+## Publikace (okno 15.12. 12:00 – 16.12. 12:00)
+- bananas: 1/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 15.12. 13:56, další –
 - fanpage: 0/10–12 (+0 navíc), hot 0, hvězdy 0, live 0; poslední 13.12. 08:20, další –
 
 ## Výkon (Buffer, 48 h)
-- změřeno 27 z 27 postů
+- změřeno 16 z 16 postů
 - top 5:
-  - 962 zhl. · top4 · youtube · bananas · 15.8 h · top4_2026-12-13_1
-  - 573 zhl. · ronarray · youtube · bananas · 42.1 h · twitch_ImportantRamshackleEchidnaHumbleLife-CsO6HObaBdfn5u_f
-  - 329 zhl. · ronarray · facebook · bananas · 42.1 h · twitch_ImportantRamshackleEchidnaHumbleLife-CsO6HObaBdfn5u_f
-  - 297 zhl. · happyhappygal · facebook · fanpage · 33.0 h · twitch_DeadInspiringSoymilkAsianGlow-DEsJWoXK9FGtP4m6
-  - 292 zhl. · ronarray · twitter · bananas · 42.1 h · twitch_ImportantRamshackleEchidnaHumbleLife-CsO6HObaBdfn5u_f
-- průměr bananas: facebook 82 (4), instagram 112 (4), threads 1 (4), tiktok 1 (4), twitter 149 (4), youtube 768 (2)
-- průměr fanpage: facebook 297 (1), instagram 204 (1), threads 0 (1), tiktok 0 (1), twitter 38 (1)
-- nejnovější (zhl./h): yogscast 10/h (15.5 h), top4 68/h (15.8 h), happyhappygal 16/h (33.0 h), alkaizerx 11/h (33.1 h), ronarray 31/h (42.1 h)
+  - 962 zhl. · top4 · youtube · bananas · 38.3 h · top4_2026-12-13_1
+  - 939 zhl. · top4 · facebook · bananas · 38.3 h · top4_2026-12-13_1
+  - 200 zhl. · yogscast · facebook · bananas · 38.0 h · twitch_IcyEmpathicEggKAPOW-MFQi4Y1pdmdu9-bf
+  - 131 zhl. · yogscast · twitter · bananas · 38.0 h · twitch_IcyEmpathicEggKAPOW-MFQi4Y1pdmdu9-bf
+  - 126 zhl. · yogscast · instagram · bananas · 38.0 h · twitch_IcyEmpathicEggKAPOW-MFQi4Y1pdmdu9-bf
+- průměr bananas: facebook 380 (3), instagram 79 (3), threads 0 (3), tiktok 1 (3), twitter 85 (3), youtube 962 (1)
+- nejnovější (zhl./h): payo 0/h (1.9 h), yogscast 12/h (38.0 h), top4 56/h (38.3 h)
 
 ## Netlify
-- deploye 24 h: 4; měsíc 3.1 GB (soft 85, hard 100, rozpočet 100)
+- deploye 24 h: 3; měsíc 3.2 GB (soft 85, hard 100, rozpočet 100)
