@@ -136,7 +136,9 @@
     "twitch_FlaccidSplendidFerretGOWSkull-Xsk-g7860Xxp54Yo": 1797335105,
     "twitch_AgitatedDrabLampStinkyCheese-jxcNBS7zErvvuFoc": 1797441896,
     "twitch_HilariousTubularChinchillaPanicBasket-y8OjSlJmPYmFkkR_": 1797442016,
-    "twitch_BetterInventiveEmuBabyRage-5ceX898FK30i4Gkb": 1797442197
+    "twitch_BetterInventiveEmuBabyRage-5ceX898FK30i4Gkb": 1797442197,
+    "twitch_HedonisticThoughtfulFlyFloof--wSIn8fy1TdCHnOr": 1797466510,
+    "twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI": 1797466781
   },
   "failed": {
     "twitch_IntelligentAbstemiousBasenjiOMGScoots-6o4BuG8nzW3K8qWx": 3,
@@ -694,19 +696,22 @@
     "twitch_FreezingRelievedChowderSmoocherZ-Db4BoReUHN-6KY8T": 3,
     "twitch_AgitatedDrabLampStinkyCheese-jxcNBS7zErvvuFoc": 1,
     "twitch_PiliableDistinctMochaRiPepperonis-44-iNPiqFHzxGHpZ": 3,
-    "twitch_ShinyBoredOcelotOSkomodo-bABnlQHt0Y6JWwaI": 2,
-    "twitch_AwkwardResourcefulYakinikuNinjaGrumpy-jOXNLPpZSzO_OmWZ": 2,
+    "twitch_ShinyBoredOcelotOSkomodo-bABnlQHt0Y6JWwaI": 3,
+    "twitch_AwkwardResourcefulYakinikuNinjaGrumpy-jOXNLPpZSzO_OmWZ": 3,
     "twitch_QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A": 3,
     "twitch_MagnificentAgitatedCoffeePogChamp-UaVUaXBmNyhFxCAl": 3,
     "twitch_HedonisticThoughtfulFlyFloof--wSIn8fy1TdCHnOr": 1,
-    "twitch_NimbleAgileRingSuperVinlin-W_mItDSiHAN8dAid": 2,
+    "twitch_NimbleAgileRingSuperVinlin-W_mItDSiHAN8dAid": 3,
     "twitch_TrappedImpartialAdminKappaRoss-WO4KqtRV7ZNjBRdb": 3,
     "twitch_ArtisticHandsomeManateeSoonerLater-_9xRDRX2efQAznAX": 3,
     "twitch_YummySuperCurlewDxAbomb-m7ftbiquzIG0yBsh": 3,
-    "twitch_BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv": 1,
+    "twitch_BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv": 2,
     "twitch_BigViscousTortoiseDendiFace-b2bljUMcEQpIF9QN": 3,
     "twitch_AffluentHungryLobsterUncleNox-ZbH1spxeXpzZPSMa": 3,
-    "twitch_GoodTenaciousHeronKappaRoss-YRo9dWnOkCkVXVoW": 1
+    "twitch_GoodTenaciousHeronKappaRoss-YRo9dWnOkCkVXVoW": 3,
+    "twitch_ClearBetterDragonDoubleRainbow-2l-ap0Z-0IK9p2QV": 3,
+    "twitch_OutstandingSpicyJellyfishMingLee-85KtxK0zCHmJLyhR": 1,
+    "twitch_SingleCautiousTortoiseCmonBruh-tozMtIGskR71a9h7": 1
   },
   "other_game": {
     "twitch_3007922283": "World of Warcraft",
@@ -1397,7 +1402,17 @@
     "twitch_KindMoldySkirretNononoCat-UH8mOF94jcqabDgm": "Just Chatting",
     "twitch_BillowingElegantZucchiniOSkomodo-lUuv_se7BuPRy2c9": "Just Chatting",
     "twitch_CleverAssiduousDotterelPeoplesChamp-8nrUwtJ3Vb-Owgh8": "cutscene: 83% of the clip (no HUD + cinematic cuts) (spoiler)",
-    "twitch_RudeProductiveWheelTheTarFu-gFcg98kuz1Rk6tAb": "Just Chatting"
+    "twitch_RudeProductiveWheelTheTarFu-gFcg98kuz1Rk6tAb": "Just Chatting",
+    "twitch_FrailIncredulousJayRiPepperonis-QUSxK385Gw1Edgfd": "not gameplay: streamer's face fills the frame; another game (No More Seats)",
+    "twitch_VibrantJollySandwichShazBotstix-GGUKbBaCPuxgJXtv": "not gameplay: 60% of the clip is static screen; another game (World of Warcraft)",
+    "twitch_CharmingManlyGoshawkSwiftRage-DOzN-98ETLKhXkNE": "not gameplay: 60% of the clip is face, static screen; another game (Rainbow Six Siege)",
+    "twitch_GloriousKawaiiPlumFUNgineer-twLwIj7i0KjB23Va": "Just Chatting",
+    "twitch_HonorableHonestDragonfruitKappaWealth-2zWCrrxvLTc4H2dd": "not gameplay: 100% of the clip is no motion, static screen; another game (VALORANT)",
+    "twitch_AgreeableVivaciousCheesecakeSquadGoals-QXceuOGe4TGG-JjD": "Just Chatting",
+    "twitch_OnerousThirstySushiFloof--IrpQouSznLdzbki": "Just Chatting",
+    "twitch_LazyMistyBearDoggo-RAesLfIoXRh0DGya": "Just Chatting",
+    "twitch_FuriousSquareSpiderKappaPride-QHvFLZqCf3N4m5dC": "Just Chatting",
+    "twitch_PreciousGlamorousCrocodileRaccAttack-SyE0WbkGafmZiSjx": "Just Chatting"
   },
   "views": {
     "twitch_TenderResoluteMartenRickroll-MMEYpSBXgiOpCFd8": [
@@ -112198,7 +112213,9 @@
       1797400737,
       1133,
       1797441385,
-      1191
+      1191,
+      1797465988,
+      1236
     ],
     "twitch_TacitSlickPastaTebowing-R6UnPnKSQdl5N85j": [
       1797257118,
@@ -112342,7 +112359,9 @@
       1797400737,
       1057,
       1797441385,
-      1063
+      1063,
+      1797465988,
+      1064
     ],
     "twitch_BitterObliqueFrogKAPOW-dryz6_1aAdaDmI-z": [
       1797257118,
@@ -112428,7 +112447,9 @@
       1797400737,
       1573,
       1797441385,
-      1607
+      1607,
+      1797465988,
+      1618
     ],
     "twitch_ArborealAltruisticSheepDBstyle-to7QMIJSYJtbmzbR": [
       1797257118,
@@ -112473,7 +112494,9 @@
       1797400737,
       836,
       1797441385,
-      846
+      846,
+      1797465988,
+      848
     ],
     "twitch_DaintyFrozenDragonfruitTheThing-_mlWdfGdQPIwfuR5": [
       1797257118,
@@ -112531,7 +112554,9 @@
       1797400737,
       675,
       1797441385,
-      677
+      677,
+      1797465988,
+      678
     ],
     "twitch_QuaintPuzzledHabaneroAllenHuhu-EPzqnzDfoObNHzVr": [
       1797257118,
@@ -112596,7 +112621,8 @@
       1797400737,
       679,
       1797441385,
-      682
+      682,
+      1797465988
     ],
     "twitch_SillyRespectfulEelRlyTho-Ns4H9F7hkt5Z-MW6": [
       1797257118,
@@ -112740,7 +112766,9 @@
       1797400737,
       1880,
       1797441385,
-      2029
+      2029,
+      1797465988,
+      2153
     ],
     "twitch_PrettiestWanderingDillCoolStoryBro-MHljRMlvXUoPN2es": [
       1797265633,
@@ -112780,7 +112808,9 @@
       1797400737,
       1788,
       1797441385,
-      2165
+      2165,
+      1797465988,
+      2194
     ],
     "twitch_ExquisiteHardPepperPartyTime-Sz1ENIHGYz3Md-XE": [
       1797265633,
@@ -112852,7 +112882,9 @@
       1797400737,
       1923,
       1797441385,
-      2090
+      2090,
+      1797465988,
+      2271
     ],
     "twitch_PatientDeadHyenaHumbleLife-bRr5w_bnfHonENGO": [
       1797265633,
@@ -112916,7 +112948,9 @@
       1797400737,
       1569,
       1797441385,
-      1934
+      1934,
+      1797465988,
+      2478
     ],
     "twitch_HandsomeStrongHorseradishGOWSkull-gdeVH-JzkhE9qP_3": [
       1797334182,
@@ -112954,7 +112988,9 @@
       1797400737,
       1280,
       1797441385,
-      1369
+      1369,
+      1797465988,
+      1467
     ],
     "twitch_WildDirtyPrariedogDxAbomb-68xEBDEgsUYwrtaR": [
       1797334182,
@@ -112964,7 +113000,9 @@
       1797400737,
       803,
       1797441385,
-      827
+      827,
+      1797465988,
+      852
     ],
     "twitch_SlickSecretiveWallabyFailFish-6OBX0-SApJt48VVt": [
       1797334182,
@@ -112984,7 +113022,9 @@
       1797400737,
       1206,
       1797441385,
-      1244
+      1244,
+      1797465988,
+      1294
     ],
     "twitch_GenerousSpotlessGoatPJSalt-07IgqB6amz2OF07v": [
       1797334182,
@@ -113004,7 +113044,9 @@
       1797400737,
       1489,
       1797441385,
-      1553
+      1553,
+      1797465988,
+      1624
     ],
     "twitch_MushyPlausibleTardigradeBrokeBack--r12gOisaN3ZDzEv": [
       1797334182,
@@ -113014,7 +113056,9 @@
       1797400737,
       783,
       1797441385,
-      846
+      846,
+      1797465988,
+      898
     ],
     "twitch_CarefulOptimisticGaurDuDudu-mM50oBMSxm2NpKdn": [
       1797334182,
@@ -113046,7 +113090,9 @@
       1797400737,
       1106,
       1797441385,
-      1352
+      1352,
+      1797465988,
+      1495
     ],
     "twitch_SmilingCaringGoshawkFailFish-4XKPAS1gtpefKslR": [
       1797334182,
@@ -113070,7 +113116,9 @@
       1797400737,
       813,
       1797441385,
-      946
+      946,
+      1797465988,
+      1075
     ],
     "twitch_ElatedSmoothCrabsStinkyCheese-AW6hTkcretpHH8lx": [
       1797334182,
@@ -113080,7 +113128,9 @@
       1797400737,
       585,
       1797441385,
-      637
+      637,
+      1797465988,
+      654
     ],
     "twitch_OutstandingLazyBasenjiPunchTrees-NecG32LoUPr1kock": [
       1797334182,
@@ -113090,7 +113140,9 @@
       1797400737,
       1193,
       1797441385,
-      1261
+      1261,
+      1797465988,
+      1328
     ],
     "twitch_HelpfulTriangularDragonfruitUWot-wMkxlWnxuNAuwLip": [
       1797334182,
@@ -113182,7 +113234,9 @@
       1797400737,
       1580,
       1797441385,
-      1760
+      1760,
+      1797465988,
+      1943
     ],
     "twitch_LivelyFantasticCougarSmoocherZ-CPGMvcZBOsglkLzy": [
       1797334182,
@@ -113228,7 +113282,9 @@
       1797400737,
       1277,
       1797441385,
-      1439
+      1439,
+      1797465988,
+      1605
     ],
     "twitch_GoodTenaciousHeronKappaRoss-YRo9dWnOkCkVXVoW": [
       1797334182,
@@ -113238,7 +113294,9 @@
       1797400737,
       1843,
       1797441385,
-      2401
+      2401,
+      1797465988,
+      2683
     ],
     "twitch_WonderfulDeterminedSeahorseDansGame-NNi7fCAkpTzoGUbg": [
       1797334182,
@@ -113248,7 +113306,9 @@
       1797400737,
       1037,
       1797441385,
-      1095
+      1095,
+      1797465988,
+      1169
     ],
     "twitch_BigRacyCatKevinTurtle-9zaYniUjbaULv1Uy": [
       1797334182,
@@ -113274,7 +113334,9 @@
       1797400737,
       1093,
       1797441385,
-      1202
+      1202,
+      1797465988,
+      1288
     ],
     "twitch_ProtectiveBrainyDugongNinjaGrumpy-bWB9aSQeq6sZznl1": [
       1797334182,
@@ -113314,7 +113376,9 @@
       1797400737,
       987,
       1797441385,
-      1068
+      1068,
+      1797465988,
+      1118
     ],
     "twitch_OptimisticTangentialAsparagusCopyThis-j1b-jQ_6zg1KahWx": [
       1797334182,
@@ -113340,7 +113404,9 @@
       1797400737,
       1147,
       1797441385,
-      1444
+      1444,
+      1797465988,
+      1661
     ],
     "twitch_RelentlessBenevolentLEDShadyLulu-UIN5yh45-9YwqN2Q": [
       1797334182,
@@ -113370,7 +113436,9 @@
       1797400737,
       999,
       1797441385,
-      1026
+      1026,
+      1797465988,
+      1035
     ],
     "twitch_CourteousIcyBibimbapMrDestructoid-iUr3j4DlDOJq27Ho": [
       1797334182,
@@ -113404,7 +113472,9 @@
       1797400737,
       782,
       1797441385,
-      879
+      879,
+      1797465988,
+      928
     ],
     "twitch_CharmingCloudyCrowBuddhaBar-13GJM_GrZRa0aKkk": [
       1797334182,
@@ -113440,7 +113510,9 @@
       1797400737,
       868,
       1797441385,
-      889
+      889,
+      1797465988,
+      917
     ],
     "twitch_CulturedHonestElkWOOP-A32D33iWv3HJ3RZ9": [
       1797334182,
@@ -113458,7 +113530,9 @@
       1797400737,
       957,
       1797441385,
-      1108
+      1108,
+      1797465988,
+      1191
     ],
     "twitch_DarkObedientAppleBIRB-lAPN7sQ2yl5uYHVD": [
       1797334182,
@@ -113468,7 +113542,9 @@
       1797400737,
       1045,
       1797441385,
-      1144
+      1144,
+      1797465988,
+      1227
     ],
     "twitch_WanderingHelplessSparrowSeemsGood-YinHfLuDWGjLDZIy": [
       1797334182,
@@ -113478,7 +113554,9 @@
       1797400737,
       762,
       1797441385,
-      816
+      816,
+      1797465988,
+      892
     ],
     "twitch_GlutenFreeBreakableTapirBCWarrior-SZ2dvCbVuASl9vMb": [
       1797334182,
@@ -113558,7 +113636,9 @@
       1797400737,
       662,
       1797441385,
-      694
+      694,
+      1797465988,
+      715
     ],
     "twitch_StrongThirstyHamsterChefFrank-tnMBY-KaOIKCWJuH": [
       1797334182,
@@ -113568,7 +113648,9 @@
       1797400737,
       995,
       1797441385,
-      1434
+      1434,
+      1797465988,
+      1778
     ],
     "twitch_CrowdedSpicyHummingbirdNomNom-R2ZzKjWzBfbxkZFW": [
       1797334182,
@@ -113594,7 +113676,9 @@
       1797400737,
       823,
       1797441385,
-      981
+      981,
+      1797465988,
+      1205
     ],
     "twitch_DeliciousHeadstrongLegPMSTwin-AyWAM_GfbGonYSeS": [
       1797334182,
@@ -113648,7 +113732,9 @@
       1797400737,
       681,
       1797441385,
-      690
+      690,
+      1797465988,
+      702
     ],
     "twitch_IronicHorribleAlligatorSquadGoals-j6_GnL2iEd-klFEy": [
       1797334182,
@@ -113658,7 +113744,9 @@
       1797400737,
       561,
       1797441385,
-      594
+      594,
+      1797465988,
+      626
     ],
     "twitch_SucculentTolerantPancakeShadyLulu-jZTNXAm6D8CvaiE4": [
       1797334182,
@@ -113700,7 +113788,9 @@
       1797400737,
       1563,
       1797441385,
-      1687
+      1687,
+      1797465988,
+      1917
     ],
     "twitch_LazyBetterLouseKeepo--27HKOrTs0kEpTWU": [
       1797341581,
@@ -113714,7 +113804,9 @@
       1797341581,
       613,
       1797441385,
-      1252
+      1252,
+      1797465988,
+      1613
     ],
     "twitch_PeppyAverageOxTBCheesePull-pYFjKilLFPshW5oD": [
       1797341581,
@@ -113722,7 +113814,9 @@
       1797400737,
       764,
       1797441385,
-      781
+      781,
+      1797465988,
+      794
     ],
     "twitch_RepleteCogentSandstormOMGScoots-Y1jdNu49zPYPPNpy": [
       1797341581,
@@ -113730,7 +113824,9 @@
       1797400737,
       1154,
       1797441385,
-      1244
+      1244,
+      1797465988,
+      1331
     ],
     "twitch_HedonisticAlertGoldfishPastaThat-PUsEeRuTCTsrvWLN": [
       1797341581,
@@ -113738,7 +113834,9 @@
       1797400737,
       1318,
       1797441385,
-      1454
+      1454,
+      1797465988,
+      1648
     ],
     "twitch_ObeseTacitCrabsStrawBeary-5MRgJ8OH-eKzRnSA": [
       1797341581,
@@ -113746,7 +113844,9 @@
       1797400737,
       766,
       1797441385,
-      808
+      808,
+      1797465988,
+      838
     ],
     "twitch_StormyGenerousHerringDeIlluminati-xkONSLYr34ZtughT": [
       1797341581,
@@ -113788,7 +113888,9 @@
       1797400737,
       663,
       1797441385,
-      742
+      742,
+      1797465988,
+      773
     ],
     "twitch_RefinedSuperHeronFutureMan-be9x4Uukr4MZPpAq": [
       1797341581,
@@ -113816,7 +113918,9 @@
     ],
     "twitch_HumbleSmellyBillKappaPride-5diwCt0w6oB5Rbcg": [
       1797400737,
-      978
+      978,
+      1797465988,
+      1403
     ],
     "twitch_PiliableClumsyPicklesPanicBasket-eSEuIax4cRuWxaRZ": [
       1797400737,
@@ -113836,7 +113940,9 @@
     ],
     "twitch_IcyScaryEndiveYee-UaYCyC9bXm-huKW6": [
       1797400737,
-      504
+      504,
+      1797465988,
+      532
     ],
     "twitch_UnusualPricklyAppleShazBotstix-YfazsAqyocaSaePz": [
       1797400737,
@@ -113846,7 +113952,9 @@
       1797400737,
       527,
       1797441385,
-      543
+      543,
+      1797465988,
+      556
     ],
     "twitch_EphemeralArtisticSnakeHassaanChop-L_e2csMSKrOPVG18": [
       1797400737,
@@ -113862,7 +113970,9 @@
       1797400737,
       647,
       1797441385,
-      707
+      707,
+      1797465988,
+      756
     ],
     "twitch_AstuteSillyHamburgerNotLikeThis-P-yDu2JAaSrDtJ58": [
       1797400737,
@@ -113874,13 +113984,17 @@
       1797400737,
       746,
       1797441385,
-      822
+      822,
+      1797465988,
+      882
     ],
     "twitch_AttractiveAmericanYakWTRuck-UXzKwaBrMo4uHGQ8": [
       1797400737,
       613,
       1797441385,
-      656
+      656,
+      1797465988,
+      682
     ],
     "twitch_DaintySpinelessFungusStoneLightning-2RXF5t0zwsmwNeu5": [
       1797400737,
@@ -113890,13 +114004,17 @@
       1797400737,
       654,
       1797441385,
-      785
+      785,
+      1797465988,
+      901
     ],
     "twitch_FairTransparentRedpandaWholeWheat-2iD-gB3oahjwQziA": [
       1797400737,
       564,
       1797441385,
-      606
+      606,
+      1797465988,
+      639
     ],
     "twitch_KindMoldySkirretNononoCat-UH8mOF94jcqabDgm": [
       1797400737,
@@ -113908,7 +114026,9 @@
       1797400737,
       1000,
       1797441385,
-      1089
+      1089,
+      1797465988,
+      1214
     ],
     "twitch_QuaintHelpfulBatteryHoneyBadger-iU2hi7yYWCJBpY-A": [
       1797400737,
@@ -113918,19 +114038,25 @@
       1797400737,
       616,
       1797441385,
-      665
+      665,
+      1797465988,
+      699
     ],
     "twitch_AcceptablePleasantGazelleSoonerLater-CGvHBlhiBdkj6k-A": [
       1797400737,
       636,
       1797441385,
-      930
+      930,
+      1797465988,
+      986
     ],
     "twitch_LightProudScorpionHotPokket-7PQZIvmgLG9b6A5f": [
       1797400737,
       602,
       1797441385,
-      656
+      656,
+      1797465988,
+      692
     ],
     "twitch_AgitatedPowerfulAlpacaGOWSkull-9IZeCdpxXA5ephs5": [
       1797400737,
@@ -113940,7 +114066,9 @@
       1797400737,
       10726,
       1797441385,
-      22094
+      22094,
+      1797465988,
+      25921
     ],
     "twitch_FreezingRelievedChowderSmoocherZ-Db4BoReUHN-6KY8T": [
       1797400737,
@@ -113958,13 +114086,17 @@
     ],
     "twitch_HedonisticThoughtfulFlyFloof--wSIn8fy1TdCHnOr": [
       1797400737,
-      2385
+      2385,
+      1797465988,
+      10211
     ],
     "twitch_ShinyBoredOcelotOSkomodo-bABnlQHt0Y6JWwaI": [
       1797400737,
       2345,
       1797441385,
-      2755
+      2755,
+      1797465988,
+      2998
     ],
     "twitch_BelovedTenuousDoveThunBeast-zKDLZDMdisSBLmBZ": [
       1797400737,
@@ -113974,7 +114106,9 @@
       1797400737,
       1986,
       1797441385,
-      2368
+      2368,
+      1797465988,
+      2618
     ],
     "twitch_EnthusiasticHungryHerbsAMPEnergy-iXl6tB5WAyuRrcsO": [
       1797400737,
@@ -113992,7 +114126,9 @@
       1797400737,
       1558,
       1797441385,
-      2116
+      2116,
+      1797465988,
+      2734
     ],
     "twitch_MagnificentAgitatedCoffeePogChamp-UaVUaXBmNyhFxCAl": [
       1797400737,
@@ -114010,7 +114146,9 @@
       1797400737,
       1443,
       1797441385,
-      1493
+      1493,
+      1797465988,
+      1510
     ],
     "twitch_CrypticSnappyLatteTheRinger-SXYd1gHX1KdQiNH1": [
       1797400737,
@@ -114020,7 +114158,9 @@
       1797400737,
       1395,
       1797441385,
-      1661
+      1661,
+      1797465988,
+      1823
     ],
     "twitch_SilkyVictoriousNostrilCharlieBitMe-ax84BeSZ7-ObFiRF": [
       1797400737,
@@ -114030,7 +114170,9 @@
       1797400737,
       1203,
       1797441385,
-      1420
+      1420,
+      1797465988,
+      1637
     ],
     "twitch_TacitHonorablePuddingRlyTho-w7AffEpTV1W-q7TW": [
       1797400737,
@@ -114044,13 +114186,17 @@
       1797400737,
       1118,
       1797441385,
-      1406
+      1406,
+      1797465988,
+      1645
     ],
     "twitch_OpenEnticingLasagnaCoolCat-XcZKWR-ABbYRNf6C": [
       1797400737,
       1048,
       1797441385,
-      1102
+      1102,
+      1797465988,
+      1158
     ],
     "twitch_SmoggyMistyBarracudaSoBayed-8_aHRNa61yD1zGz8": [
       1797400737,
@@ -114062,19 +114208,25 @@
       1797400737,
       1016,
       1797441385,
-      1126
+      1126,
+      1797465988,
+      1274
     ],
     "twitch_GenerousCourteousWaspGivePLZ-wfDaa01q_cD-jxVT": [
       1797400737,
       1014,
       1797441385,
-      1250
+      1250,
+      1797465988,
+      1331
     ],
     "twitch_EasyTubularSeahorseAMPEnergy-hMAr_gp1MSX3aUys": [
       1797400737,
       1003,
       1797441385,
-      1193
+      1193,
+      1797465988,
+      1386
     ],
     "twitch_BumblingAnimatedDeerDansGame-5JLWUT5g1Cxy1xiL": [
       1797400737,
@@ -114084,7 +114236,9 @@
       1797400737,
       941,
       1797441385,
-      983
+      983,
+      1797465988,
+      1018
     ],
     "twitch_JollyYummyOryxPupper-xq7cgBaXqkA76Gy6": [
       1797400737,
@@ -114096,7 +114250,9 @@
       1797400737,
       905,
       1797441385,
-      1080
+      1080,
+      1797465988,
+      1125
     ],
     "twitch_VictoriousKathishGrouseDeIlluminati-1h26Z7A56b1eCNOq": [
       1797400737,
@@ -114112,7 +114268,9 @@
       1797400737,
       819,
       1797441385,
-      919
+      919,
+      1797465988,
+      1027
     ],
     "twitch_DeadUnusualLyrebirdShazBotstix-ka5OriOeALQkaWn9": [
       1797400737,
@@ -114122,55 +114280,73 @@
       1797400737,
       805,
       1797441385,
-      991
+      991,
+      1797465988,
+      1126
     ],
     "twitch_PlausibleHappyTapirThunBeast-sqXQtNXy7KaTqhyF": [
       1797400737,
       802,
       1797441385,
-      933
+      933,
+      1797465988,
+      1015
     ],
     "twitch_FurryCheerfulWerewolfAsianGlow-UVQCPgDt_JzpBX-G": [
       1797400737,
       741,
       1797441385,
-      836
+      836,
+      1797465988,
+      981
     ],
     "twitch_LuckySmallSnoodPupper-gOKQ9ySTWcxMAR4S": [
       1797400737,
       736,
       1797441385,
-      844
+      844,
+      1797465988,
+      889
     ],
     "twitch_RoughBoringJackalPRChase-Xr1-IwjmVwRXKxi4": [
       1797400737,
       724,
       1797441385,
-      788
+      788,
+      1797465988,
+      825
     ],
     "twitch_WrongHedonisticPepperDancingBaby-ZCgEwj597vTVh43K": [
       1797400737,
       723,
       1797441385,
-      792
+      792,
+      1797465988,
+      865
     ],
     "twitch_SingleCautiousTortoiseCmonBruh-tozMtIGskR71a9h7": [
       1797400737,
       714,
       1797441385,
-      1166
+      1166,
+      1797465988,
+      1614
     ],
     "twitch_NaiveYawningDolphinPermaSmug-OGWxTS8_r7FGmZRM": [
       1797400737,
       685,
       1797441385,
-      797
+      797,
+      1797465988,
+      875
     ],
     "twitch_PrettySpoopyPeanut4Head-rCcnoZBDJyXGAePT": [
       1797400737,
       682,
       1797441385,
-      871
+      871,
+      1797465988,
+      977
     ],
     "twitch_GrossVenomousNewtPJSugar-7QrceM-gzoUaGmTH": [
       1797400737,
@@ -114180,37 +114356,49 @@
       1797400737,
       659,
       1797441385,
-      823
+      823,
+      1797465988,
+      1008
     ],
     "twitch_PunchySquareLardPoooound-r7V6SwgxlZKGZD2l": [
       1797400737,
       652,
       1797441385,
-      744
+      744,
+      1797465988,
+      797
     ],
     "twitch_DiligentLovelyHummingbirdAllenHuhu-YtjDTe6oGwG6EpSl": [
       1797400737,
       649,
       1797441385,
-      696
+      696,
+      1797465988,
+      748
     ],
     "twitch_AntsyShakingPorcupinePicoMause-PFI8oAa8KSlO-Vpm": [
       1797400737,
       630,
       1797441385,
-      879
+      879,
+      1797465988,
+      1174
     ],
     "twitch_PiliableSucculentDeerTebowing-iLI7qsxaTCZC0_ks": [
       1797400737,
       625,
       1797441385,
-      676
+      676,
+      1797465988,
+      739
     ],
     "twitch_StupidLivelyWrenchOhMyDog-jUXBWlIRknuEMNqh": [
       1797400737,
       599,
       1797441385,
-      717
+      717,
+      1797465988,
+      850
     ],
     "twitch_CredulousBoredMallardKappaWealth-9eSdjSgF3R9y_6fg": [
       1797400737,
@@ -114224,7 +114412,9 @@
       1797400737,
       577,
       1797441385,
-      796
+      796,
+      1797465988,
+      1132
     ],
     "twitch_SmokyFurryBorkHotPokket-zDfVGTouJzVN36TG": [
       1797400737,
@@ -114234,19 +114424,25 @@
       1797400737,
       575,
       1797441385,
-      670
+      670,
+      1797465988,
+      719
     ],
     "twitch_AbstruseShySkirretPlanking-0gSJMhG5YLn7LPY2": [
       1797400737,
       570,
       1797441385,
-      933
+      933,
+      1797465988,
+      1260
     ],
     "twitch_TransparentZealousHorseradishKappa-RhLMwgg_j0qghX1Q": [
       1797400737,
       554,
       1797441385,
-      612
+      612,
+      1797465988,
+      626
     ],
     "twitch_TolerantAdventurousSwanTBCheesePull-sfRDyMWkVRzZycXN": [
       1797400737,
@@ -114264,7 +114460,9 @@
       1797400737,
       540,
       1797441385,
-      888
+      888,
+      1797465988,
+      1225
     ],
     "twitch_CreativeLachrymosePhoneYouWHY-x73TTrF6JNh6jIOg": [
       1797400737,
@@ -114274,25 +114472,33 @@
       1797400737,
       537,
       1797441385,
-      689
+      689,
+      1797465988,
+      795
     ],
     "twitch_BlueBoldSparrowSpicyBoy-wht-8JEnNKPzj901": [
       1797400737,
       535,
       1797441385,
-      562
+      562,
+      1797465988,
+      574
     ],
     "twitch_UnusualSquarePineappleGingerPower-frhTlxQbF6uagEsp": [
       1797400737,
       528,
       1797441385,
-      829
+      829,
+      1797465988,
+      985
     ],
     "twitch_SpunkyHonestLardSwiftRage-UwuuHCHOvEhieifx": [
       1797400737,
       526,
       1797441385,
-      580
+      580,
+      1797465988,
+      653
     ],
     "twitch_SpookySnappySlothJKanStyle-uwQsrFRD2Cz6aaS2": [
       1797400737,
@@ -114316,7 +114522,9 @@
     ],
     "twitch_SarcasticInterestingDogFutureMan-LfZFtKVTA3h84hkF": [
       1797441385,
-      886
+      886,
+      1797465988,
+      1099
     ],
     "twitch_ImportantBovineLaptopFunRun-F4QdblZDBdcjOonE": [
       1797441385,
@@ -114344,15 +114552,21 @@
     ],
     "twitch_ShinyDrabBasenjiPoooound-CjfALO3cHv9ZU6E1": [
       1797441385,
-      795
+      795,
+      1797465988,
+      936
     ],
     "twitch_PiercingSneakySpaghettiPeoplesChamp-KLDIPtLSnHrd5ylh": [
       1797441385,
-      675
+      675,
+      1797465988,
+      937
     ],
     "twitch_PeacefulDelightfulSamosaUncleNox-Nm_6Oc7RzzZ7Yp1j": [
       1797441385,
-      602
+      602,
+      1797465988,
+      681
     ],
     "twitch_SparklingOddWeaselTooSpicy-0N7EBqT7ga2BNF9c": [
       1797441385,
@@ -114360,11 +114574,15 @@
     ],
     "twitch_NeighborlyResourcefulMagpieHumbleLife-O1H4yiDDQwP-klJv": [
       1797441385,
-      549
+      549,
+      1797465988,
+      683
     ],
     "twitch_BelovedBitterDootShazBotstix-rDm9SRNCFKzLnCb2": [
       1797441385,
-      528
+      528,
+      1797465988,
+      568
     ],
     "twitch_DiligentTubularGarageTwitchRPG-YJ5NfUO-aID-XYHX": [
       1797441385,
@@ -114372,43 +114590,63 @@
     ],
     "twitch_FilthyTriangularPangolinKeepo-FATHM4j1ZL9x_ZIm": [
       1797441385,
-      593
+      593,
+      1797465988,
+      684
     ],
     "twitch_CrowdedCallousKangarooMVGame-k-e3lUHEfHoJdIa9": [
       1797441385,
-      589
+      589,
+      1797465988,
+      784
     ],
     "twitch_StrangeGiantDunlinFailFish-GJvgOtBNVrvVydet": [
       1797441385,
-      500
+      500,
+      1797465988,
+      639
     ],
     "twitch_CulturedDarkShingleSSSsss-SiKiqJlnUYRDYHYu": [
       1797441385,
-      605
+      605,
+      1797465988,
+      766
     ],
     "twitch_TentativeGrotesqueSaladSpicyBoy-Aor6SSfoAvUj4IMs": [
       1797441385,
-      686
+      686,
+      1797465988,
+      1126
     ],
     "twitch_TangentialVastOpossumAMPTropPunch-qFKy6_3SY3jiP0FZ": [
       1797441385,
-      620
+      620,
+      1797465988,
+      1051
     ],
     "twitch_HonorableHonestDragonfruitKappaWealth-2zWCrrxvLTc4H2dd": [
       1797441385,
-      1122
+      1122,
+      1797465988,
+      1386
     ],
     "twitch_VictoriousCreativeDuckWholeWheat-8md9RV0XlJjJhere": [
       1797441385,
-      727
+      727,
+      1797465988,
+      802
     ],
     "kick_clip_01M9ZRQWSQFZ2982YJXB1XNJFV": [
       1797441385,
-      669
+      669,
+      1797465988,
+      1932
     ],
     "twitch_BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv": [
       1797441385,
-      97789
+      97789,
+      1797465988,
+      100534
     ],
     "twitch_HilariousTubularChinchillaPanicBasket-y8OjSlJmPYmFkkR_": [
       1797441385,
@@ -114428,19 +114666,27 @@
     ],
     "twitch_RoundPuzzledSpiderGingerPower-MOa-hlERemKz8Z4Y": [
       1797441385,
-      1062
+      1062,
+      1797465988,
+      1190
     ],
     "twitch_HumbleStylishManateeDxAbomb-WUqHycqJFfX9Ofrq": [
       1797441385,
-      1047
+      1047,
+      1797465988,
+      1146
     ],
     "twitch_SleepySuperPizzaTebowing-KXqmlZLVfy7_17eA": [
       1797441385,
-      1020
+      1020,
+      1797465988,
+      1462
     ],
     "twitch_HilariousArtisticTermiteWTRuck-S4QOvtS_7bcOLPQn": [
       1797441385,
-      978
+      978,
+      1797465988,
+      1065
     ],
     "twitch_AffluentHungryLobsterUncleNox-ZbH1spxeXpzZPSMa": [
       1797441385,
@@ -114448,27 +114694,39 @@
     ],
     "twitch_HomelyBelovedCrowShadyLulu-e5Fu4eTzFvV7BLev": [
       1797441385,
-      788
+      788,
+      1797465988,
+      796
     ],
     "twitch_MildHelpfulBeefFutureMan-iZsOhwGVbf7ojGTV": [
       1797441385,
-      786
+      786,
+      1797465988,
+      949
     ],
     "twitch_MoldyZanyPineappleDAESuppy-ukv4Mni4EFOAKdxV": [
       1797441385,
-      778
+      778,
+      1797465988,
+      1265
     ],
     "twitch_ObedientDependableScallionDxAbomb-DqI3ZWvGNFalW8mP": [
       1797441385,
-      717
+      717,
+      1797465988,
+      929
     ],
     "twitch_AlivePiliableIguanaDoubleRainbow-y--d7O8mtISA-vdV": [
       1797441385,
-      707
+      707,
+      1797465988,
+      1018
     ],
     "twitch_SucculentHonorableGoatDoubleRainbow-WfXuawL-5JczLaEd": [
       1797441385,
-      694
+      694,
+      1797465988,
+      773
     ],
     "twitch_ResoluteConcernedNarwhalKevinTurtle-IbFws9JF17Lx1U8T": [
       1797441385,
@@ -114476,15 +114734,21 @@
     ],
     "twitch_LachrymoseGloriousFungusKappaClaus-q49pEfnZNLuWemyX": [
       1797441385,
-      680
+      680,
+      1797465988,
+      990
     ],
     "twitch_SincereDirtyDeerSpicyBoy-0mi8KPIYcQiAhYEy": [
       1797441385,
-      678
+      678,
+      1797465988,
+      785
     ],
     "twitch_ObliqueGeniusPineappleCmonBruh-0An7Xd7ySq7VftVV": [
       1797441385,
-      660
+      660,
+      1797465988,
+      692
     ],
     "twitch_KindRelievedKuduRlyTho-nDf3_GGQwdhkQZjH": [
       1797441385,
@@ -114492,7 +114756,9 @@
     ],
     "twitch_TalentedKindFlamingoUncleNox-9CIlzRD8W9IQtb4P": [
       1797441385,
-      643
+      643,
+      1797465988,
+      743
     ],
     "twitch_HandsomeAffluentDolphinWholeWheat-IJSL-56e_UJe4yWz": [
       1797441385,
@@ -114504,15 +114770,21 @@
     ],
     "twitch_SincereEnchantingKumquatBCWarrior-U02MNzxQPrjAwcbN": [
       1797441385,
-      632
+      632,
+      1797465988,
+      789
     ],
     "twitch_SwissNiceAntelopePunchTrees-jqdptkGK8yPOdK46": [
       1797441385,
-      621
+      621,
+      1797465988,
+      716
     ],
     "twitch_JazzyBlithePhonePanicBasket-8Or1HZXVHmSOsfYV": [
       1797441385,
-      612
+      612,
+      1797465988,
+      747
     ],
     "twitch_InventiveGloriousButterflySeemsGood-msfOXjJuAPaPF7eN": [
       1797441385,
@@ -114520,7 +114792,9 @@
     ],
     "twitch_TenderBigRingKAPOW-qKQXuVeWQGbMvECd": [
       1797441385,
-      607
+      607,
+      1797465988,
+      903
     ],
     "twitch_TallHungryHumanCurseLit--wtyiB-41pnCL4lP": [
       1797441385,
@@ -114532,35 +114806,51 @@
     ],
     "twitch_BoxyPerfectPlumberDancingBaby-Ysd1gB-KeFAENizg": [
       1797441385,
-      571
+      571,
+      1797465988,
+      667
     ],
     "twitch_EphemeralObliqueMeatloafOpieOP-G2Vbak11RJbTwBHz": [
       1797441385,
-      570
+      570,
+      1797465988,
+      780
     ],
     "twitch_ViscousEvilTurtleDatBoi-dIWXQDYx17YZp6WV": [
       1797441385,
-      569
+      569,
+      1797465988,
+      650
     ],
     "twitch_PlainClumsyPoxKappa-_fpyUOuVkpcGpMvU": [
       1797441385,
-      565
+      565,
+      1797465988,
+      643
     ],
     "twitch_ShyVibrantTitanThisIsSparta-2iEqtX3g2lmiHx0Q": [
       1797441385,
-      564
+      564,
+      1797465988,
+      726
     ],
     "twitch_SilkyMuddyFrogRickroll-I2Ac_CfXSu5PW7Jo": [
       1797441385,
-      555
+      555,
+      1797465988,
+      577
     ],
     "twitch_SmoothAntediluvianTurnipAsianGlow-ZjYzm7SMnaa6_idX": [
       1797441385,
-      540
+      540,
+      1797465988,
+      613
     ],
     "twitch_CrypticPlumpAlligatorCoolStoryBob-VssY5bqGNfcejDN3": [
       1797441385,
-      539
+      539,
+      1797465988,
+      650
     ],
     "twitch_ShyCogentRaccoonPJSalt-XLdEdBJeNdmmdGE9": [
       1797441385,
@@ -114568,15 +114858,21 @@
     ],
     "twitch_HeartlessBlazingCookieNomNom-FbsJthdGzsXBYXa9": [
       1797441385,
-      529
+      529,
+      1797465988,
+      660
     ],
     "twitch_TenderInquisitiveClintmullinsJebaited-Mmu0VlfbO3qBIeLp": [
       1797441385,
-      526
+      526,
+      1797465988,
+      613
     ],
     "twitch_SuccessfulObliviousSkunkVoteYea-4OZf3ImfkWxGQqs8": [
       1797441385,
-      523
+      523,
+      1797465988,
+      540
     ],
     "twitch_FurtiveAlertDonkeyCoolStoryBob-hI8z-94ginJ7lDCY": [
       1797441385,
@@ -114584,19 +114880,27 @@
     ],
     "twitch_LittleObliqueStapleWholeWheat-F3LqIyjLq1J31BNf": [
       1797441385,
-      519
+      519,
+      1797465988,
+      543
     ],
     "twitch_DeafPeppyShieldPeanutButterJellyTime-s9UGWGAzK-lVx-Wb": [
       1797441385,
-      515
+      515,
+      1797465988,
+      561
     ],
     "twitch_FragileAstuteFiddleheadsCeilingCat-oSar5QFPir8BLx6r": [
       1797441385,
-      513
+      513,
+      1797465988,
+      530
     ],
     "twitch_TiredPlayfulBobaVoteNay-uoFDUtZGs5OGYy0P": [
       1797441385,
-      513
+      513,
+      1797465988,
+      591
     ],
     "twitch_BoldWisePepperBlargNaut-2kEdlQuffkZp9muE": [
       1797441385,
@@ -114604,7 +114908,9 @@
     ],
     "twitch_ImpartialAdorableBananaWow-5tx0-9svem2Y0Stg": [
       1797441385,
-      510
+      510,
+      1797465988,
+      626
     ],
     "twitch_SucculentPlumpFinchAMPEnergy-zd3sucRfhIJpEeix": [
       1797441385,
@@ -114612,11 +114918,15 @@
     ],
     "twitch_WittyLitigiousBeaverTinyFace-2KD0F7Z7uR7BWR9U": [
       1797441385,
-      505
+      505,
+      1797465988,
+      528
     ],
     "twitch_MiniatureTardySwordPRChase-hkgqD9YxXk33WW06": [
       1797441385,
-      504
+      504,
+      1797465988,
+      529
     ],
     "twitch_CleverTriangularKiwiPhilosoraptor-ICFouKhgQyPmXPBt": [
       1797441385,
@@ -114624,7 +114934,285 @@
     ],
     "twitch_StrongAmorphousClipsdadYouDontSay-OcJn3XSEMlaK7mgO": [
       1797441385,
-      500
+      500,
+      1797465988,
+      705
+    ],
+    "twitch_OnerousThirstySushiFloof--IrpQouSznLdzbki": [
+      1797465988,
+      799
+    ],
+    "twitch_PreciousGlamorousCrocodileRaccAttack-SyE0WbkGafmZiSjx": [
+      1797465988,
+      586
+    ],
+    "twitch_DrabRudeCobblerMingLee-UTTsX1evevh2gMGr": [
+      1797465988,
+      798
+    ],
+    "twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI": [
+      1797465988,
+      2404
+    ],
+    "twitch_FrailIncredulousJayRiPepperonis-QUSxK385Gw1Edgfd": [
+      1797465988,
+      1420
+    ],
+    "twitch_AgreeableVivaciousCheesecakeSquadGoals-QXceuOGe4TGG-JjD": [
+      1797465988,
+      1102
+    ],
+    "twitch_LazyMistyBearDoggo-RAesLfIoXRh0DGya": [
+      1797465988,
+      691
+    ],
+    "twitch_FuriousSquareSpiderKappaPride-QHvFLZqCf3N4m5dC": [
+      1797465988,
+      608
+    ],
+    "twitch_RenownedNastyAnacondaDendiFace-py5Vv6jcp8Dxi76Q": [
+      1797465988,
+      1466
+    ],
+    "twitch_BrainySplendidChickpeaHeyGirl-6NfNWNN7f8C2efEO": [
+      1797465988,
+      1330
+    ],
+    "twitch_TriangularArtsyPeppermintDoubleRainbow-ehhr5ne8Zzl3dzrg": [
+      1797465988,
+      734
+    ],
+    "twitch_GloriousKawaiiPlumFUNgineer-twLwIj7i0KjB23Va": [
+      1797465988,
+      1690
+    ],
+    "twitch_SlipperyLongKiwiKappaClaus-PMZC5TX1x46l_Xbe": [
+      1797465988,
+      1362
+    ],
+    "twitch_ObedientUninterestedRingKreygasm-XM8BvrmDLarkUV6V": [
+      1797465988,
+      545
+    ],
+    "twitch_ConfidentGenerousDonkeyTheThing-S6oTvVCIzl2OCbUF": [
+      1797465988,
+      649
+    ],
+    "twitch_SpoopySmellyCurryKappaClaus-Lw27sYSxZZ88tawd": [
+      1797465988,
+      553
+    ],
+    "twitch_IntelligentAnimatedMarjoramYouWHY-S0eRiZ-ovSOglvpI": [
+      1797465988,
+      1007
+    ],
+    "twitch_SeductiveTastyBubbleteaStinkyCheese-cPrhvK0VQj2bnDPu": [
+      1797465988,
+      769
+    ],
+    "kick_clip_01MA04J14CPREV0CA1744K4RS9": [
+      1797465988,
+      8811
+    ],
+    "twitch_ClearBetterDragonDoubleRainbow-2l-ap0Z-0IK9p2QV": [
+      1797465988,
+      5535
+    ],
+    "twitch_DeterminedLazyOysterSmoocherZ-OD75jxjk1QI45cBS": [
+      1797465988,
+      2004
+    ],
+    "twitch_IcyResoluteBananaDeIlluminati-dCR1aaBmVrhN08Vl": [
+      1797465988,
+      1698
+    ],
+    "twitch_OutstandingSpicyJellyfishMingLee-85KtxK0zCHmJLyhR": [
+      1797465988,
+      1071
+    ],
+    "twitch_StrongExcitedDunlinDBstyle-U5etyATtzPkSMMlJ": [
+      1797465988,
+      1032
+    ],
+    "twitch_VibrantJollySandwichShazBotstix-GGUKbBaCPuxgJXtv": [
+      1797465988,
+      1029
+    ],
+    "twitch_FlaccidSilkyRingLitty-tF4Cswq0-RXgdgI1": [
+      1797465988,
+      980
+    ],
+    "twitch_SillyBumblingFrogNotATK-XwNlQPRWbw4HUUQv": [
+      1797465988,
+      962
+    ],
+    "twitch_PhilanthropicStupidGiraffePunchTrees-ez1zh-NmVw2s8QFf": [
+      1797465988,
+      952
+    ],
+    "twitch_BovineExuberantDillAllenHuhu-bCfKHkZoCIVem9JX": [
+      1797465988,
+      945
+    ],
+    "twitch_SaltyUglyStorkWOOP-5OQD33feB68KRYjy": [
+      1797465988,
+      832
+    ],
+    "twitch_PuzzledBlueLasagnaTooSpicy-5dCmKD8QX_uohyD7": [
+      1797465988,
+      715
+    ],
+    "twitch_ResourcefulMuddyPancakeSoBayed-sLYr6mUXPytGAvDi": [
+      1797465988,
+      702
+    ],
+    "twitch_CuteJazzyGalagoRickroll-S3FI0jMPjC8isjkh": [
+      1797465988,
+      690
+    ],
+    "twitch_BlightedStupidSowMau5-MEAtS2v0cD3Sshif": [
+      1797465988,
+      688
+    ],
+    "twitch_ExcitedAwkwardPigeonKevinTurtle-3sa55KnK2R8tvtyt": [
+      1797465988,
+      679
+    ],
+    "twitch_AlluringBreakableTofuCurseLit-otmYm_jYcEy-8stP": [
+      1797465988,
+      666
+    ],
+    "twitch_MildGentleFrogGrammarKing-9sg7xcX-h2bBn7po": [
+      1797465988,
+      658
+    ],
+    "twitch_EncouragingLazyPuffinOpieOP-ov-lnLMLmLVwqtp7": [
+      1797465988,
+      657
+    ],
+    "twitch_InexpensiveWiseRadishFunRun-KcUsM0bEGzNvwLUX": [
+      1797465988,
+      653
+    ],
+    "twitch_EntertainingPluckyJuicePeteZarollTie-DPwDBQNZS898fNkI": [
+      1797465988,
+      649
+    ],
+    "twitch_ApatheticNaivePlumTwitchRaid-hlkiG40uZnEK0jh9": [
+      1797465988,
+      592
+    ],
+    "twitch_PunchyTangibleAlbatrossKappaRoss-Il_518Ony14uwX9X": [
+      1797465988,
+      591
+    ],
+    "twitch_PlausibleSuccessfulWallabyOSkomodo-2vp3ufXk4eeuvFg4": [
+      1797465988,
+      585
+    ],
+    "twitch_TsundereKindBearSoBayed-toPDOpAT7NnnQEcz": [
+      1797465988,
+      582
+    ],
+    "twitch_ViscousDistinctShrewFUNgineer-yz9AIFZrulZgR8Em": [
+      1797465988,
+      579
+    ],
+    "twitch_SquareDeafBatDxAbomb-YQ_OQe4jCLa-alVh": [
+      1797465988,
+      578
+    ],
+    "twitch_PluckyDeliciousHerringKAPOW-fhjeP3om68HLjkJ0": [
+      1797465988,
+      572
+    ],
+    "twitch_PrettiestPlayfulOwlLitFam-Ld69xDxmJ9pXjKDg": [
+      1797465988,
+      572
+    ],
+    "twitch_ColdKnottyPeachDuDudu-OBIS9TgNGhAfnUdc": [
+      1797465988,
+      567
+    ],
+    "twitch_IronicInspiringKeyboardTriHard-wPKN-gXsDdsJnWSb": [
+      1797465988,
+      566
+    ],
+    "twitch_RefinedScaryGnatM4xHeh-NojuFXkrCWJu_tEh": [
+      1797465988,
+      557
+    ],
+    "twitch_StylishAssiduousCroissantAMPEnergyCherry-ppjtDoUKEYSJwQPA": [
+      1797465988,
+      555
+    ],
+    "twitch_BreakableSpineyNarwhalMau5-ltFPOi0dxUUeUT4o": [
+      1797465988,
+      550
+    ],
+    "twitch_ProductiveDeliciousNuggetsWoofer-IiOjDXTgirRc5zI8": [
+      1797465988,
+      548
+    ],
+    "twitch_SpikyAssiduousKangarooBCouch-9WTAK_xCYhLAswGY": [
+      1797465988,
+      547
+    ],
+    "twitch_PunchyAgreeablePuppyBloodTrail-IJVzolpPypS7V8TF": [
+      1797465988,
+      543
+    ],
+    "twitch_SilkyOilyKleeKippa-xYoVyCV6n4a-nFVa": [
+      1797465988,
+      531
+    ],
+    "twitch_FilthyHappySwallowPanicBasket-EpfSQlA5XU4Ax9Pm": [
+      1797465988,
+      526
+    ],
+    "twitch_CredulousSpunkyBearKAPOW-5a0gdSZfLVgKiTCc": [
+      1797465988,
+      517
+    ],
+    "twitch_LittleAmazonianPigeonCorgiDerp-BEGziW166vU76YlK": [
+      1797465988,
+      515
+    ],
+    "twitch_LovelyBoxyPlumageMVGame-PYfEnWXdlPj6CGey": [
+      1797465988,
+      510
+    ],
+    "twitch_UnusualDullSowTheTarFu-A69NhKQMy_TjBT4Z": [
+      1797465988,
+      509
+    ],
+    "twitch_HomelyPerfectPandaOSsloth-bIVGdztSMaHAb8j1": [
+      1797465988,
+      506
+    ],
+    "twitch_TriangularCarelessThymeTheTarFu-QY7nvSGcqczjkoX8": [
+      1797465988,
+      505
+    ],
+    "twitch_ObservantMushyCroquetteAllenHuhu-LhEV-2lzu1Pg7jUc": [
+      1797465988,
+      504
+    ],
+    "twitch_WittyLivelyScallionKreygasm-INNcpjxNWOC4tb0g": [
+      1797465988,
+      503
+    ],
+    "twitch_EphemeralGentleRamenFreakinStinkin-gXTwokCiINi2La0f": [
+      1797465988,
+      503
+    ],
+    "twitch_EmpathicGenerousCamelRedCoat-yowVmn1Zwh7_w5jn": [
+      1797465988,
+      501
+    ],
+    "twitch_AmorphousDiligentHedgehogOSkomodo-ux1u5h3pq25sQHF2": [
+      1797465988,
+      501
     ]
   },
   "rr": "bananas",
@@ -114747,7 +115335,8 @@
     1075,
     3233,
     99234,
-    20082
+    20082,
+    10211
   ],
   "moments_ch": {
     "xqc": [
@@ -115349,6 +115938,11 @@
         1796987991,
         1796970286,
         "twitch_LazyNimbleAsparagusCharlietheUnicorn-XcR-raXQvauT1ulQ"
+      ],
+      [
+        1797466781,
+        1797401257,
+        "twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI"
       ]
     ],
     "jynxzi": [
@@ -115463,6 +116057,11 @@
         1797442016,
         1797387985,
         "twitch_HilariousTubularChinchillaPanicBasket-y8OjSlJmPYmFkkR_"
+      ],
+      [
+        1797466510,
+        1797304257,
+        "twitch_HedonisticThoughtfulFlyFloof--wSIn8fy1TdCHnOr"
       ]
     ],
     "avoidingthepuddle": [
@@ -116336,10 +116935,13 @@
     "twitch_TrappedImpartialAdminKappaRoss-WO4KqtRV7ZNjBRdb": "no action (best action tag 0.20 < 0.6) - not rendered",
     "twitch_ArtisticHandsomeManateeSoonerLater-_9xRDRX2efQAznAX": "no action (best action tag 0.15 < 0.6) - not rendered",
     "twitch_YummySuperCurlewDxAbomb-m7ftbiquzIG0yBsh": "no action (best action tag 0.53 < 0.6) - not rendered",
-    "twitch_BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv": "quality check failed after repairs: face in the top band missing or cut (0/10 frames)",
+    "twitch_BlindingProtectiveOkapiBleedPurple-N66JI6pnbfm8xiFv": "quality check failed after repairs: face in the top band missing or cut (0/11 frames)",
     "twitch_BigViscousTortoiseDendiFace-b2bljUMcEQpIF9QN": "no action (best action tag 0.24 < 0.6) - not rendered",
     "twitch_AffluentHungryLobsterUncleNox-ZbH1spxeXpzZPSMa": "no action (best action tag 0.00 < 0.6) - not rendered",
-    "twitch_GoodTenaciousHeronKappaRoss-YRo9dWnOkCkVXVoW": "no loop edit possible (payoff / setup / sentence edges) - skipped, not cut the old way"
+    "twitch_GoodTenaciousHeronKappaRoss-YRo9dWnOkCkVXVoW": "no action (best action tag 0.30 < 0.6) - not rendered",
+    "twitch_ClearBetterDragonDoubleRainbow-2l-ap0Z-0IK9p2QV": "no action (best action tag 0.00 < 0.6) - not rendered",
+    "twitch_OutstandingSpicyJellyfishMingLee-85KtxK0zCHmJLyhR": "no loop edit possible (payoff / setup / sentence edges) - skipped, not cut the old way",
+    "twitch_SingleCautiousTortoiseCmonBruh-tozMtIGskR71a9h7": "boring: flat payoff (hook 0.65: loudness +2.9 dB, motion x1.3, reaction no)"
   },
   "moments": {
     "2932194507": [
@@ -116904,12 +117506,22 @@
       [
         1797442016,
         13968
+      ],
+      [
+        1797466510,
+        12882
       ]
     ],
     "2938235878": [
       [
         1797442197,
         28995
+      ]
+    ],
+    "2960051141": [
+      [
+        1797466781,
+        10995
       ]
     ]
   }
