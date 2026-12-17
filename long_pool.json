@@ -91992,13 +91992,13 @@
     "channel": "dizzykitten",
     "platform": "twitch",
     "title": "Welcome to Leaf Links",
-    "views": 557,
+    "views": 645,
     "created": 1797398638,
     "category": "Grand Theft Auto VI",
     "video_id": "2959928646",
     "vod_offset": 17320,
     "cluster": 1,
-    "added": 1797467355
+    "added": 1797524005
   },
   "twitch_ResourcefulMuddyPancakeSoBayed-sLYr6mUXPytGAvDi": {
     "id": "twitch_ResourcefulMuddyPancakeSoBayed-sLYr6mUXPytGAvDi",
@@ -92256,13 +92256,13 @@
     "channel": "chiblee",
     "platform": "twitch",
     "title": "He forgor...",
-    "views": 561,
+    "views": 631,
     "created": 1797288881,
     "category": "Grand Theft Auto VI",
     "video_id": "2958851254",
     "vod_offset": 7859,
     "cluster": 1,
-    "added": 1797488201
+    "added": 1797524005
   },
   "twitch_FilthyHappySwallowPanicBasket-EpfSQlA5XU4Ax9Pm": {
     "id": "twitch_FilthyHappySwallowPanicBasket-EpfSQlA5XU4Ax9Pm",
@@ -92688,13 +92688,13 @@
     "channel": "silent",
     "platform": "twitch",
     "title": "Arnie tells his TC story to Abe",
-    "views": 561,
+    "views": 607,
     "created": 1797388125,
     "category": "VALORANT",
     "video_id": "2959702719",
     "vod_offset": 22085,
     "cluster": 1,
-    "added": 1797494201
+    "added": 1797524005
   },
   "twitch_SuccessfulPlainOwlKippa-CrSpvhuv-v9jWcbw": {
     "id": "twitch_SuccessfulPlainOwlKippa-CrSpvhuv-v9jWcbw",
@@ -92882,12 +92882,294 @@
     "channel": "charlyne",
     "platform": "twitch",
     "title": "Is that very young? Boomer.",
-    "views": 564,
+    "views": 578,
     "created": 1797282835,
     "category": "World of Warcraft",
     "video_id": "2958564530",
     "vod_offset": 836,
     "cluster": 1,
-    "added": 1797512966
+    "added": 1797524005
+  },
+  "twitch_AgileObliviousFalconPeteZarollTie-hIFnofVN4CKWAHvH": {
+    "id": "twitch_AgileObliviousFalconPeteZarollTie-hIFnofVN4CKWAHvH",
+    "url": "https://www.twitch.tv/feinberg/clip/AgileObliviousFalconPeteZarollTie-hIFnofVN4CKWAHvH",
+    "channel": "feinberg",
+    "platform": "twitch",
+    "title": "nice thunder LMAO",
+    "views": 652,
+    "created": 1797386080,
+    "category": "Minecraft",
+    "video_id": "2959692284",
+    "vod_offset": 22672,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_ElatedSnappyElephantOMGScoots-bVz1uhXviVAYOHu7": {
+    "id": "twitch_ElatedSnappyElephantOMGScoots-bVz1uhXviVAYOHu7",
+    "url": "https://www.twitch.tv/payo/clip/ElatedSnappyElephantOMGScoots-bVz1uhXviVAYOHu7",
+    "channel": "payo",
+    "platform": "twitch",
+    "title": "UK Andy",
+    "views": 696,
+    "created": 1797360213,
+    "category": "World of Warcraft",
+    "video_id": "2959469720",
+    "vod_offset": 14263,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_EsteemedSpinelessDumplingsOMGScoots-xwW0OSt9hB2gQ20y": {
+    "id": "twitch_EsteemedSpinelessDumplingsOMGScoots-xwW0OSt9hB2gQ20y",
+    "url": "https://www.twitch.tv/ziqoftw/clip/EsteemedSpinelessDumplingsOMGScoots-xwW0OSt9hB2gQ20y",
+    "channel": "ziqoftw",
+    "platform": "twitch",
+    "title": "MAGE IS COOKED",
+    "views": 576,
+    "created": 1797283820,
+    "category": "World of Warcraft",
+    "video_id": "2958647754",
+    "vod_offset": 17612,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_MiniatureCourteousSparrowCopyThis-ikrbVOeRZw-QmDtn": {
+    "id": "twitch_MiniatureCourteousSparrowCopyThis-ikrbVOeRZw-QmDtn",
+    "url": "https://www.twitch.tv/guildceo/clip/MiniatureCourteousSparrowCopyThis-ikrbVOeRZw-QmDtn",
+    "channel": "guildceo",
+    "platform": "twitch",
+    "title": "new ceo is fair 2",
+    "views": 663,
+    "created": 1797478488,
+    "category": "World of Warcraft",
+    "video_id": "2960921266",
+    "vod_offset": 3284,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_NastyOriginalStorkFutureMan-u5BZUwoeVLwgkRuS": {
+    "id": "twitch_NastyOriginalStorkFutureMan-u5BZUwoeVLwgkRuS",
+    "url": "https://www.twitch.tv/zemie/clip/NastyOriginalStorkFutureMan-u5BZUwoeVLwgkRuS",
+    "channel": "zemie",
+    "platform": "twitch",
+    "title": "Knock Tally Shotgun",
+    "views": 672,
+    "created": 1797273079,
+    "category": "Fortnite",
+    "video_id": "2958723545",
+    "vod_offset": 950,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_NimbleNeighborlyTurtleKippa-Y1p6mMwR4WBgVePz": {
+    "id": "twitch_NimbleNeighborlyTurtleKippa-Y1p6mMwR4WBgVePz",
+    "url": "https://www.twitch.tv/feinberg/clip/NimbleNeighborlyTurtleKippa-Y1p6mMwR4WBgVePz",
+    "channel": "feinberg",
+    "platform": "twitch",
+    "title": "boom goes the temple",
+    "views": 688,
+    "created": 1797366143,
+    "category": "Minecraft",
+    "video_id": "2959692284",
+    "vod_offset": 2655,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_ObservantMushyCroquetteAllenHuhu-LhEV-2lzu1Pg7jUc": {
+    "id": "twitch_ObservantMushyCroquetteAllenHuhu-LhEV-2lzu1Pg7jUc",
+    "url": "https://www.twitch.tv/dorozea/clip/ObservantMushyCroquetteAllenHuhu-LhEV-2lzu1Pg7jUc",
+    "channel": "dorozea",
+    "platform": "twitch",
+    "title": "Highly inappropriate clip",
+    "views": 597,
+    "created": 1797357209,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2959454988",
+    "vod_offset": 12798,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_OptimisticResourcefulLocustMrDestructoid-6CbBr_85AE9UnKc3": {
+    "id": "twitch_OptimisticResourcefulLocustMrDestructoid-6CbBr_85AE9UnKc3",
+    "url": "https://www.twitch.tv/payo/clip/OptimisticResourcefulLocustMrDestructoid-6CbBr_85AE9UnKc3",
+    "channel": "payo",
+    "platform": "twitch",
+    "title": "Rogues need nerf",
+    "views": 854,
+    "created": 1797360113,
+    "category": "World of Warcraft",
+    "video_id": "2959469720",
+    "vod_offset": 14130,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_RacyCoweringBorkPJSalt-4ZOB1I5uJsF5offW": {
+    "id": "twitch_RacyCoweringBorkPJSalt-4ZOB1I5uJsF5offW",
+    "url": "https://www.twitch.tv/teamtrannos/clip/RacyCoweringBorkPJSalt-4ZOB1I5uJsF5offW",
+    "channel": "teamtrannos",
+    "platform": "twitch",
+    "title": "17 του μηνα με τοκο",
+    "views": 732,
+    "created": 1797465310,
+    "category": "Grand Theft Auto VI",
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_RamshackleSparklyPigGingerPower-5wU22vyLI5ULGfkP": {
+    "id": "twitch_RamshackleSparklyPigGingerPower-5wU22vyLI5ULGfkP",
+    "url": "https://www.twitch.tv/edybot/clip/RamshackleSparklyPigGingerPower-5wU22vyLI5ULGfkP",
+    "channel": "edybot",
+    "platform": "twitch",
+    "title": "....That's a little shallow!",
+    "views": 621,
+    "created": 1797394554,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2960036138",
+    "vod_offset": 5672,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_SingleStupidVelociraptorBibleThump-5udI3sW8ETuTB-i9": {
+    "id": "twitch_SingleStupidVelociraptorBibleThump-5udI3sW8ETuTB-i9",
+    "url": "https://www.twitch.tv/saps/clip/SingleStupidVelociraptorBibleThump-5udI3sW8ETuTB-i9",
+    "channel": "saps",
+    "platform": "twitch",
+    "title": "wifies doing the thing",
+    "views": 595,
+    "created": 1797468333,
+    "category": "Minecraft",
+    "video_id": "2960801655",
+    "vod_offset": 2202,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc": {
+    "id": "twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
+    "url": "https://www.twitch.tv/garek/clip/SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
+    "channel": "garek",
+    "platform": "twitch",
+    "title": "Harry asks about Goldie's new weight",
+    "views": 4088,
+    "created": 1797474881,
+    "category": "Grand Theft Auto V",
+    "video_id": "2960630566",
+    "vod_offset": 21650,
+    "cluster": 1,
+    "added": 1797523900,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/garek/20261217_twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc/source.mp4",
+    "peak": 13.05,
+    "cut": [
+      5.9,
+      16.97
+    ],
+    "dur": 26.5,
+    "tags": [
+      "rage",
+      "wow"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 0.0,
+      "crash": 0.0,
+      "rage": 1.0,
+      "first-reaction": 0.0,
+      "wow": 0.81,
+      "_loud": 2.4,
+      "_motion": 12.7
+    },
+    "quote": "You can't see that!",
+    "rendered": [
+      "bananas"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 1.0,
+      "fail": 0.0,
+      "physics": 0.0,
+      "glitch": 0.0,
+      "chase": 0.25,
+      "crash": 0.0,
+      "stunt": 0.25,
+      "escape": 0.25,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.35
+    },
+    "primary": "rage",
+    "proven": [],
+    "evidence": {
+      "rage": [
+        "text"
+      ],
+      "chase": [
+        "motion"
+      ],
+      "stunt": [
+        "motion"
+      ],
+      "escape": [
+        "motion"
+      ],
+      "wow": [
+        "text"
+      ]
+    },
+    "fun": 0.61,
+    "signals": {
+      "siren": 0.0,
+      "impact": 41.6,
+      "loud": 2.3,
+      "motion": 21.7,
+      "sustained": 0.7,
+      "spike": 2.7,
+      "laugh": 0,
+      "static": 0.03,
+      "letterbox": 0.0,
+      "luma": 44.8,
+      "dark": 0.0
+    }
+  },
+  "twitch_SucculentPlumpFinchAMPEnergy-zd3sucRfhIJpEeix": {
+    "id": "twitch_SucculentPlumpFinchAMPEnergy-zd3sucRfhIJpEeix",
+    "url": "https://www.twitch.tv/caedrel/clip/SucculentPlumpFinchAMPEnergy-zd3sucRfhIJpEeix",
+    "channel": "caedrel",
+    "platform": "twitch",
+    "title": "grapes",
+    "views": 573,
+    "created": 1797341816,
+    "category": "League of Legends",
+    "video_id": "2959349718",
+    "vod_offset": 9123,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_SucculentPoorPassionfruitDatBoi-KGl95QpFYvAZWHa7": {
+    "id": "twitch_SucculentPoorPassionfruitDatBoi-KGl95QpFYvAZWHa7",
+    "url": "https://www.twitch.tv/drdonutttttt/clip/SucculentPoorPassionfruitDatBoi-KGl95QpFYvAZWHa7",
+    "channel": "drdonutttttt",
+    "platform": "twitch",
+    "title": "What did I say? Show me the clip",
+    "views": 945,
+    "created": 1797293872,
+    "category": "Minecraft",
+    "video_id": "2958821511",
+    "vod_offset": 3739,
+    "cluster": 1,
+    "added": 1797524005
+  },
+  "twitch_SuperCrunchyAsparagusBibleThump-XtkDkTgk4mno2Xya": {
+    "id": "twitch_SuperCrunchyAsparagusBibleThump-XtkDkTgk4mno2Xya",
+    "url": "https://www.twitch.tv/shxrkreplay/clip/SuperCrunchyAsparagusBibleThump-XtkDkTgk4mno2Xya",
+    "channel": "shxrkreplay",
+    "platform": "twitch",
+    "title": "How do u miss a crash pad this many times shxrk!!!",
+    "views": 611,
+    "created": 1797292795,
+    "category": "Fortnite",
+    "video_id": "2958965467",
+    "vod_offset": 3017,
+    "cluster": 1,
+    "added": 1797524005
   }
 }

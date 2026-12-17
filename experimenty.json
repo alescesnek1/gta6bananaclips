@@ -5191,6 +5191,64 @@
           "shares": 0
         }
       }
+    },
+    "bananas:twitch_FlaccidSplendidFerretGOWSkull-Xsk-g7860Xxp54Yo": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-15T13:56:00+01:00",
+      "due_ts": 1797339360.0,
+      "age_h": 51.3,
+      "views": 293.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 144,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 13.7,
+          "averageTimeWatched": 7.68,
+          "reach": 108
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 136,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 11,
+          "reach": 10,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 2,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -5201,6 +5259,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1797442926.9622717,
-  "measured_at": "2026-12-16T17:42:06+00:00"
+  "measured_ts": 1797524030.092714,
+  "measured_at": "2026-12-17T16:13:50+00:00"
 }
