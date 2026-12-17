@@ -1086,5 +1086,41 @@
     "nudity": false,
     "category": "Grand Theft Auto VI",
     "slot": "2026-12-16T20:00:00+01:00"
+  },
+  "twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI": {
+    "url": "https://6b232cef12c016ba065c0037--gta6bananaclips-media.netlify.app/20261216/twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI.mp4",
+    "path": "20261216/twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI.mp4",
+    "due": "2026-12-17T02:06:00+01:00",
+    "draft": false,
+    "posts": {
+      "6afc433aece6dfde5ff6749b": "6b232cf79d055cc19daff3b5",
+      "6afc42e6ece6dfde5ff66dca": "6b232cf85124c03760f0ee08",
+      "6afc4429ece6dfde5ff683db": "6b232cf855ab2eb5f02e5c41",
+      "6afc4413ece6dfde5ff68286": "6b232cf9ee13432a339c3272",
+      "6afc43ffece6dfde5ff68162": "6b232cf9ee13432a339c3282"
+    },
+    "mb": 7.4,
+    "channel": "caseoh_",
+    "platform": "twitch",
+    "score": 819.4,
+    "hot": false,
+    "rating": 5,
+    "views": 2404,
+    "golden": false,
+    "title": "CaseOh Can't Stop LAUGHING In Games + Demos! 😭",
+    "video_id": "2960051141",
+    "vod_offset": 10995,
+    "created": 1797401257,
+    "payoff": "https://6b232cef12c016ba065c0037--gta6bananaclips-media.netlify.app/20261216/twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI_payoff.mp4",
+    "funny": 1.0,
+    "tags": [
+      "funny",
+      "wow",
+      "rage"
+    ],
+    "quote": "",
+    "nudity": false,
+    "category": "Games + Demos",
+    "slot": "2026-12-17T02:00:00+01:00"
   }
 }
