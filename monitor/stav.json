@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-17T19:37:34+01:00",
+  "cas": "2026-12-18T00:02:47+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-17T16:13:58+00:00",
-    "denne_uspech_pred_min": 144,
+    "denne_posledni_uspech": "2026-12-17T21:34:29+00:00",
+    "denne_uspech_pred_min": 88,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -72,7 +72,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-16T19:35:00+01:00",
-        "stari_h": 24.0,
+        "stari_h": 28.5,
         "views": 280,
         "likes": 3,
         "comments": 0,
@@ -87,7 +87,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-16T19:41:00+01:00",
-        "stari_h": 23.9,
+        "stari_h": 28.4,
         "views": 251,
         "likes": 0,
         "comments": 0,
@@ -102,7 +102,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-16T19:41:00+01:00",
-        "stari_h": 23.9,
+        "stari_h": 28.4,
         "views": 148,
         "likes": 0,
         "comments": 0,
@@ -117,7 +117,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-16T19:35:00+01:00",
-        "stari_h": 24.0,
+        "stari_h": 28.5,
         "views": 140,
         "likes": 0,
         "comments": 0,
@@ -132,7 +132,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-16T19:41:00+01:00",
-        "stari_h": 23.9,
+        "stari_h": 28.4,
         "views": 64,
         "likes": 0,
         "comments": 0,
@@ -211,7 +211,7 @@
         "znacka": "bananas",
         "klip": "twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
         "streamer": "garek",
-        "stari_h": 1.4,
+        "stari_h": 5.8,
         "views": 0,
         "views_za_h": 0
       },
@@ -219,7 +219,7 @@
         "znacka": "bananas",
         "klip": "twitch_HedonisticThoughtfulFlyFloof--wSIn8fy1TdCHnOr",
         "streamer": "tminnzy",
-        "stari_h": 17.3,
+        "stari_h": 21.7,
         "views": 14,
         "views_za_h": 1
       },
@@ -227,25 +227,25 @@
         "znacka": "fanpage",
         "klip": "twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI",
         "streamer": "caseoh_",
-        "stari_h": 17.5,
+        "stari_h": 21.9,
         "views": 45,
-        "views_za_h": 3
+        "views_za_h": 2
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_BetterInventiveEmuBabyRage-5ceX898FK30i4Gkb",
         "streamer": "xalisa",
-        "stari_h": 23.9,
+        "stari_h": 28.4,
         "views": 463,
-        "views_za_h": 19
+        "views_za_h": 16
       },
       {
         "znacka": "bananas",
         "klip": "twitch_AgitatedDrabLampStinkyCheese-jxcNBS7zErvvuFoc",
         "streamer": "tminnzy",
-        "stari_h": 24.0,
+        "stari_h": 28.5,
         "views": 477,
-        "views_za_h": 20
+        "views_za_h": 17
       }
     ],
     "chybi_klice": 0,
@@ -258,10 +258,14 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 8
+    "deploye_24h": 9
   },
   "sit_data": null,
   "alerty": [
+    {
+      "klic": "ticho:bananas",
+      "text": "bananas: nic nepublikováno 4+ h (poslední post 17.12. 18:15)"
+    },
     {
       "klic": "ticho:fanpage",
       "text": "fanpage: nic nepublikováno 4+ h (poslední post 17.12. 02:06)"
@@ -269,10 +273,14 @@
   ],
   "denni_odeslano": "2026-12-16",
   "alerty_stav": {
+    "ticho:bananas": {
+      "od": "2026-12-18T00:02:47.391497+01:00",
+      "poslano": "2026-12-18T00:02:47+01:00"
+    },
     "ticho:fanpage": {
       "od": "2026-12-17T19:37:34.633381+01:00",
       "poslano": "2026-12-17T19:37:34+01:00"
     }
   },
-  "podpis": "ticho:fanpage"
+  "podpis": "ticho:bananas|ticho:fanpage"
 }
