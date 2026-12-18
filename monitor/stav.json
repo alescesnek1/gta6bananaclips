@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-18T08:09:45+01:00",
+  "cas": "2026-12-18T15:21:55+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-18T05:30:39+00:00",
-    "denne_uspech_pred_min": 99,
+    "denne_posledni_uspech": "2026-12-18T12:52:14+00:00",
+    "denne_uspech_pred_min": 90,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "17.12. 12:00 – 18.12. 12:00",
-    "den": "2026-12-17",
+    "okno": "18.12. 12:00 – 19.12. 12:00",
+    "den": "2026-12-18",
     "znacky": {
       "bananas": {
-        "postu": 2,
+        "postu": 0,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -72,7 +72,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-16T19:35:00+01:00",
-        "stari_h": 36.6,
+        "stari_h": 43.8,
         "views": 326,
         "likes": 3,
         "comments": 0,
@@ -87,7 +87,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-16T19:41:00+01:00",
-        "stari_h": 36.5,
+        "stari_h": 43.7,
         "views": 251,
         "likes": 0,
         "comments": 0,
@@ -102,8 +102,23 @@
         "hot": false,
         "live": false,
         "due": "2026-12-17T02:06:00+01:00",
-        "stari_h": 30.1,
+        "stari_h": 37.3,
         "views": 223,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_QuaintFreezingMagePJSugar-ZFwICUDMzvlsu9oz",
+        "streamer": "alkaizerx",
+        "sit": "instagram",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-18T07:51:00+01:00",
+        "stari_h": 7.5,
+        "views": 156,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -117,23 +132,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-16T19:35:00+01:00",
-        "stari_h": 36.6,
+        "stari_h": 43.8,
         "views": 156,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_BetterInventiveEmuBabyRage-5ceX898FK30i4Gkb",
-        "streamer": "xalisa",
-        "sit": "instagram",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-16T19:41:00+01:00",
-        "stari_h": 36.5,
-        "views": 152,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -144,7 +144,7 @@
       "bananas": {
         "instagram": {
           "n": 4,
-          "views": 5,
+          "views": 44,
           "likes": 0
         },
         "twitter": {
@@ -211,41 +211,41 @@
         "znacka": "bananas",
         "klip": "twitch_QuaintFreezingMagePJSugar-ZFwICUDMzvlsu9oz",
         "streamer": "alkaizerx",
-        "stari_h": 0.3,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 7.5,
+        "views": 156,
+        "views_za_h": 21
       },
       {
         "znacka": "bananas",
         "klip": "twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
         "streamer": "garek",
-        "stari_h": 13.9,
+        "stari_h": 21.1,
         "views": 190,
-        "views_za_h": 14
+        "views_za_h": 9
       },
       {
         "znacka": "bananas",
         "klip": "twitch_HedonisticThoughtfulFlyFloof--wSIn8fy1TdCHnOr",
         "streamer": "tminnzy",
-        "stari_h": 29.8,
+        "stari_h": 37.0,
         "views": 76,
-        "views_za_h": 3
+        "views_za_h": 2
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI",
         "streamer": "caseoh_",
-        "stari_h": 30.1,
+        "stari_h": 37.3,
         "views": 298,
-        "views_za_h": 10
+        "views_za_h": 8
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_BetterInventiveEmuBabyRage-5ceX898FK30i4Gkb",
         "streamer": "xalisa",
-        "stari_h": 36.5,
+        "stari_h": 43.7,
         "views": 484,
-        "views_za_h": 13
+        "views_za_h": 11
       }
     ],
     "chybi_klice": 0,
@@ -258,7 +258,7 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 4
+    "deploye_24h": 5
   },
   "sit_data": null,
   "alerty": [],
