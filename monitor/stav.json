@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-19T18:52:29+01:00",
+  "cas": "2026-12-19T23:30:20+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-19T17:19:16+00:00",
-    "denne_uspech_pred_min": 33,
+    "denne_posledni_uspech": "2026-12-19T21:27:02+00:00",
+    "denne_uspech_pred_min": 63,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -62,7 +62,7 @@
     }
   },
   "vykon": {
-    "zmereno": 5,
+    "zmereno": 10,
     "top5": [
       {
         "znacka": "bananas",
@@ -72,7 +72,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 35.0,
+        "stari_h": 39.7,
         "views": 191,
         "likes": 0,
         "comments": 0,
@@ -87,7 +87,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 35.0,
+        "stari_h": 39.7,
         "views": 157,
         "likes": 0,
         "comments": 0,
@@ -102,7 +102,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 35.0,
+        "stari_h": 39.7,
         "views": 66,
         "likes": 0,
         "comments": 0,
@@ -117,7 +117,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 35.0,
+        "stari_h": 39.7,
         "views": 2,
         "likes": 0,
         "comments": 0,
@@ -126,13 +126,13 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_QuaintFreezingMagePJSugar-ZFwICUDMzvlsu9oz",
-        "streamer": "alkaizerx",
-        "sit": "tiktok",
+        "klip": "twitch_HomelyBlindingGarbageTwitchRPG-ZGX69uh1g0cwEqh-",
+        "streamer": "gorgc",
+        "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 35.0,
+        "due": "2026-12-19T18:52:00+01:00",
+        "stari_h": 4.6,
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -143,28 +143,28 @@
     "prumer": {
       "bananas": {
         "instagram": {
-          "n": 1,
-          "views": 157,
+          "n": 2,
+          "views": 78,
           "likes": 0
         },
         "twitter": {
-          "n": 1,
-          "views": 66,
+          "n": 2,
+          "views": 33,
           "likes": 0
         },
         "facebook": {
-          "n": 1,
-          "views": 191,
+          "n": 2,
+          "views": 96,
           "likes": 0
         },
         "tiktok": {
-          "n": 1,
+          "n": 2,
           "views": 0,
           "likes": 0
         },
         "threads": {
-          "n": 1,
-          "views": 2,
+          "n": 2,
+          "views": 1,
           "likes": 0
         }
       }
@@ -172,11 +172,19 @@
     "nejnovejsi": [
       {
         "znacka": "bananas",
+        "klip": "twitch_HomelyBlindingGarbageTwitchRPG-ZGX69uh1g0cwEqh-",
+        "streamer": "gorgc",
+        "stari_h": 4.6,
+        "views": 0,
+        "views_za_h": 0
+      },
+      {
+        "znacka": "bananas",
         "klip": "twitch_QuaintFreezingMagePJSugar-ZFwICUDMzvlsu9oz",
         "streamer": "alkaizerx",
-        "stari_h": 35.0,
+        "stari_h": 39.7,
         "views": 416,
-        "views_za_h": 12
+        "views_za_h": 10
       }
     ],
     "chybi_klice": 0,
@@ -189,10 +197,14 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 2
+    "deploye_24h": 3
   },
   "sit_data": null,
   "alerty": [
+    {
+      "klic": "ticho:bananas",
+      "text": "bananas: nic nepublikováno 4+ h (poslední post 19.12. 18:52)"
+    },
     {
       "klic": "ticho:fanpage",
       "text": "fanpage: nic nepublikováno 4+ h (poslední post 17.12. 02:06)"
@@ -200,10 +212,14 @@
   ],
   "denni_odeslano": "2026-12-16",
   "alerty_stav": {
+    "ticho:bananas": {
+      "od": "2026-12-19T23:30:20.432925+01:00",
+      "poslano": "2026-12-19T23:30:20+01:00"
+    },
     "ticho:fanpage": {
       "od": "2026-12-19T18:52:29.983040+01:00",
       "poslano": "2026-12-19T18:52:29+01:00"
     }
   },
-  "podpis": "ticho:fanpage"
+  "podpis": "ticho:bananas|ticho:fanpage"
 }
