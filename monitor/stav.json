@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-19T07:55:08+01:00",
+  "cas": "2026-12-19T14:33:02+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,14 +26,14 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-19T05:17:39+00:00",
-    "denne_uspech_pred_min": 97,
+    "denne_posledni_uspech": "2026-12-19T12:09:30+00:00",
+    "denne_uspech_pred_min": 84,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "18.12. 12:00 – 19.12. 12:00",
-    "den": "2026-12-18",
+    "okno": "19.12. 12:00 – 20.12. 12:00",
+    "den": "2026-12-19",
     "znacky": {
       "bananas": {
         "postu": 0,
@@ -72,7 +72,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 24.1,
+        "stari_h": 30.7,
         "views": 191,
         "likes": 0,
         "comments": 0,
@@ -87,7 +87,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-17T18:15:00+01:00",
-        "stari_h": 37.7,
+        "stari_h": 44.3,
         "views": 170,
         "likes": 2,
         "comments": 1,
@@ -102,7 +102,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 24.1,
+        "stari_h": 30.7,
         "views": 157,
         "likes": 0,
         "comments": 0,
@@ -117,7 +117,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-17T18:15:00+01:00",
-        "stari_h": 37.7,
+        "stari_h": 44.3,
         "views": 79,
         "likes": 0,
         "comments": 0,
@@ -132,7 +132,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 24.1,
+        "stari_h": 30.7,
         "views": 66,
         "likes": 0,
         "comments": 0,
@@ -174,17 +174,17 @@
         "znacka": "bananas",
         "klip": "twitch_QuaintFreezingMagePJSugar-ZFwICUDMzvlsu9oz",
         "streamer": "alkaizerx",
-        "stari_h": 24.1,
+        "stari_h": 30.7,
         "views": 416,
-        "views_za_h": 17
+        "views_za_h": 14
       },
       {
         "znacka": "bananas",
         "klip": "twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
         "streamer": "garek",
-        "stari_h": 37.7,
+        "stari_h": 44.3,
         "views": 262,
-        "views_za_h": 7
+        "views_za_h": 6
       }
     ],
     "chybi_klice": 0,
@@ -197,7 +197,7 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 2
+    "deploye_24h": 1
   },
   "sit_data": null,
   "alerty": [],
