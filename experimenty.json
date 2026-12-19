@@ -5249,6 +5249,250 @@
           "shares": 0
         }
       }
+    },
+    "bananas:twitch_AgitatedDrabLampStinkyCheese-jxcNBS7zErvvuFoc": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-16T19:35:00+01:00",
+      "due_ts": 1797446100.0,
+      "age_h": 65.6,
+      "views": 622.0,
+      "eng": 3.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 8,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 0.25,
+          "averageTimeWatched": 1.85,
+          "reach": 9
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 131,
+          "clicks": 0
+        },
+        "youtube": {
+          "reactions": 3,
+          "comments": 0,
+          "engagementRate": 0.92,
+          "views": 326
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 156,
+          "reach": 132,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
+    },
+    "bananas:twitch_HedonisticThoughtfulFlyFloof--wSIn8fy1TdCHnOr": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-17T02:21:00+01:00",
+      "due_ts": 1797470460.0,
+      "age_h": 58.8,
+      "views": 122.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 9,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 0.29,
+          "averageTimeWatched": 1.95,
+          "reach": 9
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 111,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 0,
+          "reach": 0,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 2,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
+    },
+    "fanpage:twitch_BetterInventiveEmuBabyRage-5ceX898FK30i4Gkb": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-16T19:41:00+01:00",
+      "due_ts": 1797446460.0,
+      "age_h": 65.5,
+      "views": 497.0,
+      "eng": 0.0,
+      "nets": {
+        "youtube": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 94,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 152,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 12.2,
+          "averageTimeWatched": 5.81,
+          "reach": 124
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 251,
+          "reach": 197,
+          "shares": 0,
+          "clicks": 0
+        }
+      }
+    },
+    "fanpage:twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-17T02:06:00+01:00",
+      "due_ts": 1797469560.0,
+      "age_h": 59.1,
+      "views": 302.0,
+      "eng": 1.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 39,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 2.86,
+          "views": 39,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 2.12,
+          "averageTimeWatched": 3.63,
+          "reach": 35
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 224,
+          "reach": 194,
+          "shares": 0,
+          "clicks": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -5259,6 +5503,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1797598327.1682622,
-  "measured_at": "2026-12-18T12:52:07+00:00"
+  "measured_ts": 1797682163.9091227,
+  "measured_at": "2026-12-19T12:09:23+00:00"
 }
