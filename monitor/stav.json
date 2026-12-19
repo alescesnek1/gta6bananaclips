@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-19T14:33:02+01:00",
+  "cas": "2026-12-19T18:52:29+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-19T12:09:30+00:00",
-    "denne_uspech_pred_min": 84,
+    "denne_posledni_uspech": "2026-12-19T17:19:16+00:00",
+    "denne_uspech_pred_min": 33,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -36,7 +36,7 @@
     "den": "2026-12-19",
     "znacky": {
       "bananas": {
-        "postu": 0,
+        "postu": 1,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -44,7 +44,7 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-12-18T07:51:00+01:00",
+        "posledni": "2026-12-19T18:52:00+01:00",
         "dalsi": null
       },
       "fanpage": {
@@ -62,7 +62,7 @@
     }
   },
   "vykon": {
-    "zmereno": 10,
+    "zmereno": 5,
     "top5": [
       {
         "znacka": "bananas",
@@ -72,25 +72,10 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 30.7,
+        "stari_h": 35.0,
         "views": 191,
         "likes": 0,
         "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
-        "streamer": "garek",
-        "sit": "twitter",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-17T18:15:00+01:00",
-        "stari_h": 44.3,
-        "views": 170,
-        "likes": 2,
-        "comments": 1,
         "shares": 0,
         "saves": 0
       },
@@ -102,23 +87,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 30.7,
+        "stari_h": 35.0,
         "views": 157,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
-        "streamer": "garek",
-        "sit": "facebook",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-17T18:15:00+01:00",
-        "stari_h": 44.3,
-        "views": 79,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -132,8 +102,38 @@
         "hot": false,
         "live": false,
         "due": "2026-12-18T07:51:00+01:00",
-        "stari_h": 30.7,
+        "stari_h": 35.0,
         "views": 66,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_QuaintFreezingMagePJSugar-ZFwICUDMzvlsu9oz",
+        "streamer": "alkaizerx",
+        "sit": "threads",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-18T07:51:00+01:00",
+        "stari_h": 35.0,
+        "views": 2,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_QuaintFreezingMagePJSugar-ZFwICUDMzvlsu9oz",
+        "streamer": "alkaizerx",
+        "sit": "tiktok",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-18T07:51:00+01:00",
+        "stari_h": 35.0,
+        "views": 0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -143,28 +143,28 @@
     "prumer": {
       "bananas": {
         "instagram": {
-          "n": 2,
-          "views": 80,
+          "n": 1,
+          "views": 157,
           "likes": 0
         },
         "twitter": {
-          "n": 2,
-          "views": 118,
-          "likes": 1
+          "n": 1,
+          "views": 66,
+          "likes": 0
         },
         "facebook": {
-          "n": 2,
-          "views": 135,
+          "n": 1,
+          "views": 191,
           "likes": 0
         },
         "tiktok": {
-          "n": 2,
+          "n": 1,
           "views": 0,
           "likes": 0
         },
         "threads": {
-          "n": 2,
-          "views": 6,
+          "n": 1,
+          "views": 2,
           "likes": 0
         }
       }
@@ -174,17 +174,9 @@
         "znacka": "bananas",
         "klip": "twitch_QuaintFreezingMagePJSugar-ZFwICUDMzvlsu9oz",
         "streamer": "alkaizerx",
-        "stari_h": 30.7,
+        "stari_h": 35.0,
         "views": 416,
-        "views_za_h": 14
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc",
-        "streamer": "garek",
-        "stari_h": 44.3,
-        "views": 262,
-        "views_za_h": 6
+        "views_za_h": 12
       }
     ],
     "chybi_klice": 0,
@@ -197,11 +189,21 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 1
+    "deploye_24h": 2
   },
   "sit_data": null,
-  "alerty": [],
+  "alerty": [
+    {
+      "klic": "ticho:fanpage",
+      "text": "fanpage: nic nepublikováno 4+ h (poslední post 17.12. 02:06)"
+    }
+  ],
   "denni_odeslano": "2026-12-16",
-  "alerty_stav": {},
-  "podpis": ""
+  "alerty_stav": {
+    "ticho:fanpage": {
+      "od": "2026-12-19T18:52:29.983040+01:00",
+      "poslano": "2026-12-19T18:52:29+01:00"
+    }
+  },
+  "podpis": "ticho:fanpage"
 }
