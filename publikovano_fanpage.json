@@ -1156,5 +1156,40 @@
     "nudity": null,
     "category": "Grand Theft Auto VI",
     "slot": "2026-12-20T10:00:00+01:00"
+  },
+  "twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR": {
+    "url": "https://6b27e905a167fbc62e315a0c--gta6bananaclips-media.netlify.app/20261220/twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR.mp4",
+    "path": "20261220/twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR.mp4",
+    "due": "2026-12-20T16:56:00+01:00",
+    "draft": false,
+    "posts": {
+      "6afc433aece6dfde5ff6749b": "6b27e90e1ade8fa5409fd561",
+      "6afc42e6ece6dfde5ff66dca": "6b27e90fba690c34a15179e6",
+      "6afc4429ece6dfde5ff683db": "6b27e90fc7a6e541bd41296b",
+      "6afc4413ece6dfde5ff68286": "6b27e91067ef00e85852603e",
+      "6afc43ffece6dfde5ff68162": "6b27e91167ef00e858526041"
+    },
+    "mb": 11.3,
+    "channel": "thebausffs",
+    "platform": "twitch",
+    "score": 316.7,
+    "hot": false,
+    "rating": 5,
+    "views": 2617,
+    "golden": false,
+    "title": "Thebausffs Hits BREAKING POINT In League! 😭",
+    "video_id": "2961306512",
+    "vod_offset": 11945,
+    "created": 1797535506,
+    "payoff": "https://6b27e905a167fbc62e315a0c--gta6bananaclips-media.netlify.app/20261220/twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR_payoff.mp4",
+    "funny": 0.0,
+    "tags": [
+      "rage",
+      "wow"
+    ],
+    "quote": "what the F***?",
+    "nudity": false,
+    "category": "League of Legends",
+    "slot": "2026-12-20T17:00:00+01:00"
   }
 }
