@@ -5493,6 +5493,122 @@
           "clicks": 0
         }
       }
+    },
+    "bananas:twitch_SplendidSparklingPotatoHotPokket-UbYgB6w7k1cCJsAc": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-17T18:15:00+01:00",
+      "due_ts": 1797527700.0,
+      "age_h": 63.3,
+      "views": 329.0,
+      "eng": 3.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 3,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 0.11,
+          "averageTimeWatched": 2.23,
+          "reach": 3
+        },
+        "twitter": {
+          "reactions": 2,
+          "comments": 1,
+          "engagementRate": 1.27,
+          "reposts": 0,
+          "impressions": 237,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 79,
+          "reach": 72,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 10,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
+    },
+    "bananas:twitch_QuaintFreezingMagePJSugar-ZFwICUDMzvlsu9oz": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-18T07:51:00+01:00",
+      "due_ts": 1797576660.0,
+      "age_h": 49.7,
+      "views": 499.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 157,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 13.44,
+          "averageTimeWatched": 7.26,
+          "reach": 110
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0.68,
+          "reposts": 0,
+          "impressions": 148,
+          "clicks": 1
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 192,
+          "reach": 161,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 2,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -5503,6 +5619,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1797682163.9091227,
-  "measured_at": "2026-12-19T12:09:23+00:00"
+  "measured_ts": 1797755433.5402193,
+  "measured_at": "2026-12-20T08:30:33+00:00"
 }
