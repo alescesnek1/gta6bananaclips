@@ -458,6 +458,15 @@
         "url": "https://6b26f696e9d979220dc22570--gta6bananaclips-media.netlify.app/stories/20261219/bananas_twitch_HomelyBlindingGarbageTwitchRPG-ZGX69uh1g0cwEqh-_story.mp4",
         "draft": false,
         "done": true
+      },
+      "twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL": {
+        "due": "2026-12-20T15:47:00+01:00",
+        "posts": {
+          "6af7142262b70b94b01ac608": "6b27e92167ef00e85852634a"
+        },
+        "url": "https://6b27e91aa86eb5d5d133661d--gta6bananaclips-media.netlify.app/stories/20261220/bananas_twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL_story.mp4",
+        "draft": false,
+        "done": true
       }
     },
     "days": {
@@ -1106,13 +1115,48 @@
           }
         },
         "built": "2026-12-19T13:09+01:00"
+      },
+      "2026-12-20": {
+        "items": {
+          "stories/20261220/bananas_0_question.jpg": {
+            "kind": "question",
+            "due": "2026-12-20T19:17:00+01:00",
+            "url": "https://6b27e936cbaf56234ddde4ac--gta6bananaclips-media.netlify.app/stories/20261220/bananas_0_question.jpg",
+            "alt": "Who was funnier yesterday? Gorgc or Pokelawls Reply with a name",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b27e93e544619e16014e43a"
+            },
+            "draft": false
+          },
+          "stories/20261220/bananas_1_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-20T23:03:00+01:00",
+            "url": "https://6b27e936cbaf56234ddde4ac--gta6bananaclips-media.netlify.app/stories/20261220/bananas_1_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b27e93fba690c34a1519a95"
+            },
+            "draft": false
+          },
+          "stories/20261220/bananas_2_guess.jpg": {
+            "kind": "guess",
+            "due": "2026-12-21T02:22:00+01:00",
+            "url": "https://6b27e936cbaf56234ddde4ac--gta6bananaclips-media.netlify.app/stories/20261220/bananas_2_guess.jpg",
+            "alt": "Guess the banana score Pokelawls's clip from yesterday Reply with your guess, 1 to 10",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b27e93f67ef00e858526998"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-20T15:41+01:00"
       }
     },
     "pool": {
       "bananas_07.jpg": "2026-12-17",
       "bananas_12.jpg": "2026-12-18",
       "bananas_15.jpg": "2026-12-19",
-      "bananas_11.jpg": "2026-11-21",
+      "bananas_11.jpg": "2026-12-20",
       "bananas_19.jpg": "2026-11-24",
       "bananas_09.jpg": "2026-11-25",
       "bananas_01.jpg": "2026-11-26",
@@ -1425,6 +1469,15 @@
           "6afc42e6ece6dfde5ff66dca": "6b237e6fb22d0a9fb24f8be4"
         },
         "url": "https://6b237e68d0894131c505a61b--gta6bananaclips-media.netlify.app/stories/20261216/fanpage_twitch_AlertSmilingSquidEleGiggle-gUUH5L7Pfh64gteI_story.mp4",
+        "draft": false,
+        "done": true
+      },
+      "twitch_ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv": {
+        "due": "2026-12-20T15:45:00+01:00",
+        "posts": {
+          "6afc42e6ece6dfde5ff66dca": "6b27e92f1ade8fa5409fe388"
+        },
+        "url": "https://6b27e928790d94bea71ee881--gta6bananaclips-media.netlify.app/stories/20261220/fanpage_twitch_ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv_story.mp4",
         "draft": false,
         "done": true
       }
@@ -1942,6 +1995,31 @@
           }
         },
         "built": "2026-12-19T13:09+01:00"
+      },
+      "2026-12-20": {
+        "items": {
+          "stories/20261220/fanpage_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-20T23:07:00+01:00",
+            "url": "https://6b27e936cbaf56234ddde4ac--gta6bananaclips-media.netlify.app/stories/20261220/fanpage_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b27e940cdca2b4c2a8f8030"
+            },
+            "draft": false
+          },
+          "stories/20261220/fanpage_1_rate.jpg": {
+            "kind": "rate",
+            "due": "2026-12-21T04:12:00+01:00",
+            "url": "https://6b27e936cbaf56234ddde4ac--gta6bananaclips-media.netlify.app/stories/20261220/fanpage_1_rate.jpg",
+            "alt": "Rate this one Acie, yesterday Send me a number, 1 to 10",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b27e940c7a6e541bd413a64"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-20T15:41+01:00"
       }
     },
     "pool": {
@@ -1950,7 +2028,7 @@
       "fanpage_15.jpg": "2026-12-16",
       "fanpage_17.jpg": "2026-12-18",
       "fanpage_01.jpg": "2026-12-19",
-      "fanpage_19.jpg": "2026-11-25",
+      "fanpage_19.jpg": "2026-12-20",
       "fanpage_20.jpg": "2026-11-26",
       "fanpage_13.jpg": "2026-11-28",
       "fanpage_16.jpg": "2026-11-29",
