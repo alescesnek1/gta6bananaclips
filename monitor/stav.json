@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-20T23:47:00+01:00",
+  "cas": "2026-12-21T08:50:36+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-20T20:04:29+00:00",
-    "denne_uspech_pred_min": 163,
+    "denne_posledni_uspech": "2026-12-21T05:49:38+00:00",
+    "denne_uspech_pred_min": 121,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -72,23 +72,23 @@
         "hot": false,
         "live": false,
         "due": "2026-12-19T18:52:00+01:00",
-        "stari_h": 28.9,
-        "views": 187,
+        "stari_h": 38.0,
+        "views": 214,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0
       },
       {
-        "znacka": "bananas",
-        "klip": "twitch_HomelyBlindingGarbageTwitchRPG-ZGX69uh1g0cwEqh-",
-        "streamer": "gorgc",
+        "znacka": "fanpage",
+        "klip": "twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR",
+        "streamer": "thebausffs",
         "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-12-19T18:52:00+01:00",
-        "stari_h": 28.9,
-        "views": 142,
+        "due": "2026-12-20T16:56:00+01:00",
+        "stari_h": 15.9,
+        "views": 199,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -102,8 +102,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-19T18:52:00+01:00",
-        "stari_h": 28.9,
-        "views": 108,
+        "stari_h": 38.0,
+        "views": 187,
         "likes": 2,
         "comments": 1,
         "shares": 2,
@@ -113,12 +113,12 @@
         "znacka": "bananas",
         "klip": "twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
         "streamer": "pokelawls",
-        "sit": "instagram",
+        "sit": "facebook",
         "hot": false,
         "live": false,
         "due": "2026-12-20T10:59:00+01:00",
-        "stari_h": 12.8,
-        "views": 43,
+        "stari_h": 21.9,
+        "views": 160,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -128,12 +128,12 @@
         "znacka": "bananas",
         "klip": "twitch_HomelyBlindingGarbageTwitchRPG-ZGX69uh1g0cwEqh-",
         "streamer": "gorgc",
-        "sit": "threads",
+        "sit": "instagram",
         "hot": false,
         "live": false,
         "due": "2026-12-19T18:52:00+01:00",
-        "stari_h": 28.9,
-        "views": 1,
+        "stari_h": 38.0,
+        "views": 142,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -144,17 +144,17 @@
       "bananas": {
         "instagram": {
           "n": 2,
-          "views": 92,
+          "views": 95,
           "likes": 0
         },
         "twitter": {
           "n": 2,
-          "views": 54,
-          "likes": 1
+          "views": 138,
+          "likes": 2
         },
         "facebook": {
           "n": 2,
-          "views": 94,
+          "views": 187,
           "likes": 0
         },
         "tiktok": {
@@ -171,12 +171,12 @@
       "fanpage": {
         "twitter": {
           "n": 2,
-          "views": 0,
+          "views": 70,
           "likes": 0
         },
         "instagram": {
           "n": 2,
-          "views": 0,
+          "views": 100,
           "likes": 0
         },
         "threads": {
@@ -201,33 +201,33 @@
         "znacka": "fanpage",
         "klip": "twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR",
         "streamer": "thebausffs",
-        "stari_h": 6.9,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 15.9,
+        "views": 225,
+        "views_za_h": 14
       },
       {
         "znacka": "bananas",
         "klip": "twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
         "streamer": "pokelawls",
-        "stari_h": 12.8,
-        "views": 43,
-        "views_za_h": 3
+        "stari_h": 21.9,
+        "views": 297,
+        "views_za_h": 14
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv",
         "streamer": "acie",
-        "stari_h": 13.7,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 22.7,
+        "views": 114,
+        "views_za_h": 5
       },
       {
         "znacka": "bananas",
         "klip": "twitch_HomelyBlindingGarbageTwitchRPG-ZGX69uh1g0cwEqh-",
         "streamer": "gorgc",
-        "stari_h": 28.9,
-        "views": 438,
-        "views_za_h": 15
+        "stari_h": 38.0,
+        "views": 544,
+        "views_za_h": 14
       }
     ],
     "chybi_klice": 0,
@@ -243,34 +243,8 @@
     "deploye_24h": 6
   },
   "sit_data": null,
-  "alerty": [
-    {
-      "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 163 min (limit 150 min)"
-    },
-    {
-      "klic": "ticho:bananas",
-      "text": "bananas: nic nepublikováno 4+ h (poslední post 20.12. 10:59)"
-    },
-    {
-      "klic": "ticho:fanpage",
-      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
-    }
-  ],
+  "alerty": [],
   "denni_odeslano": "2026-12-16",
-  "alerty_stav": {
-    "denne_stary": {
-      "od": "2026-12-20T08:03:09.901295+01:00",
-      "poslano": "2026-12-20T23:47:00+01:00"
-    },
-    "ticho:bananas": {
-      "od": "2026-12-20T23:47:00.296379+01:00",
-      "poslano": "2026-12-20T23:47:00+01:00"
-    },
-    "ticho:fanpage": {
-      "od": "2026-12-20T23:47:00.296379+01:00",
-      "poslano": "2026-12-20T23:47:00+01:00"
-    }
-  },
-  "podpis": "denne_stary|ticho:bananas|ticho:fanpage"
+  "alerty_stav": {},
+  "podpis": ""
 }
