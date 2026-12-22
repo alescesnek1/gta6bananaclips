@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-22T08:55:24+01:00",
+  "cas": "2026-12-22T21:00:23+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,14 +26,14 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-22T06:52:11+00:00",
-    "denne_uspech_pred_min": 63,
+    "denne_posledni_uspech": "2026-12-22T18:26:08+00:00",
+    "denne_uspech_pred_min": 94,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "21.12. 12:00 – 22.12. 12:00",
-    "den": "2026-12-21",
+    "okno": "22.12. 12:00 – 23.12. 12:00",
+    "den": "2026-12-22",
     "znacky": {
       "bananas": {
         "postu": 1,
@@ -44,7 +44,7 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-12-21T13:49:00+01:00",
+        "posledni": "2026-12-22T18:24:00+01:00",
         "dalsi": null
       },
       "fanpage": {
@@ -62,18 +62,18 @@
     }
   },
   "vykon": {
-    "zmereno": 19,
+    "zmereno": 10,
     "top5": [
       {
-        "znacka": "fanpage",
-        "klip": "twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR",
-        "streamer": "thebausffs",
-        "sit": "instagram",
+        "znacka": "bananas",
+        "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
+        "streamer": "reet",
+        "sit": "twitter",
         "hot": false,
         "live": false,
-        "due": "2026-12-20T16:56:00+01:00",
-        "stari_h": 40.0,
-        "views": 199,
+        "due": "2026-12-21T13:49:00+01:00",
+        "stari_h": 31.2,
+        "views": 15,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -81,59 +81,59 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
-        "streamer": "pokelawls",
+        "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
+        "streamer": "reet",
         "sit": "facebook",
         "hot": false,
         "live": false,
-        "due": "2026-12-20T10:59:00+01:00",
-        "stari_h": 45.9,
-        "views": 161,
+        "due": "2026-12-21T13:49:00+01:00",
+        "stari_h": 31.2,
+        "views": 12,
         "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0
       },
       {
-        "znacka": "fanpage",
-        "klip": "twitch_ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv",
-        "streamer": "acie",
-        "sit": "twitter",
+        "znacka": "bananas",
+        "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
+        "streamer": "reet",
+        "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-12-20T10:08:00+01:00",
-        "stari_h": 46.8,
-        "views": 122,
-        "likes": 1,
+        "due": "2026-12-21T13:49:00+01:00",
+        "stari_h": 31.2,
+        "views": 11,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
-        "streamer": "pokelawls",
-        "sit": "twitter",
+        "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
+        "streamer": "reet",
+        "sit": "threads",
         "hot": false,
         "live": false,
-        "due": "2026-12-20T10:59:00+01:00",
-        "stari_h": 45.9,
-        "views": 94,
-        "likes": 1,
-        "comments": 1,
+        "due": "2026-12-21T13:49:00+01:00",
+        "stari_h": 31.2,
+        "views": 1,
+        "likes": 0,
+        "comments": 0,
         "shares": 0,
         "saves": 0
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
-        "streamer": "pokelawls",
+        "klip": "twitch_RealMoralRabbitThunBeast-MzYdmJFsedm0716T",
+        "streamer": "tfue",
         "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-12-20T10:59:00+01:00",
-        "stari_h": 45.9,
-        "views": 49,
+        "due": "2026-12-22T18:24:00+01:00",
+        "stari_h": 2.6,
+        "views": 0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -144,17 +144,17 @@
       "bananas": {
         "instagram": {
           "n": 2,
-          "views": 28,
+          "views": 6,
           "likes": 0
         },
         "twitter": {
           "n": 2,
-          "views": 54,
+          "views": 8,
           "likes": 0
         },
         "facebook": {
           "n": 2,
-          "views": 86,
+          "views": 6,
           "likes": 0
         },
         "tiktok": {
@@ -164,33 +164,6 @@
         },
         "threads": {
           "n": 2,
-          "views": 0,
-          "likes": 0
-        }
-      },
-      "fanpage": {
-        "twitter": {
-          "n": 2,
-          "views": 74,
-          "likes": 0
-        },
-        "instagram": {
-          "n": 2,
-          "views": 100,
-          "likes": 0
-        },
-        "threads": {
-          "n": 2,
-          "views": 0,
-          "likes": 0
-        },
-        "tiktok": {
-          "n": 2,
-          "views": 0,
-          "likes": 0
-        },
-        "facebook": {
-          "n": 1,
           "views": 0,
           "likes": 0
         }
@@ -199,40 +172,24 @@
     "nejnovejsi": [
       {
         "znacka": "bananas",
-        "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
-        "streamer": "reet",
-        "stari_h": 19.1,
-        "views": 36,
-        "views_za_h": 2
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR",
-        "streamer": "thebausffs",
-        "stari_h": 40.0,
-        "views": 226,
-        "views_za_h": 6
+        "klip": "twitch_RealMoralRabbitThunBeast-MzYdmJFsedm0716T",
+        "streamer": "tfue",
+        "stari_h": 2.6,
+        "views": 0,
+        "views_za_h": 0
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
-        "streamer": "pokelawls",
-        "stari_h": 45.9,
-        "views": 304,
-        "views_za_h": 7
-      },
-      {
-        "znacka": "fanpage",
-        "klip": "twitch_ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv",
-        "streamer": "acie",
-        "stari_h": 46.8,
-        "views": 122,
-        "views_za_h": 3
+        "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
+        "streamer": "reet",
+        "stari_h": 31.2,
+        "views": 39,
+        "views_za_h": 1
       }
     ],
     "chybi_klice": 0,
     "chyby": [],
-    "postu_celkem": 19,
+    "postu_celkem": 10,
     "nenalezeno": 0
   },
   "netlify": {
@@ -243,8 +200,18 @@
     "deploye_24h": 3
   },
   "sit_data": null,
-  "alerty": [],
+  "alerty": [
+    {
+      "klic": "ticho:fanpage",
+      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
+    }
+  ],
   "denni_odeslano": "2026-12-16",
-  "alerty_stav": {},
-  "podpis": ""
+  "alerty_stav": {
+    "ticho:fanpage": {
+      "od": "2026-12-22T21:00:23.997127+01:00",
+      "poslano": "2026-12-22T21:00:23+01:00"
+    }
+  },
+  "podpis": "ticho:fanpage"
 }
