@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-21T22:49:45+01:00",
+  "cas": "2026-12-22T08:55:24+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-21T20:49:44+00:00",
-    "denne_uspech_pred_min": 60,
+    "denne_posledni_uspech": "2026-12-22T06:52:11+00:00",
+    "denne_uspech_pred_min": 63,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -72,7 +72,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-20T16:56:00+01:00",
-        "stari_h": 29.9,
+        "stari_h": 40.0,
         "views": 199,
         "likes": 0,
         "comments": 0,
@@ -87,8 +87,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-20T10:59:00+01:00",
-        "stari_h": 35.8,
-        "views": 160,
+        "stari_h": 45.9,
+        "views": 161,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -102,8 +102,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-20T10:08:00+01:00",
-        "stari_h": 36.7,
-        "views": 114,
+        "stari_h": 46.8,
+        "views": 122,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -117,7 +117,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-20T10:59:00+01:00",
-        "stari_h": 35.8,
+        "stari_h": 45.9,
         "views": 94,
         "likes": 1,
         "comments": 1,
@@ -132,7 +132,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-20T10:59:00+01:00",
-        "stari_h": 35.8,
+        "stari_h": 45.9,
         "views": 49,
         "likes": 0,
         "comments": 0,
@@ -144,7 +144,7 @@
       "bananas": {
         "instagram": {
           "n": 2,
-          "views": 24,
+          "views": 28,
           "likes": 0
         },
         "twitter": {
@@ -154,7 +154,7 @@
         },
         "facebook": {
           "n": 2,
-          "views": 80,
+          "views": 86,
           "likes": 0
         },
         "tiktok": {
@@ -171,7 +171,7 @@
       "fanpage": {
         "twitter": {
           "n": 2,
-          "views": 70,
+          "views": 74,
           "likes": 0
         },
         "instagram": {
@@ -201,32 +201,32 @@
         "znacka": "bananas",
         "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
         "streamer": "reet",
-        "stari_h": 9.0,
-        "views": 15,
+        "stari_h": 19.1,
+        "views": 36,
         "views_za_h": 2
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR",
         "streamer": "thebausffs",
-        "stari_h": 29.9,
-        "views": 225,
-        "views_za_h": 8
+        "stari_h": 40.0,
+        "views": 226,
+        "views_za_h": 6
       },
       {
         "znacka": "bananas",
         "klip": "twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL",
         "streamer": "pokelawls",
-        "stari_h": 35.8,
-        "views": 303,
-        "views_za_h": 8
+        "stari_h": 45.9,
+        "views": 304,
+        "views_za_h": 7
       },
       {
         "znacka": "fanpage",
         "klip": "twitch_ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv",
         "streamer": "acie",
-        "stari_h": 36.7,
-        "views": 114,
+        "stari_h": 46.8,
+        "views": 122,
         "views_za_h": 3
       }
     ],
@@ -243,26 +243,8 @@
     "deploye_24h": 3
   },
   "sit_data": null,
-  "alerty": [
-    {
-      "klic": "ticho:bananas",
-      "text": "bananas: nic nepublikováno 4+ h (poslední post 21.12. 13:49)"
-    },
-    {
-      "klic": "ticho:fanpage",
-      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
-    }
-  ],
+  "alerty": [],
   "denni_odeslano": "2026-12-16",
-  "alerty_stav": {
-    "ticho:bananas": {
-      "od": "2026-12-21T22:49:45.268150+01:00",
-      "poslano": "2026-12-21T22:49:45+01:00"
-    },
-    "ticho:fanpage": {
-      "od": "2026-12-21T22:49:45.268150+01:00",
-      "poslano": "2026-12-21T22:49:45+01:00"
-    }
-  },
-  "podpis": "ticho:bananas|ticho:fanpage"
+  "alerty_stav": {},
+  "podpis": ""
 }
