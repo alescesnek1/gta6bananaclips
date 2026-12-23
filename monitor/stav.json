@@ -1,10 +1,10 @@
 {
-  "cas": "2026-12-22T21:00:23+01:00",
+  "cas": "2026-12-23T08:48:49+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
       "denne-klipy": {
-        "success": 1,
+        "success": 0,
         "failure": 0,
         "cancelled": 0,
         "bezi": 0,
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-22T18:26:08+00:00",
-    "denne_uspech_pred_min": 94,
+    "denne_posledni_uspech": "2026-12-23T02:24:41+00:00",
+    "denne_uspech_pred_min": 324,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -66,14 +66,44 @@
     "top5": [
       {
         "znacka": "bananas",
+        "klip": "twitch_RealMoralRabbitThunBeast-MzYdmJFsedm0716T",
+        "streamer": "tfue",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-22T18:24:00+01:00",
+        "stari_h": 14.4,
+        "views": 227,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_RealMoralRabbitThunBeast-MzYdmJFsedm0716T",
+        "streamer": "tfue",
+        "sit": "twitter",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-22T18:24:00+01:00",
+        "stari_h": 14.4,
+        "views": 55,
+        "likes": 0,
+        "comments": 5,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
         "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
         "streamer": "reet",
         "sit": "twitter",
         "hot": false,
         "live": false,
         "due": "2026-12-21T13:49:00+01:00",
-        "stari_h": 31.2,
-        "views": 15,
+        "stari_h": 43.0,
+        "views": 23,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -87,8 +117,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-21T13:49:00+01:00",
-        "stari_h": 31.2,
-        "views": 12,
+        "stari_h": 43.0,
+        "views": 13,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -102,38 +132,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-21T13:49:00+01:00",
-        "stari_h": 31.2,
+        "stari_h": 43.0,
         "views": 11,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
-        "streamer": "reet",
-        "sit": "threads",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-21T13:49:00+01:00",
-        "stari_h": 31.2,
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_RealMoralRabbitThunBeast-MzYdmJFsedm0716T",
-        "streamer": "tfue",
-        "sit": "instagram",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-22T18:24:00+01:00",
-        "stari_h": 2.6,
-        "views": 0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -149,12 +149,12 @@
         },
         "twitter": {
           "n": 2,
-          "views": 8,
+          "views": 39,
           "likes": 0
         },
         "facebook": {
           "n": 2,
-          "views": 6,
+          "views": 120,
           "likes": 0
         },
         "tiktok": {
@@ -174,16 +174,16 @@
         "znacka": "bananas",
         "klip": "twitch_RealMoralRabbitThunBeast-MzYdmJFsedm0716T",
         "streamer": "tfue",
-        "stari_h": 2.6,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 14.4,
+        "views": 282,
+        "views_za_h": 20
       },
       {
         "znacka": "bananas",
         "klip": "twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD",
         "streamer": "reet",
-        "stari_h": 31.2,
-        "views": 39,
+        "stari_h": 43.0,
+        "views": 48,
         "views_za_h": 1
       }
     ],
@@ -202,16 +202,16 @@
   "sit_data": null,
   "alerty": [
     {
-      "klic": "ticho:fanpage",
-      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
+      "klic": "denne_stary",
+      "text": "denne-klipy: poslední úspěšný běh před 324 min (limit 150 min)"
     }
   ],
   "denni_odeslano": "2026-12-16",
   "alerty_stav": {
-    "ticho:fanpage": {
-      "od": "2026-12-22T21:00:23.997127+01:00",
-      "poslano": "2026-12-22T21:00:23+01:00"
+    "denne_stary": {
+      "od": "2026-12-23T08:48:49.449959+01:00",
+      "poslano": "2026-12-23T08:48:49+01:00"
     }
   },
-  "podpis": "ticho:fanpage"
+  "podpis": "denne_stary"
 }
