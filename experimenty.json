@@ -5832,6 +5832,64 @@
           "clicks": 0
         }
       }
+    },
+    "bananas:twitch_BlueCovertReindeerFunRun-gjJMOnneUFFiXoSD": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-21T13:49:00+01:00",
+      "due_ts": 1797857340.0,
+      "age_h": 57.5,
+      "views": 55.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 11,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 0.41,
+          "averageTimeWatched": 2.26,
+          "reach": 10
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 30,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 13,
+          "reach": 12,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -5842,6 +5900,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1797984467.583031,
-  "measured_at": "2026-12-23T00:07:47+00:00"
+  "measured_ts": 1798064356.304471,
+  "measured_at": "2026-12-23T22:19:16+00:00"
 }
