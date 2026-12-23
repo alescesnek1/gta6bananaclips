@@ -1198,6 +1198,21 @@
           }
         },
         "built": "2026-12-22T17:11+01:00"
+      },
+      "2026-12-23": {
+        "items": {
+          "stories/20261223/bananas_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-23T18:50:00+01:00",
+            "url": "https://6b2bb13273acc59dc7dd79a8--gta6bananaclips-media.netlify.app/stories/20261223/bananas_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b2bb13994bb9f7a5af2ca57"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-23T12:31+01:00"
       }
     },
     "pool": {
@@ -1206,7 +1221,7 @@
       "bananas_15.jpg": "2026-12-19",
       "bananas_11.jpg": "2026-12-20",
       "bananas_19.jpg": "2026-12-21",
-      "bananas_09.jpg": "2026-11-25",
+      "bananas_09.jpg": "2026-12-23",
       "bananas_01.jpg": "2026-11-26",
       "bananas_02.jpg": "2026-11-28",
       "bananas_18.jpg": "2026-11-29",
@@ -2108,6 +2123,21 @@
           }
         },
         "built": "2026-12-22T17:11+01:00"
+      },
+      "2026-12-23": {
+        "items": {
+          "stories/20261223/fanpage_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-23T22:28:00+01:00",
+            "url": "https://6b2bb13273acc59dc7dd79a8--gta6bananaclips-media.netlify.app/stories/20261223/fanpage_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b2bb13a366f7359f7144401"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-23T12:31+01:00"
       }
     },
     "pool": {
@@ -2119,7 +2149,7 @@
       "fanpage_19.jpg": "2026-12-20",
       "fanpage_20.jpg": "2026-12-21",
       "fanpage_13.jpg": "2026-12-22",
-      "fanpage_16.jpg": "2026-11-29",
+      "fanpage_16.jpg": "2026-12-23",
       "fanpage_11.jpg": "2026-11-30",
       "fanpage_10.jpg": "2026-12-04",
       "fanpage_06.jpg": "2026-12-06",
