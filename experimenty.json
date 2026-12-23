@@ -5667,6 +5667,171 @@
           "shares": 0
         }
       }
+    },
+    "bananas:twitch_GoodPopularSparrowVoteYea-iN1Gghg-rqwjt1HL": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-20T10:59:00+01:00",
+      "due_ts": 1797760740.0,
+      "age_h": 62.1,
+      "views": 308.0,
+      "eng": 2.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 49,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 2.92,
+          "averageTimeWatched": 4.6,
+          "reach": 38
+        },
+        "twitter": {
+          "reactions": 1,
+          "comments": 1,
+          "engagementRate": 2.04,
+          "reposts": 0,
+          "impressions": 98,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 161,
+          "reach": 134,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
+    },
+    "fanpage:twitch_ImportantHedonisticPigPunchTrees-O6RWMN_1XdLQymKv": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-20T10:08:00+01:00",
+      "due_ts": 1797757680.0,
+      "age_h": 63.0,
+      "views": 134.0,
+      "eng": 1.0,
+      "nets": {
+        "twitter": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 1.49,
+          "reposts": 0,
+          "impressions": 134,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0,
+          "reach": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        }
+      }
+    },
+    "fanpage:twitch_CorrectDiligentKoupreyPRChase-syUKrN3NuA3nx7sR": {
+      "brand": "fanpage",
+      "concept": "classic",
+      "due": "2026-12-20T16:56:00+01:00",
+      "due_ts": 1797782160.0,
+      "age_h": 56.2,
+      "views": 231.0,
+      "eng": 0.0,
+      "nets": {
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 31,
+          "clicks": 0
+        },
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 199,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 18.76,
+          "averageTimeWatched": 7.98,
+          "reach": 140
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 0,
+          "reach": 0,
+          "shares": 0,
+          "clicks": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -5677,6 +5842,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1797908614.0893872,
-  "measured_at": "2026-12-22T03:03:34+00:00"
+  "measured_ts": 1797984467.583031,
+  "measured_at": "2026-12-23T00:07:47+00:00"
 }
