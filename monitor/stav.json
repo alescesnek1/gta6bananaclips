@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-25T20:27:25+01:00",
+  "cas": "2026-12-26T00:32:39+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-25T16:57:23+00:00",
-    "denne_uspech_pred_min": 150,
+    "denne_posledni_uspech": "2026-12-25T22:19:33+00:00",
+    "denne_uspech_pred_min": 73,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -72,7 +72,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-24T19:52:00+01:00",
-        "stari_h": 24.6,
+        "stari_h": 28.7,
         "views": 708,
         "likes": 9,
         "comments": 0,
@@ -87,7 +87,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-24T01:56:00+01:00",
-        "stari_h": 42.5,
+        "stari_h": 46.6,
         "views": 242,
         "likes": 0,
         "comments": 0,
@@ -102,7 +102,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-24T19:52:00+01:00",
-        "stari_h": 24.6,
+        "stari_h": 28.7,
         "views": 197,
         "likes": 0,
         "comments": 0,
@@ -117,7 +117,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-24T01:56:00+01:00",
-        "stari_h": 42.5,
+        "stari_h": 46.6,
         "views": 137,
         "likes": 0,
         "comments": 0,
@@ -132,7 +132,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-24T19:52:00+01:00",
-        "stari_h": 24.6,
+        "stari_h": 28.7,
         "views": 121,
         "likes": 1,
         "comments": 0,
@@ -179,17 +179,17 @@
         "znacka": "bananas",
         "klip": "twitch_ComfortableSteamyBee4Head-iKnkGIYLNAnPLwoI",
         "streamer": "cloudey",
-        "stari_h": 24.6,
+        "stari_h": 28.7,
         "views": 1056,
-        "views_za_h": 43
+        "views_za_h": 37
       },
       {
         "znacka": "bananas",
         "klip": "twitch_ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr",
         "streamer": "kaicenat",
-        "stari_h": 42.5,
+        "stari_h": 46.6,
         "views": 405,
-        "views_za_h": 10
+        "views_za_h": 9
       }
     ],
     "chybi_klice": 0,
@@ -202,7 +202,7 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 2
+    "deploye_24h": 1
   },
   "sit_data": null,
   "alerty": [
