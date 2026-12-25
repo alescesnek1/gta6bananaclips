@@ -105030,5 +105030,61 @@
     "vod_offset": 14370,
     "cluster": 1,
     "added": 1798178704
+  },
+  "twitch_CourageousPopularQueleaMingLee-txkHZc99tvH6xzle": {
+    "id": "twitch_CourageousPopularQueleaMingLee-txkHZc99tvH6xzle",
+    "url": "https://www.twitch.tv/rsfearless/clip/CourageousPopularQueleaMingLee-txkHZc99tvH6xzle",
+    "channel": "rsfearless",
+    "platform": "twitch",
+    "title": "Aint his proudest apprentice",
+    "views": 591,
+    "created": 1798068612,
+    "category": "Path of Exile 2",
+    "video_id": "2966611953",
+    "vod_offset": 52582,
+    "cluster": 1,
+    "added": 1798186416
+  },
+  "twitch_ExquisiteDeafDiamondTheTarFu-zk2h1jxapyyLS_M5": {
+    "id": "twitch_ExquisiteDeafDiamondTheTarFu-zk2h1jxapyyLS_M5",
+    "url": "https://www.twitch.tv/bayesianash/clip/ExquisiteDeafDiamondTheTarFu-zk2h1jxapyyLS_M5",
+    "channel": "bayesianash",
+    "platform": "twitch",
+    "title": "🔞BAD DOG #POE2 | !s for links",
+    "views": 599,
+    "created": 1798093046,
+    "category": "Path of Exile 2",
+    "video_id": "2967361862",
+    "vod_offset": 11724,
+    "cluster": 1,
+    "added": 1798186416
+  },
+  "twitch_HyperAlertBillDuDudu-68vVQBLRcsqD0WmO": {
+    "id": "twitch_HyperAlertBillDuDudu-68vVQBLRcsqD0WmO",
+    "url": "https://www.twitch.tv/policechasenetwork247/clip/HyperAlertBillDuDudu-68vVQBLRcsqD0WmO",
+    "channel": "policechasenetwork247",
+    "platform": "twitch",
+    "title": "Umm he took the Sheriff out as well",
+    "views": 626,
+    "created": 1797965417,
+    "category": "Always On",
+    "video_id": "2965997105",
+    "vod_offset": 3247,
+    "cluster": 1,
+    "added": 1798186416
+  },
+  "twitch_ToughMoistEyeballBleedPurple-Z_-bL17NGj_PG6uQ": {
+    "id": "twitch_ToughMoistEyeballBleedPurple-Z_-bL17NGj_PG6uQ",
+    "url": "https://www.twitch.tv/pge4/clip/ToughMoistEyeballBleedPurple-Z_-bL17NGj_PG6uQ",
+    "channel": "pge4",
+    "platform": "twitch",
+    "title": "noparrynoparry",
+    "views": 591,
+    "created": 1798091831,
+    "category": "Deadlock",
+    "video_id": "2967267125",
+    "vod_offset": 17888,
+    "cluster": 1,
+    "added": 1798186416
   }
 }
