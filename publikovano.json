@@ -2473,5 +2473,40 @@
     "nudity": false,
     "category": "VALORANT",
     "slot": "2026-12-24T20:00:00+01:00"
+  },
+  "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq": {
+    "url": "https://6b2f04d088b31b50b8e94de7--gta6bananaclips-media.netlify.app/20261225/twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq.mp4",
+    "path": "20261225/twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq.mp4",
+    "due": "2026-12-26T02:24:00+01:00",
+    "draft": false,
+    "posts": {
+      "6af7142262b70b94b01ac608": "6b2f04db9150bd720a74c3c9",
+      "6af713b962b70b94b01ac27e": "6b2f04db9150bd720a74c3dd",
+      "6af7155e62b70b94b01ad06f": "6b2f04dc2b0a8710740718b9",
+      "6af714e862b70b94b01acc7f": "6b2f04dd9150bd720a74c3f2",
+      "6af714d062b70b94b01acbbc": "6b2f04ddb240e18b87b7683d"
+    },
+    "mb": 8.9,
+    "channel": "samwitch",
+    "platform": "twitch",
+    "score": 451.7,
+    "hot": false,
+    "rating": 5,
+    "views": 2536,
+    "golden": false,
+    "title": "Samwitch Gets SO MAD In GTA 6! 😭",
+    "video_id": "2966336215",
+    "vod_offset": 5085,
+    "created": 1797991814,
+    "payoff": "https://6b2f04d088b31b50b8e94de7--gta6bananaclips-media.netlify.app/20261225/twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq_payoff.mp4",
+    "funny": 0.0,
+    "tags": [
+      "rage",
+      "crash"
+    ],
+    "quote": "Okay, gotta go.",
+    "nudity": false,
+    "category": "Grand Theft Auto VI",
+    "slot": "2026-12-26T02:00:00+01:00"
   }
 }
