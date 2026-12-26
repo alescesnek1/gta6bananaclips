@@ -1290,6 +1290,31 @@
           }
         },
         "built": "2026-12-25T14:48+01:00"
+      },
+      "2026-12-26": {
+        "items": {
+          "stories/20261226/bananas_0_rate.jpg": {
+            "kind": "rate",
+            "due": "2026-12-27T02:28:00+01:00",
+            "url": "https://6b2fbb247a03bb36d905cc0e--gta6bananaclips-media.netlify.app/stories/20261226/bananas_0_rate.jpg",
+            "alt": "Rate yesterday's #1 clip Samwitch Reply with a number from 1 to 10",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b2fbb2b6a8dfd2bf7388741"
+            },
+            "draft": false
+          },
+          "stories/20261226/bananas_1_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-27T07:06:00+01:00",
+            "url": "https://6b2fbb247a03bb36d905cc0e--gta6bananaclips-media.netlify.app/stories/20261226/bananas_1_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b2fbb2c20526577bbca2f85"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-26T14:03+01:00"
       }
     },
     "pool": {
@@ -1301,7 +1326,7 @@
       "bananas_09.jpg": "2026-12-23",
       "bananas_01.jpg": "2026-12-24",
       "bananas_02.jpg": "2026-12-25",
-      "bananas_18.jpg": "2026-11-29",
+      "bananas_18.jpg": "2026-12-26",
       "bananas_16.jpg": "2026-11-30",
       "bananas_10.jpg": "2026-12-05",
       "bananas_08.jpg": "2026-12-06",
@@ -2245,6 +2270,21 @@
           }
         },
         "built": "2026-12-25T14:48+01:00"
+      },
+      "2026-12-26": {
+        "items": {
+          "stories/20261226/fanpage_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-26T17:05:00+01:00",
+            "url": "https://6b2fbb247a03bb36d905cc0e--gta6bananaclips-media.netlify.app/stories/20261226/fanpage_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b2fbb2d9150bd720ab010df"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-26T14:03+01:00"
       }
     },
     "pool": {
@@ -2259,7 +2299,7 @@
       "fanpage_16.jpg": "2026-12-23",
       "fanpage_11.jpg": "2026-12-24",
       "fanpage_10.jpg": "2026-12-25",
-      "fanpage_06.jpg": "2026-12-06",
+      "fanpage_06.jpg": "2026-12-26",
       "fanpage_05.jpg": "2026-12-07",
       "fanpage_02.jpg": "2026-12-08",
       "fanpage_18.jpg": "2026-12-09",
