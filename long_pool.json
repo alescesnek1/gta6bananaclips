@@ -103656,13 +103656,84 @@
     "channel": "samwitch",
     "platform": "twitch",
     "title": "everyone has guns",
-    "views": 1058,
+    "views": 2536,
     "created": 1797991814,
     "category": "Grand Theft Auto VI",
     "video_id": "2966336215",
     "vod_offset": 5085,
     "cluster": 1,
-    "added": 1798102563
+    "added": 1798243532,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/samwitch/20261223_twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq/source.mp4",
+    "peak": 21.85,
+    "cut": [
+      15.6,
+      24.87
+    ],
+    "dur": 30.0,
+    "tags": [
+      "rage",
+      "crash"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 0.2,
+      "crash": 0.3,
+      "rage": 0.89,
+      "first-reaction": 0.0,
+      "wow": 0.12,
+      "_loud": 4.2,
+      "_motion": 42.1
+    },
+    "quote": "Okay, gotta go.",
+    "rendered": [
+      "bananas"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 0.35,
+      "fail": 0.0,
+      "physics": 0.0,
+      "glitch": 0.0,
+      "chase": 0.25,
+      "crash": 0.0,
+      "stunt": 0.25,
+      "escape": 0.25,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.0
+    },
+    "primary": "rage",
+    "proven": [],
+    "evidence": {
+      "rage": [
+        "text"
+      ],
+      "chase": [
+        "motion"
+      ],
+      "stunt": [
+        "motion"
+      ],
+      "escape": [
+        "motion"
+      ]
+    },
+    "fun": 0.43,
+    "signals": {
+      "siren": 0.0,
+      "impact": 20.2,
+      "loud": 1.9,
+      "motion": 39.4,
+      "sustained": 1.0,
+      "spike": 2.1,
+      "laugh": 0,
+      "static": 0.02,
+      "letterbox": 0.0,
+      "luma": 124.6,
+      "dark": 0.0
+    }
   },
   "twitch_GlamorousApatheticCoffeeDAESuppy-pzKw0mS5-5kZS7id": {
     "id": "twitch_GlamorousApatheticCoffeeDAESuppy-pzKw0mS5-5kZS7id",
@@ -105690,5 +105761,89 @@
     "vod_offset": 10674,
     "cluster": 1,
     "added": 1798237158
+  },
+  "twitch_BreakableDifficultOstrichBIRB-RCzrZVubXFeHInOu": {
+    "id": "twitch_BreakableDifficultOstrichBIRB-RCzrZVubXFeHInOu",
+    "url": "https://www.twitch.tv/benjyfishy/clip/BreakableDifficultOstrichBIRB-RCzrZVubXFeHInOu",
+    "channel": "benjyfishy",
+    "platform": "twitch",
+    "title": "5K",
+    "views": 594,
+    "created": 1798050881,
+    "category": "VALORANT",
+    "video_id": "2966889556",
+    "vod_offset": 4805,
+    "cluster": 1,
+    "added": 1798243532
+  },
+  "twitch_ConcernedPowerfulJuiceTwitchRPG-fIEotIZaurBNo6A0": {
+    "id": "twitch_ConcernedPowerfulJuiceTwitchRPG-fIEotIZaurBNo6A0",
+    "url": "https://www.twitch.tv/immixed/clip/ConcernedPowerfulJuiceTwitchRPG-fIEotIZaurBNo6A0",
+    "channel": "immixed",
+    "platform": "twitch",
+    "title": "mods and crosshair",
+    "views": 590,
+    "created": 1798053839,
+    "category": "Minecraft",
+    "video_id": "2966968701",
+    "vod_offset": 1865,
+    "cluster": 1,
+    "added": 1798243532
+  },
+  "twitch_EagerFunPanRitzMitz-kuibcpm4AmDXBKx7": {
+    "id": "twitch_EagerFunPanRitzMitz-kuibcpm4AmDXBKx7",
+    "url": "https://www.twitch.tv/happyhappygal/clip/EagerFunPanRitzMitz-kuibcpm4AmDXBKx7",
+    "channel": "happyhappygal",
+    "platform": "twitch",
+    "title": "Fall Damage QUEEN",
+    "views": 820,
+    "created": 1798068763,
+    "category": "Fortnite",
+    "video_id": "2966963757",
+    "vod_offset": 17147,
+    "cluster": 1,
+    "added": 1798243532
+  },
+  "twitch_FurtiveFrozenGaurCharlietheUnicorn-hbQpsbcqHqRzznHf": {
+    "id": "twitch_FurtiveFrozenGaurCharlietheUnicorn-hbQpsbcqHqRzznHf",
+    "url": "https://www.twitch.tv/zizaran/clip/FurtiveFrozenGaurCharlietheUnicorn-hbQpsbcqHqRzznHf",
+    "channel": "zizaran",
+    "platform": "twitch",
+    "title": "ANOTHER bomb!?!?",
+    "views": 598,
+    "created": 1797989049,
+    "category": "Path of Exile 2",
+    "video_id": "2964727977",
+    "vod_offset": 153863,
+    "cluster": 1,
+    "added": 1798243532
+  },
+  "twitch_ObservantUgliestWolverineKevinTurtle-EyL8euh_CyefCe-t": {
+    "id": "twitch_ObservantUgliestWolverineKevinTurtle-EyL8euh_CyefCe-t",
+    "url": "https://www.twitch.tv/sommerset/clip/ObservantUgliestWolverineKevinTurtle-EyL8euh_CyefCe-t",
+    "channel": "sommerset",
+    "platform": "twitch",
+    "title": "she good?",
+    "views": 591,
+    "created": 1797984667,
+    "category": "Minecraft",
+    "video_id": "2966250650",
+    "vod_offset": 4387,
+    "cluster": 1,
+    "added": 1798243532
+  },
+  "twitch_TenuousDarkCaribouShazBotstix-ZdRTX8Ezm8oNodlm": {
+    "id": "twitch_TenuousDarkCaribouShazBotstix-ZdRTX8Ezm8oNodlm",
+    "url": "https://www.twitch.tv/salomelons/clip/TenuousDarkCaribouShazBotstix-ZdRTX8Ezm8oNodlm",
+    "channel": "salomelons",
+    "platform": "twitch",
+    "title": "Outfit xmas check",
+    "views": 608,
+    "created": 1798083907,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2967383495",
+    "vod_offset": 663,
+    "cluster": 1,
+    "added": 1798243532
   }
 }
