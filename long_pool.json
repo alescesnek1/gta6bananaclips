@@ -106121,5 +106121,73 @@
     "vod_offset": 20879,
     "cluster": 1,
     "added": 1798281709
+  },
+  "twitch_AgreeableBombasticTapirMikeHogu-5pQYzih4dorIWF69": {
+    "id": "twitch_AgreeableBombasticTapirMikeHogu-5pQYzih4dorIWF69",
+    "url": "https://www.twitch.tv/endra/clip/AgreeableBombasticTapirMikeHogu-5pQYzih4dorIWF69",
+    "channel": "endra",
+    "platform": "twitch",
+    "title": "I'm normal!",
+    "views": 595,
+    "created": 1798060570,
+    "category": "Escape from Tarkov",
+    "cluster": 1,
+    "added": 1798290204
+  },
+  "twitch_AntediluvianFuriousTomatoDoubleRainbow-MWH2sFLmW7rnG1qy": {
+    "id": "twitch_AntediluvianFuriousTomatoDoubleRainbow-MWH2sFLmW7rnG1qy",
+    "url": "https://www.twitch.tv/payo/clip/AntediluvianFuriousTomatoDoubleRainbow-MWH2sFLmW7rnG1qy",
+    "channel": "payo",
+    "platform": "twitch",
+    "title": "shittuh",
+    "views": 591,
+    "created": 1798139923,
+    "category": "World of Warcraft",
+    "video_id": "2967782376",
+    "vod_offset": 8986,
+    "cluster": 1,
+    "added": 1798290204
+  },
+  "twitch_CogentBenevolentHerdPipeHype-2SbPTO9Pzhlj1fBs": {
+    "id": "twitch_CogentBenevolentHerdPipeHype-2SbPTO9Pzhlj1fBs",
+    "url": "https://www.twitch.tv/zizaran/clip/CogentBenevolentHerdPipeHype-2SbPTO9Pzhlj1fBs",
+    "channel": "zizaran",
+    "platform": "twitch",
+    "title": "Ziz React to Quinn Death",
+    "views": 593,
+    "created": 1798048765,
+    "category": "Path of Exile 2",
+    "video_id": "2966562129",
+    "vod_offset": 40857,
+    "cluster": 1,
+    "added": 1798290204
+  },
+  "twitch_FitPhilanthropicChowderAMPEnergy-vntV2wOi8Mo2xjBg": {
+    "id": "twitch_FitPhilanthropicChowderAMPEnergy-vntV2wOi8Mo2xjBg",
+    "url": "https://www.twitch.tv/meerestv/clip/FitPhilanthropicChowderAMPEnergy-vntV2wOi8Mo2xjBg",
+    "channel": "meerestv",
+    "platform": "twitch",
+    "title": "trash skip",
+    "views": 598,
+    "created": 1798058228,
+    "category": "World of Warcraft",
+    "video_id": "2966618532",
+    "vod_offset": 41220,
+    "cluster": 1,
+    "added": 1798290204
+  },
+  "twitch_SpeedyPiercingCobraSuperVinlin-qUj1WLHiOAMAWJN-": {
+    "id": "twitch_SpeedyPiercingCobraSuperVinlin-qUj1WLHiOAMAWJN-",
+    "url": "https://www.twitch.tv/alkaizerx/clip/SpeedyPiercingCobraSuperVinlin-qUj1WLHiOAMAWJN-",
+    "channel": "alkaizerx",
+    "platform": "twitch",
+    "title": "alk xd",
+    "views": 603,
+    "created": 1798052690,
+    "category": "Path of Exile 2",
+    "video_id": "2963163950",
+    "vod_offset": 29061,
+    "cluster": 1,
+    "added": 1798290204
   }
 }
