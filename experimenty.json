@@ -5948,6 +5948,64 @@
           "shares": 0
         }
       }
+    },
+    "bananas:twitch_ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-24T01:56:00+01:00",
+      "due_ts": 1798073760.0,
+      "age_h": 64.2,
+      "views": 412.0,
+      "eng": 0.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 137,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 15.22,
+          "averageTimeWatched": 8.96,
+          "reach": 104
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 3.03,
+          "reposts": 0,
+          "impressions": 33,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 242,
+          "reach": 202,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -5958,6 +6016,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1798228463.529432,
-  "measured_at": "2026-12-25T19:54:23+00:00"
+  "measured_ts": 1798304728.1876452,
+  "measured_at": "2026-12-26T17:05:28+00:00"
 }

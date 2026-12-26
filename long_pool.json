@@ -106032,13 +106032,88 @@
     "channel": "aryssa614",
     "platform": "twitch",
     "title": "Massive jiggle physics",
-    "views": 754,
+    "views": 1568,
     "created": 1798224381,
     "category": "Grand Theft Auto VI",
     "video_id": "2968489806",
     "vod_offset": 12976,
     "cluster": 1,
-    "added": 1798281709
+    "added": 1798304706,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/aryssa614/20261225_twitch_CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g/source.mp4",
+    "peak": 28.450000000000003,
+    "cut": [
+      19.07,
+      31.63
+    ],
+    "dur": 40.55,
+    "tags": [
+      "wow",
+      "glitch",
+      "rage"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.81,
+      "chase": 0.1,
+      "crash": 0.0,
+      "rage": 0.81,
+      "first-reaction": 0.0,
+      "wow": 1.0,
+      "_loud": 1.5,
+      "_motion": 18.5
+    },
+    "quote": "Look at that!",
+    "rendered": [
+      "bananas"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 0.35,
+      "fail": 0.0,
+      "physics": 0.7,
+      "glitch": 0.0,
+      "chase": 0.25,
+      "crash": 0.0,
+      "stunt": 0.25,
+      "escape": 0.25,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.0
+    },
+    "primary": "physics",
+    "proven": [],
+    "evidence": {
+      "rage": [
+        "text"
+      ],
+      "physics": [
+        "text"
+      ],
+      "chase": [
+        "motion"
+      ],
+      "stunt": [
+        "motion"
+      ],
+      "escape": [
+        "motion"
+      ]
+    },
+    "fun": 0.41,
+    "signals": {
+      "siren": 0.0,
+      "impact": 41.6,
+      "loud": 1.7,
+      "motion": 25.6,
+      "sustained": 0.94,
+      "spike": 2.9,
+      "laugh": 0,
+      "static": 0.13,
+      "letterbox": 0.0,
+      "luma": 71.0,
+      "dark": 0.0
+    }
   },
   "twitch_EnchantingRepleteCarrotCoolStoryBro-G_Ie4bpwnQNNo4bk": {
     "id": "twitch_EnchantingRepleteCarrotCoolStoryBro-G_Ie4bpwnQNNo4bk",
@@ -106189,5 +106264,131 @@
     "vod_offset": 29061,
     "cluster": 1,
     "added": 1798290204
+  },
+  "twitch_AssiduousFreezingGerbilRiPepperonis-OFCt2zzW-efolcxQ": {
+    "id": "twitch_AssiduousFreezingGerbilRiPepperonis-OFCt2zzW-efolcxQ",
+    "url": "https://www.twitch.tv/natarsha/clip/AssiduousFreezingGerbilRiPepperonis-OFCt2zzW-efolcxQ",
+    "channel": "natarsha",
+    "platform": "twitch",
+    "title": "Pokemon card addict has arrived ⭐ !wishlist - !socials ⭐ 5+ GIFTED SUBS = Exclusive badge",
+    "views": 594,
+    "created": 1798051574,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2966884930",
+    "vod_offset": 5966,
+    "cluster": 1,
+    "added": 1798304707
+  },
+  "twitch_BreakableEncouragingDaikonHeyGirl-55BACK7GrK4Gsb4-": {
+    "id": "twitch_BreakableEncouragingDaikonHeyGirl-55BACK7GrK4Gsb4-",
+    "url": "https://www.twitch.tv/aryssa614/clip/BreakableEncouragingDaikonHeyGirl-55BACK7GrK4Gsb4-",
+    "channel": "aryssa614",
+    "platform": "twitch",
+    "title": "lol",
+    "views": 692,
+    "created": 1798224083,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2968489806",
+    "vod_offset": 12705,
+    "cluster": 1,
+    "added": 1798304707
+  },
+  "twitch_BrightLitigiousApeFunRun-E3z4e2A7zTwdqfyU": {
+    "id": "twitch_BrightLitigiousApeFunRun-E3z4e2A7zTwdqfyU",
+    "url": "https://www.twitch.tv/aryssa614/clip/BrightLitigiousApeFunRun-E3z4e2A7zTwdqfyU",
+    "channel": "aryssa614",
+    "platform": "twitch",
+    "title": "admiring art",
+    "views": 656,
+    "created": 1798222720,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2968489806",
+    "vod_offset": 11326,
+    "cluster": 1,
+    "added": 1798304707
+  },
+  "twitch_HorriblePrettyAardvarkChefFrank-Pw32XnzeSIh6p3f3": {
+    "id": "twitch_HorriblePrettyAardvarkChefFrank-Pw32XnzeSIh6p3f3",
+    "url": "https://www.twitch.tv/drdonutttttt/clip/HorriblePrettyAardvarkChefFrank-Pw32XnzeSIh6p3f3",
+    "channel": "drdonutttttt",
+    "platform": "twitch",
+    "title": "Do you know how many times Speedy has tried to trap me on Donut SMP?",
+    "views": 684,
+    "created": 1798076701,
+    "category": "Minecraft",
+    "video_id": "2967175653",
+    "vod_offset": 1209,
+    "cluster": 1,
+    "added": 1798304707
+  },
+  "twitch_IcyWanderingPidgeonSwiftRage-prP-F5g2yefSdfyf": {
+    "id": "twitch_IcyWanderingPidgeonSwiftRage-prP-F5g2yefSdfyf",
+    "url": "https://www.twitch.tv/steezsr/clip/IcyWanderingPidgeonSwiftRage-prP-F5g2yefSdfyf",
+    "channel": "steezsr",
+    "platform": "twitch",
+    "title": "wow",
+    "views": 643,
+    "created": 1798060195,
+    "category": "Minecraft",
+    "video_id": "2967025841",
+    "vod_offset": 4334,
+    "cluster": 1,
+    "added": 1798304707
+  },
+  "twitch_KindPlacidOrangeRalpherZ-B-lhg0Lmiec2VCZl": {
+    "id": "twitch_KindPlacidOrangeRalpherZ-B-lhg0Lmiec2VCZl",
+    "url": "https://www.twitch.tv/mugmv2/clip/KindPlacidOrangeRalpherZ-B-lhg0Lmiec2VCZl",
+    "channel": "mugmv2",
+    "platform": "twitch",
+    "title": "goodbye brotherhood",
+    "views": 670,
+    "created": 1798065462,
+    "category": "Minecraft",
+    "video_id": "2966925430",
+    "vod_offset": 16622,
+    "cluster": 1,
+    "added": 1798304707
+  },
+  "twitch_MagnificentWittyChickenRuleFive-vCeC0aP_jacy7XBX": {
+    "id": "twitch_MagnificentWittyChickenRuleFive-vCeC0aP_jacy7XBX",
+    "url": "https://www.twitch.tv/happyhappygal/clip/MagnificentWittyChickenRuleFive-vCeC0aP_jacy7XBX",
+    "channel": "happyhappygal",
+    "platform": "twitch",
+    "title": "dance flop 🤣",
+    "views": 707,
+    "created": 1798248739,
+    "category": "Fortnite",
+    "video_id": "2968874482",
+    "vod_offset": 4844,
+    "cluster": 1,
+    "added": 1798304707
+  },
+  "twitch_PatientPerfectDogeJebaited-u1W9EHfoI_Vv0wab": {
+    "id": "twitch_PatientPerfectDogeJebaited-u1W9EHfoI_Vv0wab",
+    "url": "https://www.twitch.tv/lvndmark/clip/PatientPerfectDogeJebaited-u1W9EHfoI_Vv0wab",
+    "channel": "lvndmark",
+    "platform": "twitch",
+    "title": "wtf was this voice line",
+    "views": 601,
+    "created": 1798151522,
+    "category": "Escape from Tarkov",
+    "video_id": "2967965799",
+    "vod_offset": 4577,
+    "cluster": 1,
+    "added": 1798304707
+  },
+  "twitch_PoorBenevolentGrouseRickroll-jltOiG8RdAoDlR9L": {
+    "id": "twitch_PoorBenevolentGrouseRickroll-jltOiG8RdAoDlR9L",
+    "url": "https://www.twitch.tv/dansgaming/clip/PoorBenevolentGrouseRickroll-jltOiG8RdAoDlR9L",
+    "channel": "dansgaming",
+    "platform": "twitch",
+    "title": "Test",
+    "views": 611,
+    "created": 1798149467,
+    "category": "Path of Exile 2",
+    "video_id": "2967744100",
+    "vod_offset": 3860,
+    "cluster": 1,
+    "added": 1798304707
   }
 }
