@@ -105969,5 +105969,61 @@
     "vod_offset": 2080,
     "cluster": 1,
     "added": 1798255725
+  },
+  "twitch_AmazingBloodyLlamaWoofer-eE2UKkZ2DicIflpk": {
+    "id": "twitch_AmazingBloodyLlamaWoofer-eE2UKkZ2DicIflpk",
+    "url": "https://www.twitch.tv/muvaellaivy/clip/AmazingBloodyLlamaWoofer-eE2UKkZ2DicIflpk",
+    "channel": "muvaellaivy",
+    "platform": "twitch",
+    "title": "LMAOO",
+    "views": 633,
+    "created": 1798172448,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2968161311",
+    "vod_offset": 5431,
+    "cluster": 1,
+    "added": 1798264505
+  },
+  "twitch_FairAcceptableRhinocerosGingerPower-ESypE37Hh8mKfCuD": {
+    "id": "twitch_FairAcceptableRhinocerosGingerPower-ESypE37Hh8mKfCuD",
+    "url": "https://www.twitch.tv/nattynattlol/clip/FairAcceptableRhinocerosGingerPower-ESypE37Hh8mKfCuD",
+    "channel": "nattynattlol",
+    "platform": "twitch",
+    "title": "W TOR",
+    "views": 594,
+    "created": 1798141407,
+    "category": "League of Legends",
+    "video_id": "2967833614",
+    "vod_offset": 6032,
+    "cluster": 1,
+    "added": 1798264505
+  },
+  "twitch_PiercingOutstandingButterJonCarnage-AvNsCnvI3SZnJIwQ": {
+    "id": "twitch_PiercingOutstandingButterJonCarnage-AvNsCnvI3SZnJIwQ",
+    "url": "https://www.twitch.tv/chrismelberger/clip/PiercingOutstandingButterJonCarnage-AvNsCnvI3SZnJIwQ",
+    "channel": "chrismelberger",
+    "platform": "twitch",
+    "title": "merry hogmas shack lol",
+    "views": 596,
+    "created": 1798160968,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2967935147",
+    "vod_offset": 16793,
+    "cluster": 1,
+    "added": 1798264505
+  },
+  "twitch_TawdrySuaveSandwichPJSalt-ueB1OpqMoKEHytzY": {
+    "id": "twitch_TawdrySuaveSandwichPJSalt-ueB1OpqMoKEHytzY",
+    "url": "https://www.twitch.tv/marzzzzy/clip/TawdrySuaveSandwichPJSalt-ueB1OpqMoKEHytzY",
+    "channel": "marzzzzy",
+    "platform": "twitch",
+    "title": "Rough landing",
+    "views": 596,
+    "created": 1798069981,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2967137688",
+    "vod_offset": 6160,
+    "cluster": 1,
+    "added": 1798264505
   }
 }
