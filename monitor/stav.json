@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-26T00:32:39+01:00",
+  "cas": "2026-12-26T08:47:32+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-25T22:19:33+00:00",
-    "denne_uspech_pred_min": 73,
+    "denne_posledni_uspech": "2026-12-26T05:55:17+00:00",
+    "denne_uspech_pred_min": 112,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -36,7 +36,7 @@
     "den": "2026-12-25",
     "znacky": {
       "bananas": {
-        "postu": 0,
+        "postu": 1,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -44,7 +44,7 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-12-24T19:52:00+01:00",
+        "posledni": "2026-12-26T02:24:00+01:00",
         "dalsi": null
       },
       "fanpage": {
@@ -72,24 +72,9 @@
         "hot": false,
         "live": false,
         "due": "2026-12-24T19:52:00+01:00",
-        "stari_h": 28.7,
-        "views": 708,
-        "likes": 9,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr",
-        "streamer": "kaicenat",
-        "sit": "facebook",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-24T01:56:00+01:00",
-        "stari_h": 46.6,
-        "views": 242,
-        "likes": 0,
+        "stari_h": 36.9,
+        "views": 962,
+        "likes": 8,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -102,7 +87,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-24T19:52:00+01:00",
-        "stari_h": 28.7,
+        "stari_h": 36.9,
         "views": 197,
         "likes": 0,
         "comments": 0,
@@ -111,15 +96,15 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr",
-        "streamer": "kaicenat",
+        "klip": "twitch_ComfortableSteamyBee4Head-iKnkGIYLNAnPLwoI",
+        "streamer": "cloudey",
         "sit": "instagram",
         "hot": false,
         "live": false,
-        "due": "2026-12-24T01:56:00+01:00",
-        "stari_h": 46.6,
-        "views": 137,
-        "likes": 0,
+        "due": "2026-12-24T19:52:00+01:00",
+        "stari_h": 36.9,
+        "views": 121,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -128,13 +113,28 @@
         "znacka": "bananas",
         "klip": "twitch_ComfortableSteamyBee4Head-iKnkGIYLNAnPLwoI",
         "streamer": "cloudey",
-        "sit": "instagram",
+        "sit": "twitter",
         "hot": false,
         "live": false,
         "due": "2026-12-24T19:52:00+01:00",
-        "stari_h": 28.7,
-        "views": 121,
-        "likes": 1,
+        "stari_h": 36.9,
+        "views": 30,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
+        "streamer": "samwitch",
+        "sit": "instagram",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-26T02:24:00+01:00",
+        "stari_h": 6.4,
+        "views": 0,
+        "likes": 0,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -144,22 +144,22 @@
       "bananas": {
         "instagram": {
           "n": 2,
-          "views": 129,
+          "views": 60,
           "likes": 0
         },
         "twitter": {
           "n": 2,
-          "views": 28,
+          "views": 15,
           "likes": 0
         },
         "youtube": {
           "n": 1,
-          "views": 708,
-          "likes": 9
+          "views": 962,
+          "likes": 8
         },
         "facebook": {
           "n": 2,
-          "views": 220,
+          "views": 98,
           "likes": 0
         },
         "tiktok": {
@@ -177,19 +177,19 @@
     "nejnovejsi": [
       {
         "znacka": "bananas",
-        "klip": "twitch_ComfortableSteamyBee4Head-iKnkGIYLNAnPLwoI",
-        "streamer": "cloudey",
-        "stari_h": 28.7,
-        "views": 1056,
-        "views_za_h": 37
+        "klip": "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
+        "streamer": "samwitch",
+        "stari_h": 6.4,
+        "views": 0,
+        "views_za_h": 0
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_ManlyFrozenTroutPermaSmug-R8R_V_26ixlUaMpr",
-        "streamer": "kaicenat",
-        "stari_h": 46.6,
-        "views": 405,
-        "views_za_h": 9
+        "klip": "twitch_ComfortableSteamyBee4Head-iKnkGIYLNAnPLwoI",
+        "streamer": "cloudey",
+        "stari_h": 36.9,
+        "views": 1310,
+        "views_za_h": 36
       }
     ],
     "chybi_klice": 0,
@@ -198,33 +198,15 @@
     "nenalezeno": 0
   },
   "netlify": {
-    "gb_mesic": 4.2,
+    "gb_mesic": 4.3,
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 1
+    "deploye_24h": 3
   },
   "sit_data": null,
-  "alerty": [
-    {
-      "klic": "ticho:bananas",
-      "text": "bananas: nic nepublikováno 4+ h (poslední post 24.12. 19:52)"
-    },
-    {
-      "klic": "ticho:fanpage",
-      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
-    }
-  ],
+  "alerty": [],
   "denni_odeslano": "2026-12-25",
-  "alerty_stav": {
-    "ticho:bananas": {
-      "od": "2026-12-25T20:27:25.658417+01:00",
-      "poslano": "2026-12-25T20:27:25+01:00"
-    },
-    "ticho:fanpage": {
-      "od": "2026-12-25T20:27:25.658417+01:00",
-      "poslano": "2026-12-25T20:27:25+01:00"
-    }
-  },
-  "podpis": "ticho:bananas|ticho:fanpage"
+  "alerty_stav": {},
+  "podpis": ""
 }
