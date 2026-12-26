@@ -106390,5 +106390,61 @@
     "vod_offset": 3860,
     "cluster": 1,
     "added": 1798304707
+  },
+  "twitch_ArbitraryObeseLarkCclamChamp-1g4LFp8PbcRKcTfO": {
+    "id": "twitch_ArbitraryObeseLarkCclamChamp-1g4LFp8PbcRKcTfO",
+    "url": "https://www.twitch.tv/moxsy/clip/ArbitraryObeseLarkCclamChamp-1g4LFp8PbcRKcTfO",
+    "channel": "moxsy",
+    "platform": "twitch",
+    "title": "nerfed",
+    "views": 608,
+    "created": 1798069247,
+    "category": "Path of Exile 2",
+    "video_id": "2967117104",
+    "vod_offset": 6936,
+    "cluster": 1,
+    "added": 1798311260
+  },
+  "twitch_BashfulCourageousMeatloafPoooound-_L4d7inSm1fjAEHp": {
+    "id": "twitch_BashfulCourageousMeatloafPoooound-_L4d7inSm1fjAEHp",
+    "url": "https://www.twitch.tv/epaxial/clip/BashfulCourageousMeatloafPoooound-_L4d7inSm1fjAEHp",
+    "channel": "epaxial",
+    "platform": "twitch",
+    "title": "EPAX DEAD",
+    "views": 600,
+    "created": 1798067959,
+    "category": "Minecraft",
+    "video_id": "2967145402",
+    "vod_offset": 3575,
+    "cluster": 1,
+    "added": 1798311260
+  },
+  "twitch_GorgeousBovineChamoisJonCarnage-YzJGyNuZsmGTemSD": {
+    "id": "twitch_GorgeousBovineChamoisJonCarnage-YzJGyNuZsmGTemSD",
+    "url": "https://www.twitch.tv/towelliee/clip/GorgeousBovineChamoisJonCarnage-YzJGyNuZsmGTemSD",
+    "channel": "towelliee",
+    "platform": "twitch",
+    "title": "panda clip",
+    "views": 610,
+    "created": 1798095902,
+    "category": "World of Warcraft",
+    "video_id": "2967288034",
+    "vod_offset": 8259,
+    "cluster": 1,
+    "added": 1798311260
+  },
+  "twitch_NastyVivaciousHamburgerWTRuck-JZubKw2Jl0kctbmp": {
+    "id": "twitch_NastyVivaciousHamburgerWTRuck-JZubKw2Jl0kctbmp",
+    "url": "https://www.twitch.tv/aryssa614/clip/NastyVivaciousHamburgerWTRuck-JZubKw2Jl0kctbmp",
+    "channel": "aryssa614",
+    "platform": "twitch",
+    "title": "New GTA DLC",
+    "views": 619,
+    "created": 1798222845,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2968489806",
+    "vod_offset": 11469,
+    "cluster": 1,
+    "added": 1798311259
   }
 }
