@@ -107725,13 +107725,79 @@
     "channel": "quin69",
     "platform": "twitch",
     "title": "Dr.doom",
-    "views": 1444,
+    "views": 5493,
     "created": 1798385914,
     "category": "Path of Exile 2",
     "video_id": "2970240109",
     "vod_offset": 6000,
     "cluster": 1,
-    "added": 1798389922
+    "added": 1798397898,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/quin69/20261227_twitch_ImpossibleArtsyPigHassaanChop-xXDNGHt7R9utqfgh/source.mp4",
+    "peak": 22.25,
+    "cut": [
+      11.7,
+      25.87
+    ],
+    "dur": 32.62,
+    "tags": [
+      "rage",
+      "wow",
+      "crash"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 0.1,
+      "crash": 0.3,
+      "rage": 0.88,
+      "first-reaction": 0.0,
+      "wow": 0.84,
+      "_loud": 5.2,
+      "_motion": 15.1
+    },
+    "quote": "Just a few spots.",
+    "rendered": [
+      "bananas"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 0.7,
+      "fail": 0.0,
+      "physics": 0.0,
+      "glitch": 0.0,
+      "chase": 0.0,
+      "crash": 0.0,
+      "stunt": 0.0,
+      "escape": 0.0,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.7
+    },
+    "primary": "rage",
+    "proven": [],
+    "evidence": {
+      "rage": [
+        "text"
+      ],
+      "wow": [
+        "text"
+      ]
+    },
+    "fun": 0.64,
+    "signals": {
+      "siren": 0.0,
+      "impact": 20.6,
+      "loud": 4.4,
+      "motion": 11.1,
+      "sustained": 0.28,
+      "spike": 4.2,
+      "laugh": 0,
+      "static": 0.25,
+      "letterbox": 0.0,
+      "luma": 87.6,
+      "dark": 0.0
+    }
   },
   "twitch_ThankfulGlamorousPorcupineStinkyCheese-mG6z5SN26KFLhwS9": {
     "id": "twitch_ThankfulGlamorousPorcupineStinkyCheese-mG6z5SN26KFLhwS9",
@@ -107774,5 +107840,112 @@
     "vod_offset": 10726,
     "cluster": 1,
     "added": 1798389922
+  },
+  "twitch_CreativeYummyPresidentSSSsss-vX1xBUxPRS41Ua22": {
+    "id": "twitch_CreativeYummyPresidentSSSsss-vX1xBUxPRS41Ua22",
+    "url": "https://www.twitch.tv/verybadscav/clip/CreativeYummyPresidentSSSsss-vX1xBUxPRS41Ua22",
+    "channel": "verybadscav",
+    "platform": "twitch",
+    "title": "Modifiers",
+    "views": 514,
+    "created": 1798302743,
+    "category": "Escape from Tarkov",
+    "video_id": "2969115852",
+    "vod_offset": 33923,
+    "cluster": 1,
+    "added": 1798398009
+  },
+  "twitch_EncouragingOriginalRutabagaYouWHY-Uu46BcguWAD3A-Ow": {
+    "id": "twitch_EncouragingOriginalRutabagaYouWHY-Uu46BcguWAD3A-Ow",
+    "url": "https://www.twitch.tv/dantes/clip/EncouragingOriginalRutabagaYouWHY-Uu46BcguWAD3A-Ow",
+    "channel": "dantes",
+    "platform": "twitch",
+    "title": "26th dec 2026",
+    "views": 516,
+    "created": 1798325678,
+    "category": "League of Legends",
+    "video_id": "2969372155",
+    "vod_offset": 3947,
+    "cluster": 1,
+    "added": 1798398009
+  },
+  "twitch_IcyRoughRaccoonNononoCat-SzUudE4KotJ-S6i5": {
+    "id": "twitch_IcyRoughRaccoonNononoCat-SzUudE4KotJ-S6i5",
+    "url": "https://www.twitch.tv/chibidoki/clip/IcyRoughRaccoonNononoCat-SzUudE4KotJ-S6i5",
+    "channel": "chibidoki",
+    "platform": "twitch",
+    "title": "tu madre jaajaxD",
+    "views": 513,
+    "created": 1798337930,
+    "category": "Minecraft",
+    "video_id": "2969755691",
+    "vod_offset": 9505,
+    "cluster": 1,
+    "added": 1798398009
+  },
+  "twitch_OpenBigSalamanderKlappa-p9csvVyhkbUNvRij": {
+    "id": "twitch_OpenBigSalamanderKlappa-p9csvVyhkbUNvRij",
+    "url": "https://www.twitch.tv/silverrruns/clip/OpenBigSalamanderKlappa-p9csvVyhkbUNvRij",
+    "channel": "silverrruns",
+    "platform": "twitch",
+    "title": "lodesteal",
+    "views": 522,
+    "created": 1798262355,
+    "category": "Minecraft",
+    "video_id": "2968998704",
+    "vod_offset": 7242,
+    "cluster": 1,
+    "added": 1798398009
+  },
+  "twitch_OutstandingPowerfulBobaPanicBasket-0IgkMCoybi_QrB6i": {
+    "id": "twitch_OutstandingPowerfulBobaPanicBasket-0IgkMCoybi_QrB6i",
+    "url": "https://www.twitch.tv/dorozea/clip/OutstandingPowerfulBobaPanicBasket-0IgkMCoybi_QrB6i",
+    "channel": "dorozea",
+    "platform": "twitch",
+    "title": "look at that",
+    "views": 598,
+    "created": 1798306447,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2969300942",
+    "vod_offset": 12732,
+    "cluster": 1,
+    "added": 1798398009
+  },
+  "twitch_StylishGiftedBatteryOpieOP-COcRZKEhdRB8kkgZ": {
+    "id": "twitch_StylishGiftedBatteryOpieOP-COcRZKEhdRB8kkgZ",
+    "url": "https://www.twitch.tv/shroud/clip/StylishGiftedBatteryOpieOP-COcRZKEhdRB8kkgZ",
+    "channel": "shroud",
+    "platform": "twitch",
+    "title": "Me when shroud 1taps me",
+    "views": 1442,
+    "created": 1798326971,
+    "category": "Escape from Tarkov",
+    "added": 1798398009
+  },
+  "twitch_TsundereObliqueGrouseShadyLulu-iKeFzYJO4QkHcF9C": {
+    "id": "twitch_TsundereObliqueGrouseShadyLulu-iKeFzYJO4QkHcF9C",
+    "url": "https://www.twitch.tv/vladilol_/clip/TsundereObliqueGrouseShadyLulu-iKeFzYJO4QkHcF9C",
+    "channel": "vladilol_",
+    "platform": "twitch",
+    "title": "XDDDDDDD",
+    "views": 517,
+    "created": 1798150930,
+    "category": "League of Legends",
+    "cluster": 1,
+    "added": 1798398009
+  },
+  "twitch_UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe": {
+    "id": "twitch_UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe",
+    "url": "https://www.twitch.tv/xalisa/clip/UnsightlyDeafFloofPeteZaroll-u9yKv1cjx8BwTLUe",
+    "channel": "xalisa",
+    "platform": "twitch",
+    "title": "o",
+    "views": 661,
+    "created": 1798391149,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2965690474",
+    "vod_offset": 21724,
+    "cluster": 1,
+    "added": 1798398009
   }
 }
