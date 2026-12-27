@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-27T08:45:11+01:00",
+  "cas": "2026-12-27T19:35:05+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-27T05:49:23+00:00",
-    "denne_uspech_pred_min": 116,
+    "denne_posledni_uspech": "2026-12-27T16:45:36+00:00",
+    "denne_uspech_pred_min": 109,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "26.12. 12:00 – 27.12. 12:00",
-    "den": "2026-12-26",
+    "okno": "27.12. 12:00 – 28.12. 12:00",
+    "den": "2026-12-27",
     "znacky": {
       "bananas": {
-        "postu": 1,
+        "postu": 0,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -66,29 +66,14 @@
     "top5": [
       {
         "znacka": "bananas",
-        "klip": "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
-        "streamer": "samwitch",
+        "klip": "twitch_CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
+        "streamer": "aryssa614",
         "sit": "facebook",
         "hot": false,
         "live": false,
-        "due": "2026-12-26T02:24:00+01:00",
-        "stari_h": 30.4,
-        "views": 254,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
-        "streamer": "samwitch",
-        "sit": "twitter",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-26T02:24:00+01:00",
-        "stari_h": 30.4,
-        "views": 39,
+        "due": "2026-12-26T18:35:00+01:00",
+        "stari_h": 25.0,
+        "views": 659,
         "likes": 1,
         "comments": 0,
         "shares": 0,
@@ -98,27 +83,12 @@
         "znacka": "bananas",
         "klip": "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
         "streamer": "samwitch",
-        "sit": "instagram",
+        "sit": "facebook",
         "hot": false,
         "live": false,
         "due": "2026-12-26T02:24:00+01:00",
-        "stari_h": 30.4,
-        "views": 38,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
-        "streamer": "samwitch",
-        "sit": "threads",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-26T02:24:00+01:00",
-        "stari_h": 30.4,
-        "views": 1,
+        "stari_h": 41.2,
+        "views": 257,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -132,9 +102,39 @@
         "hot": false,
         "live": false,
         "due": "2026-12-26T18:35:00+01:00",
-        "stari_h": 14.2,
-        "views": 0,
+        "stari_h": 25.0,
+        "views": 147,
         "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 1
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
+        "streamer": "aryssa614",
+        "sit": "twitter",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-26T18:35:00+01:00",
+        "stari_h": 25.0,
+        "views": 74,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
+        "streamer": "samwitch",
+        "sit": "twitter",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-26T02:24:00+01:00",
+        "stari_h": 41.2,
+        "views": 47,
+        "likes": 1,
         "comments": 0,
         "shares": 0,
         "saves": 0
@@ -144,17 +144,17 @@
       "bananas": {
         "instagram": {
           "n": 2,
-          "views": 19,
+          "views": 96,
           "likes": 0
         },
         "twitter": {
           "n": 2,
-          "views": 20,
+          "views": 60,
           "likes": 0
         },
         "facebook": {
           "n": 2,
-          "views": 127,
+          "views": 458,
           "likes": 0
         },
         "tiktok": {
@@ -164,7 +164,7 @@
         },
         "threads": {
           "n": 2,
-          "views": 0,
+          "views": 2,
           "likes": 0
         }
       }
@@ -174,17 +174,17 @@
         "znacka": "bananas",
         "klip": "twitch_CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
         "streamer": "aryssa614",
-        "stari_h": 14.2,
-        "views": 0,
-        "views_za_h": 0
+        "stari_h": 25.0,
+        "views": 882,
+        "views_za_h": 35
       },
       {
         "znacka": "bananas",
         "klip": "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
         "streamer": "samwitch",
-        "stari_h": 30.4,
-        "views": 332,
-        "views_za_h": 11
+        "stari_h": 41.2,
+        "views": 351,
+        "views_za_h": 9
       }
     ],
     "chybi_klice": 0,
@@ -197,11 +197,29 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 3
+    "deploye_24h": 2
   },
   "sit_data": null,
-  "alerty": [],
+  "alerty": [
+    {
+      "klic": "ticho:bananas",
+      "text": "bananas: nic nepublikováno 4+ h (poslední post 26.12. 18:35)"
+    },
+    {
+      "klic": "ticho:fanpage",
+      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
+    }
+  ],
   "denni_odeslano": "2026-12-25",
-  "alerty_stav": {},
-  "podpis": ""
+  "alerty_stav": {
+    "ticho:bananas": {
+      "od": "2026-12-27T19:35:05.779545+01:00",
+      "poslano": "2026-12-27T19:35:05+01:00"
+    },
+    "ticho:fanpage": {
+      "od": "2026-12-27T19:35:05.779545+01:00",
+      "poslano": "2026-12-27T19:35:05+01:00"
+    }
+  },
+  "podpis": "ticho:bananas|ticho:fanpage"
 }
