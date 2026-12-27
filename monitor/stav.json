@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-26T23:59:24+01:00",
+  "cas": "2026-12-27T08:45:11+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-26T21:14:43+00:00",
-    "denne_uspech_pred_min": 105,
+    "denne_posledni_uspech": "2026-12-27T05:49:23+00:00",
+    "denne_uspech_pred_min": 116,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -72,7 +72,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-26T02:24:00+01:00",
-        "stari_h": 21.6,
+        "stari_h": 30.4,
         "views": 254,
         "likes": 0,
         "comments": 0,
@@ -87,7 +87,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-26T02:24:00+01:00",
-        "stari_h": 21.6,
+        "stari_h": 30.4,
         "views": 39,
         "likes": 1,
         "comments": 0,
@@ -102,7 +102,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-26T02:24:00+01:00",
-        "stari_h": 21.6,
+        "stari_h": 30.4,
         "views": 38,
         "likes": 0,
         "comments": 0,
@@ -117,7 +117,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-26T02:24:00+01:00",
-        "stari_h": 21.6,
+        "stari_h": 30.4,
         "views": 1,
         "likes": 0,
         "comments": 0,
@@ -132,7 +132,7 @@
         "hot": false,
         "live": false,
         "due": "2026-12-26T18:35:00+01:00",
-        "stari_h": 5.4,
+        "stari_h": 14.2,
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -174,7 +174,7 @@
         "znacka": "bananas",
         "klip": "twitch_CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g",
         "streamer": "aryssa614",
-        "stari_h": 5.4,
+        "stari_h": 14.2,
         "views": 0,
         "views_za_h": 0
       },
@@ -182,9 +182,9 @@
         "znacka": "bananas",
         "klip": "twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq",
         "streamer": "samwitch",
-        "stari_h": 21.6,
+        "stari_h": 30.4,
         "views": 332,
-        "views_za_h": 15
+        "views_za_h": 11
       }
     ],
     "chybi_klice": 0,
@@ -197,29 +197,11 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 5
+    "deploye_24h": 3
   },
   "sit_data": null,
-  "alerty": [
-    {
-      "klic": "ticho:bananas",
-      "text": "bananas: nic nepublikováno 4+ h (poslední post 26.12. 18:35)"
-    },
-    {
-      "klic": "ticho:fanpage",
-      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
-    }
-  ],
+  "alerty": [],
   "denni_odeslano": "2026-12-25",
-  "alerty_stav": {
-    "ticho:bananas": {
-      "od": "2026-12-26T23:59:24.112490+01:00",
-      "poslano": "2026-12-26T23:59:24+01:00"
-    },
-    "ticho:fanpage": {
-      "od": "2026-12-26T19:20:44.847120+01:00",
-      "poslano": "2026-12-26T19:20:44+01:00"
-    }
-  },
-  "podpis": "ticho:bananas|ticho:fanpage"
+  "alerty_stav": {},
+  "podpis": ""
 }
