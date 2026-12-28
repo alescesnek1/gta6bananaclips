@@ -108092,13 +108092,90 @@
     "channel": "fubgun",
     "platform": "twitch",
     "title": "2.37 temporalis 1st try",
-    "views": 4333,
+    "views": 8413,
     "created": 1798398982,
     "category": "Path of Exile 2",
     "video_id": "2970326620",
     "vod_offset": 11590,
     "cluster": 2,
-    "added": 1798407713
+    "added": 1798415950,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/fubgun/20261227_twitch_SmoggyPowerfulPeafowlSmoocherZ-wLbseC3NQdoD2GC_/source.mp4",
+    "peak": 22.650000000000002,
+    "cut": [
+      14.67,
+      25.67
+    ],
+    "dur": 32.47,
+    "tags": [
+      "rage",
+      "wow"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 0.0,
+      "crash": 0.0,
+      "rage": 1.0,
+      "first-reaction": 0.0,
+      "wow": 1.0,
+      "_loud": 131.1,
+      "_motion": 12.4
+    },
+    "quote": "Oh, holy S***!",
+    "rendered": [
+      "bananas"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 0.7,
+      "fail": 0.0,
+      "physics": 0.25,
+      "glitch": 0.25,
+      "chase": 0.0,
+      "crash": 0.25,
+      "stunt": 0.25,
+      "escape": 0.0,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 1.0
+    },
+    "primary": "wow",
+    "proven": [],
+    "evidence": {
+      "rage": [
+        "text"
+      ],
+      "physics": [
+        "motion-spike"
+      ],
+      "glitch": [
+        "motion-spike"
+      ],
+      "crash": [
+        "motion-spike"
+      ],
+      "stunt": [
+        "motion-spike"
+      ],
+      "wow": [
+        "text"
+      ]
+    },
+    "fun": 0.15,
+    "signals": {
+      "siren": 0.0,
+      "impact": 22.8,
+      "loud": 1.3,
+      "motion": 4.7,
+      "sustained": 0.14,
+      "spike": 8.1,
+      "laugh": 0,
+      "static": 0.4,
+      "letterbox": 0.0,
+      "luma": 68.5,
+      "dark": 0.0
+    }
   },
   "twitch_StrongSmokyJuiceANELE-L1LxGGAdOt0UmL8n": {
     "id": "twitch_StrongSmokyJuiceANELE-L1LxGGAdOt0UmL8n",
@@ -108169,5 +108246,129 @@
     "vod_offset": 11391,
     "cluster": 1,
     "added": 1798407713
+  },
+  "twitch_ColorfulTallShallotChocolateRain-CS_h3He-jPScGYVa": {
+    "id": "twitch_ColorfulTallShallotChocolateRain-CS_h3He-jPScGYVa",
+    "url": "https://www.twitch.tv/payo/clip/ColorfulTallShallotChocolateRain-CS_h3He-jPScGYVa",
+    "channel": "payo",
+    "platform": "twitch",
+    "title": "Not a single buff left on him",
+    "views": 556,
+    "created": 1798295007,
+    "category": "World of Warcraft",
+    "video_id": "2969291684",
+    "vod_offset": 2156,
+    "cluster": 1,
+    "added": 1798416062
+  },
+  "twitch_DullSpeedyPlumageDancingBaby-M-eJKMkIp_3YBbJE": {
+    "id": "twitch_DullSpeedyPlumageDancingBaby-M-eJKMkIp_3YBbJE",
+    "url": "https://www.twitch.tv/chess/clip/DullSpeedyPlumageDancingBaby-M-eJKMkIp_3YBbJE",
+    "channel": "chess",
+    "platform": "twitch",
+    "title": "wow",
+    "views": 798,
+    "created": 1798320690,
+    "category": "Chess",
+    "video_id": "2969199243",
+    "vod_offset": 3112,
+    "cluster": 1,
+    "added": 1798416062
+  },
+  "twitch_FitSpineyCoffeeResidentSleeper-EqDKjAz26fgFmbmN": {
+    "id": "twitch_FitSpineyCoffeeResidentSleeper-EqDKjAz26fgFmbmN",
+    "url": "https://www.twitch.tv/rekkles/clip/FitSpineyCoffeeResidentSleeper-EqDKjAz26fgFmbmN",
+    "channel": "rekkles",
+    "platform": "twitch",
+    "title": "asdsad",
+    "views": 509,
+    "created": 1798195207,
+    "category": "League of Legends",
+    "video_id": "2968353845",
+    "vod_offset": 346,
+    "cluster": 1,
+    "added": 1798416063
+  },
+  "twitch_FreezingLovelyWaspDerp-u4Jx9I_Uc_4y0Y-J": {
+    "id": "twitch_FreezingLovelyWaspDerp-u4Jx9I_Uc_4y0Y-J",
+    "url": "https://www.twitch.tv/thebausffs/clip/FreezingLovelyWaspDerp-u4Jx9I_Uc_4y0Y-J",
+    "channel": "thebausffs",
+    "platform": "twitch",
+    "title": "Beating the low master allegations",
+    "views": 516,
+    "created": 1798385635,
+    "category": "League of Legends",
+    "video_id": "2970278048",
+    "vod_offset": 2246,
+    "cluster": 1,
+    "added": 1798416062
+  },
+  "twitch_SpoopyCrunchyTitanMcaT-3a0lsIrEddCs7L2J": {
+    "id": "twitch_SpoopyCrunchyTitanMcaT-3a0lsIrEddCs7L2J",
+    "url": "https://www.twitch.tv/dota2ti/clip/SpoopyCrunchyTitanMcaT-3a0lsIrEddCs7L2J",
+    "channel": "dota2ti",
+    "platform": "twitch",
+    "title": "9class",
+    "views": 507,
+    "created": 1798388115,
+    "category": "Dota 2",
+    "video_id": "2852894275",
+    "vod_offset": 29122,
+    "cluster": 1,
+    "added": 1798416062
+  },
+  "twitch_StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt": {
+    "id": "twitch_StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
+    "url": "https://www.twitch.tv/elina/clip/StrangeDistinctScorpionCorgiDerp-cW-EUVINLH_5RjBt",
+    "channel": "elina",
+    "platform": "twitch",
+    "title": "baby dodo",
+    "views": 517,
+    "created": 1798325873,
+    "category": "Grand Theft Auto VI",
+    "cluster": 1,
+    "added": 1798416062
+  },
+  "twitch_SuspiciousLittlePuddingVoHiYo-idFrsALqbldktPZZ": {
+    "id": "twitch_SuspiciousLittlePuddingVoHiYo-idFrsALqbldktPZZ",
+    "url": "https://www.twitch.tv/xthefarmerx/clip/SuspiciousLittlePuddingVoHiYo-idFrsALqbldktPZZ",
+    "channel": "xthefarmerx",
+    "platform": "twitch",
+    "title": "ZTM HO DONE",
+    "views": 588,
+    "created": 1798294613,
+    "category": "Path of Exile 2",
+    "video_id": "2969307996",
+    "vod_offset": 224,
+    "cluster": 1,
+    "added": 1798416062
+  },
+  "twitch_TriangularSourYogurtSMOrc-SDLwis_Bo0aK0IB_": {
+    "id": "twitch_TriangularSourYogurtSMOrc-SDLwis_Bo0aK0IB_",
+    "url": "https://www.twitch.tv/w33haa/clip/TriangularSourYogurtSMOrc-SDLwis_Bo0aK0IB_",
+    "channel": "w33haa",
+    "platform": "twitch",
+    "title": "teamfights",
+    "views": 505,
+    "created": 1798206641,
+    "category": "Dota 2",
+    "video_id": "2968375824",
+    "vod_offset": 2217,
+    "cluster": 1,
+    "added": 1798416063
+  },
+  "twitch_UninterestedDeliciousRutabagaNerfBlueBlaster-IFk_boSzIpYUwg5T": {
+    "id": "twitch_UninterestedDeliciousRutabagaNerfBlueBlaster-IFk_boSzIpYUwg5T",
+    "url": "https://www.twitch.tv/terroriser/clip/UninterestedDeliciousRutabagaNerfBlueBlaster-IFk_boSzIpYUwg5T",
+    "channel": "terroriser",
+    "platform": "twitch",
+    "title": "Woooooow Pt 1",
+    "views": 624,
+    "created": 1798349413,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2969948640",
+    "vod_offset": 5260,
+    "cluster": 1,
+    "added": 1798416062
   }
 }
