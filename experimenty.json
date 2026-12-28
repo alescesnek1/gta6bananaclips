@@ -6070,6 +6070,122 @@
           "shares": 0
         }
       }
+    },
+    "bananas:twitch_EntertainingEnjoyableChamoisFailFish-gZMNIORaLWU4dQbq": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-26T02:24:00+01:00",
+      "due_ts": 1798248240.0,
+      "age_h": 65.7,
+      "views": 357.0,
+      "eng": 1.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 46,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 2.71,
+          "averageTimeWatched": 4.16,
+          "reach": 39
+        },
+        "twitter": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 1.92,
+          "reposts": 0,
+          "impressions": 52,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 258,
+          "reach": 201,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
+    },
+    "bananas:twitch_CovertSaltyRuffNerfBlueBlaster-tjc8HPVxtPwr9X0g": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-26T18:35:00+01:00",
+      "due_ts": 1798306500.0,
+      "age_h": 49.5,
+      "views": 1131.0,
+      "eng": 2.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0.89,
+          "views": 150,
+          "shares": 0,
+          "saves": 1,
+          "totalTimeWatched": 17.69,
+          "averageTimeWatched": 9.39,
+          "reach": 112
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0.31,
+          "reposts": 0,
+          "impressions": 320,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 0.3,
+          "impressions": 659,
+          "reach": 461,
+          "shares": 0,
+          "clicks": 1
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 2,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -6080,6 +6196,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1798377512.428714,
-  "measured_at": "2026-12-27T13:18:32+00:00"
+  "measured_ts": 1798484782.2519264,
+  "measured_at": "2026-12-28T19:06:22+00:00"
 }
