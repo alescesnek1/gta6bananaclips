@@ -1367,6 +1367,31 @@
           }
         },
         "built": "2026-12-27T14:18+01:00"
+      },
+      "2026-12-28": {
+        "items": {
+          "stories/20261228/bananas_1_question.jpg": {
+            "kind": "question",
+            "due": "2026-12-29T04:49:00+01:00",
+            "url": "https://6b32b32460f013bdc83e23ba--gta6bananaclips-media.netlify.app/stories/20261228/bananas_1_question.jpg",
+            "alt": "Who was funnier yesterday? Fubgun or Quin69 Reply with a name",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b32b32a342c77b8814881da"
+            },
+            "draft": false
+          },
+          "stories/20261228/bananas_2_guess.jpg": {
+            "kind": "guess",
+            "due": "2026-12-29T09:36:00+01:00",
+            "url": "https://6b32b32460f013bdc83e23ba--gta6bananaclips-media.netlify.app/stories/20261228/bananas_2_guess.jpg",
+            "alt": "Guess the banana score Fubgun's clip from yesterday Reply with your guess, 1 to 10",
+            "posts": {
+              "6af7142262b70b94b01ac608": "6b32b32b26472f34b878956f"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-28T20:06+01:00"
       }
     },
     "pool": {
@@ -2352,6 +2377,21 @@
           }
         },
         "built": "2026-12-27T14:18+01:00"
+      },
+      "2026-12-28": {
+        "items": {
+          "stories/20261228/fanpage_0_pool.jpg": {
+            "kind": "pool",
+            "due": "2026-12-28T22:13:00+01:00",
+            "url": "https://6b32b32460f013bdc83e23ba--gta6bananaclips-media.netlify.app/stories/20261228/fanpage_0_pool.jpg",
+            "alt": "GTA 6 story",
+            "posts": {
+              "6afc42e6ece6dfde5ff66dca": "6b32b32c342c77b8814881dc"
+            },
+            "draft": false
+          }
+        },
+        "built": "2026-12-28T20:06+01:00"
       }
     },
     "pool": {
@@ -2368,7 +2408,7 @@
       "fanpage_10.jpg": "2026-12-25",
       "fanpage_06.jpg": "2026-12-26",
       "fanpage_05.jpg": "2026-12-27",
-      "fanpage_02.jpg": "2026-12-08",
+      "fanpage_02.jpg": "2026-12-28",
       "fanpage_18.jpg": "2026-12-09",
       "fanpage_04.jpg": "2026-12-11",
       "fanpage_09.jpg": "2026-12-12",
