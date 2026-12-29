@@ -6186,6 +6186,70 @@
           "shares": 0
         }
       }
+    },
+    "bananas:twitch_ImpossibleArtsyPigHassaanChop-xXDNGHt7R9utqfgh": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-27T20:25:00+01:00",
+      "due_ts": 1798399500.0,
+      "age_h": 50.0,
+      "views": 1666.0,
+      "eng": 4.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 108,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 9.17,
+          "averageTimeWatched": 6.63,
+          "reach": 79
+        },
+        "twitter": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "reposts": 0,
+          "impressions": 24,
+          "clicks": 0
+        },
+        "youtube": {
+          "reactions": 4,
+          "comments": 0,
+          "engagementRate": 0.31,
+          "views": 1304
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0.44,
+          "impressions": 229,
+          "reach": 201,
+          "shares": 0,
+          "clicks": 1
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 1,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -6196,6 +6260,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1798484782.2519264,
-  "measured_at": "2026-12-28T19:06:22+00:00"
+  "measured_ts": 1798579477.6437192,
+  "measured_at": "2026-12-29T21:24:37+00:00"
 }
