@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-29T09:48:39+01:00",
+  "cas": "2026-12-29T21:56:56+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,14 +26,14 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-29T04:01:45+00:00",
-    "denne_uspech_pred_min": 287,
+    "denne_posledni_uspech": "2026-12-29T13:59:59+00:00",
+    "denne_uspech_pred_min": 417,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "28.12. 12:00 – 29.12. 12:00",
-    "den": "2026-12-28",
+    "okno": "29.12. 12:00 – 30.12. 12:00",
+    "den": "2026-12-29",
     "znacky": {
       "bananas": {
         "postu": 0,
@@ -62,48 +62,18 @@
     }
   },
   "vykon": {
-    "zmereno": 11,
+    "zmereno": 5,
     "top5": [
       {
         "znacka": "bananas",
-        "klip": "twitch_ImpossibleArtsyPigHassaanChop-xXDNGHt7R9utqfgh",
-        "streamer": "quin69",
-        "sit": "youtube",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-27T20:25:00+01:00",
-        "stari_h": 37.4,
-        "views": 1246,
-        "likes": 4,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_ImpossibleArtsyPigHassaanChop-xXDNGHt7R9utqfgh",
-        "streamer": "quin69",
-        "sit": "facebook",
-        "hot": false,
-        "live": false,
-        "due": "2026-12-27T20:25:00+01:00",
-        "stari_h": 37.4,
-        "views": 227,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0,
-        "saves": 0
-      },
-      {
-        "znacka": "bananas",
         "klip": "twitch_SmoggyPowerfulPeafowlSmoocherZ-wLbseC3NQdoD2GC_",
         "streamer": "fubgun",
         "sit": "facebook",
         "hot": false,
         "live": false,
         "due": "2026-12-28T02:21:00+01:00",
-        "stari_h": 31.5,
-        "views": 205,
+        "stari_h": 43.6,
+        "views": 206,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -117,8 +87,8 @@
         "hot": false,
         "live": false,
         "due": "2026-12-28T02:21:00+01:00",
-        "stari_h": 31.5,
-        "views": 163,
+        "stari_h": 43.6,
+        "views": 164,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -126,14 +96,44 @@
       },
       {
         "znacka": "bananas",
-        "klip": "twitch_ImpossibleArtsyPigHassaanChop-xXDNGHt7R9utqfgh",
-        "streamer": "quin69",
-        "sit": "instagram",
+        "klip": "twitch_SmoggyPowerfulPeafowlSmoocherZ-wLbseC3NQdoD2GC_",
+        "streamer": "fubgun",
+        "sit": "twitter",
         "hot": false,
         "live": false,
-        "due": "2026-12-27T20:25:00+01:00",
-        "stari_h": 37.4,
-        "views": 96,
+        "due": "2026-12-28T02:21:00+01:00",
+        "stari_h": 43.6,
+        "views": 31,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_SmoggyPowerfulPeafowlSmoocherZ-wLbseC3NQdoD2GC_",
+        "streamer": "fubgun",
+        "sit": "threads",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-28T02:21:00+01:00",
+        "stari_h": 43.6,
+        "views": 4,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_SmoggyPowerfulPeafowlSmoocherZ-wLbseC3NQdoD2GC_",
+        "streamer": "fubgun",
+        "sit": "tiktok",
+        "hot": false,
+        "live": false,
+        "due": "2026-12-28T02:21:00+01:00",
+        "stari_h": 43.6,
+        "views": 0,
         "likes": 0,
         "comments": 0,
         "shares": 0,
@@ -143,33 +143,28 @@
     "prumer": {
       "bananas": {
         "instagram": {
-          "n": 2,
-          "views": 130,
+          "n": 1,
+          "views": 164,
           "likes": 0
         },
         "twitter": {
-          "n": 2,
-          "views": 20,
-          "likes": 0
-        },
-        "youtube": {
           "n": 1,
-          "views": 1246,
-          "likes": 4
+          "views": 31,
+          "likes": 1
         },
         "facebook": {
-          "n": 2,
-          "views": 216,
+          "n": 1,
+          "views": 206,
           "likes": 0
         },
         "tiktok": {
-          "n": 2,
+          "n": 1,
           "views": 0,
           "likes": 0
         },
         "threads": {
-          "n": 2,
-          "views": 2,
+          "n": 1,
+          "views": 4,
           "likes": 0
         }
       }
@@ -179,22 +174,14 @@
         "znacka": "bananas",
         "klip": "twitch_SmoggyPowerfulPeafowlSmoocherZ-wLbseC3NQdoD2GC_",
         "streamer": "fubgun",
-        "stari_h": 31.5,
-        "views": 394,
-        "views_za_h": 13
-      },
-      {
-        "znacka": "bananas",
-        "klip": "twitch_ImpossibleArtsyPigHassaanChop-xXDNGHt7R9utqfgh",
-        "streamer": "quin69",
-        "stari_h": 37.4,
-        "views": 1587,
-        "views_za_h": 42
+        "stari_h": 43.6,
+        "views": 405,
+        "views_za_h": 9
       }
     ],
     "chybi_klice": 0,
     "chyby": [],
-    "postu_celkem": 11,
+    "postu_celkem": 5,
     "nenalezeno": 0
   },
   "netlify": {
@@ -208,15 +195,31 @@
   "alerty": [
     {
       "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 287 min (limit 150 min)"
+      "text": "denne-klipy: poslední úspěšný běh před 417 min (limit 150 min)"
+    },
+    {
+      "klic": "ticho:bananas",
+      "text": "bananas: nic nepublikováno 4+ h (poslední post 28.12. 02:21)"
+    },
+    {
+      "klic": "ticho:fanpage",
+      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
     }
   ],
   "denni_odeslano": "2026-12-29",
   "alerty_stav": {
     "denne_stary": {
       "od": "2026-12-29T00:30:15.251357+01:00",
-      "poslano": "2026-12-29T09:48:39+01:00"
+      "poslano": "2026-12-29T21:56:56+01:00"
+    },
+    "ticho:bananas": {
+      "od": "2026-12-29T21:56:56.947687+01:00",
+      "poslano": "2026-12-29T21:56:56+01:00"
+    },
+    "ticho:fanpage": {
+      "od": "2026-12-29T21:56:56.947687+01:00",
+      "poslano": "2026-12-29T21:56:56+01:00"
     }
   },
-  "podpis": "denne_stary"
+  "podpis": "denne_stary|ticho:bananas|ticho:fanpage"
 }
