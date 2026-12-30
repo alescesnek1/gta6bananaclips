@@ -6250,6 +6250,64 @@
           "shares": 0
         }
       }
+    },
+    "bananas:twitch_SmoggyPowerfulPeafowlSmoocherZ-wLbseC3NQdoD2GC_": {
+      "brand": "bananas",
+      "concept": "classic",
+      "due": "2026-12-28T02:21:00+01:00",
+      "due_ts": 1798420860.0,
+      "age_h": 65.7,
+      "views": 420.0,
+      "eng": 1.0,
+      "nets": {
+        "instagram": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 166,
+          "shares": 0,
+          "saves": 0,
+          "totalTimeWatched": 16.53,
+          "averageTimeWatched": 8.4,
+          "reach": 117
+        },
+        "twitter": {
+          "reactions": 1,
+          "comments": 0,
+          "engagementRate": 2.27,
+          "reposts": 0,
+          "impressions": 44,
+          "clicks": 0
+        },
+        "facebook": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "impressions": 206,
+          "reach": 190,
+          "shares": 0,
+          "clicks": 0
+        },
+        "tiktok": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 0,
+          "shares": 0,
+          "reach": 0,
+          "totalTimeWatched": 0,
+          "averageTimeWatched": 0
+        },
+        "threads": {
+          "reactions": 0,
+          "comments": 0,
+          "engagementRate": 0,
+          "views": 4,
+          "quotes": 0,
+          "reposts": 0,
+          "shares": 0
+        }
+      }
     }
   },
   "concepts": {},
@@ -6260,6 +6318,6 @@
       "last": 1795640150.027555
     }
   },
-  "measured_ts": 1798579477.6437192,
-  "measured_at": "2026-12-29T21:24:37+00:00"
+  "measured_ts": 1798657527.9659681,
+  "measured_at": "2026-12-30T19:05:27+00:00"
 }
