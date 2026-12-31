@@ -1,10 +1,10 @@
 {
-  "cas": "2026-12-31T09:34:06+01:00",
+  "cas": "2026-12-31T21:40:49+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
       "denne-klipy": {
-        "success": 0,
+        "success": 1,
         "failure": 0,
         "cancelled": 0,
         "bezi": 0,
@@ -26,14 +26,14 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-31T01:02:06+00:00",
-    "denne_uspech_pred_min": 452,
+    "denne_posledni_uspech": "2026-12-31T17:53:55+00:00",
+    "denne_uspech_pred_min": 167,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "30.12. 12:00 – 31.12. 12:00",
-    "den": "2026-12-30",
+    "okno": "31.12. 12:00 – 01.01. 12:00",
+    "den": "2026-12-31",
     "znacky": {
       "bananas": {
         "postu": 0,
@@ -82,15 +82,31 @@
   "alerty": [
     {
       "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 452 min (limit 150 min)"
+      "text": "denne-klipy: poslední úspěšný běh před 167 min (limit 150 min)"
+    },
+    {
+      "klic": "ticho:bananas",
+      "text": "bananas: nic nepublikováno 4+ h (poslední post 28.12. 02:21)"
+    },
+    {
+      "klic": "ticho:fanpage",
+      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
     }
   ],
   "denni_odeslano": "2026-12-31",
   "alerty_stav": {
     "denne_stary": {
       "od": "2026-12-31T09:34:06.601529+01:00",
-      "poslano": "2026-12-31T09:34:06+01:00"
+      "poslano": "2026-12-31T21:40:49+01:00"
+    },
+    "ticho:bananas": {
+      "od": "2026-12-31T21:40:49.233005+01:00",
+      "poslano": "2026-12-31T21:40:49+01:00"
+    },
+    "ticho:fanpage": {
+      "od": "2026-12-31T21:40:49.233005+01:00",
+      "poslano": "2026-12-31T21:40:49+01:00"
     }
   },
-  "podpis": "denne_stary"
+  "podpis": "denne_stary|ticho:bananas|ticho:fanpage"
 }
