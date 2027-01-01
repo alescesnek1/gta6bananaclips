@@ -114612,13 +114612,74 @@
     "channel": "tenshi",
     "platform": "twitch",
     "title": "? ping",
-    "views": 967,
+    "views": 1182,
     "created": 1798734080,
     "category": "League of Legends",
     "video_id": "2974136728",
     "vod_offset": 1662,
     "cluster": 1,
-    "added": 1798776639
+    "added": 1798787001,
+    "source": "/home/runner/work/gta6bananaclips/gta6bananaclips/out/tenshi/20261231_twitch_TransparentRealGazelleKappaRoss-5cfe2WvYCVebNoLq/source.mp4",
+    "peak": 22.97799999999993,
+    "cut": [
+      0.0,
+      28.27
+    ],
+    "dur": 39.02,
+    "tags": [
+      "rage"
+    ],
+    "tag_scores": {
+      "funny": 0.0,
+      "glitch": 0.0,
+      "chase": 0.1,
+      "crash": 0.0,
+      "rage": 0.99,
+      "first-reaction": 0.0,
+      "wow": 0.12,
+      "_loud": 2.2,
+      "_motion": 14.7
+    },
+    "quote": "she was a girl and girls aren't supposed to treat",
+    "rendered": [
+      "bananas"
+    ],
+    "cats": {
+      "funny": 0.0,
+      "rage": 0.78,
+      "fail": 0.0,
+      "physics": 0.0,
+      "glitch": 0.0,
+      "chase": 0.0,
+      "crash": 0.0,
+      "stunt": 0.0,
+      "escape": 0.0,
+      "easter-egg": 0.0,
+      "mission": 0.0,
+      "first-reaction": 0.0,
+      "wow": 0.0
+    },
+    "primary": "rage",
+    "proven": [],
+    "evidence": {
+      "rage": [
+        "text"
+      ]
+    },
+    "fun": 0.51,
+    "signals": {
+      "siren": 0.0,
+      "impact": 40.7,
+      "loud": 2.6,
+      "motion": 11.2,
+      "sustained": 0.4,
+      "spike": 1.4,
+      "laugh": 0,
+      "static": 0.1,
+      "letterbox": 0.0,
+      "luma": 63.7,
+      "dark": 0.0
+    }
   },
   "twitch_TriumphantObedientBeaverGingerPower-vX2MmV6V6y9e9p7x": {
     "id": "twitch_TriumphantObedientBeaverGingerPower-vX2MmV6V6y9e9p7x",
@@ -114633,5 +114694,139 @@
     "vod_offset": 6891,
     "cluster": 1,
     "added": 1798776640
+  },
+  "twitch_CarefulJazzyMooseDatBoi--7-LepfPNhfpjtg9": {
+    "id": "twitch_CarefulJazzyMooseDatBoi--7-LepfPNhfpjtg9",
+    "url": "https://www.twitch.tv/mosif/clip/CarefulJazzyMooseDatBoi--7-LepfPNhfpjtg9",
+    "channel": "mosif",
+    "platform": "twitch",
+    "title": "Money, Money, Money ... MONEY",
+    "views": 698,
+    "created": 1798604721,
+    "category": "World of Warcraft",
+    "video_id": "2972223589",
+    "vod_offset": 1991,
+    "cluster": 1,
+    "added": 1798787014
+  },
+  "twitch_CleanShinyBeeCoolStoryBob-uVSNE1IDsxZlOIhO": {
+    "id": "twitch_CleanShinyBeeCoolStoryBob-uVSNE1IDsxZlOIhO",
+    "url": "https://www.twitch.tv/theburntpeanut/clip/CleanShinyBeeCoolStoryBob-uVSNE1IDsxZlOIhO",
+    "channel": "theburntpeanut",
+    "platform": "twitch",
+    "title": "How did he survive",
+    "views": 815,
+    "created": 1798703322,
+    "category": "Escape from Tarkov",
+    "video_id": "2973550247",
+    "vod_offset": 31140,
+    "cluster": 1,
+    "added": 1798787014
+  },
+  "twitch_CrackyGoodTofuDuDudu-HdJymKNtEeX_b03k": {
+    "id": "twitch_CrackyGoodTofuDuDudu-HdJymKNtEeX_b03k",
+    "url": "https://www.twitch.tv/dojacattington/clip/CrackyGoodTofuDuDudu-HdJymKNtEeX_b03k",
+    "channel": "dojacattington",
+    "platform": "twitch",
+    "title": "dojaaaaa",
+    "views": 611,
+    "created": 1798763951,
+    "category": "Grand Theft Auto VI",
+    "cluster": 1,
+    "added": 1798787014
+  },
+  "twitch_DarlingSpikyLardPeteZaroll-IgFcwtdcVNAGnCIl": {
+    "id": "twitch_DarlingSpikyLardPeteZaroll-IgFcwtdcVNAGnCIl",
+    "url": "https://www.twitch.tv/heyyouvideogame/clip/DarlingSpikyLardPeteZaroll-IgFcwtdcVNAGnCIl",
+    "channel": "heyyouvideogame",
+    "platform": "twitch",
+    "title": "The Godnade",
+    "views": 510,
+    "created": 1798542605,
+    "category": "Escape from Tarkov",
+    "video_id": "2971734778",
+    "vod_offset": 35602,
+    "cluster": 1,
+    "added": 1798787014
+  },
+  "twitch_EphemeralTardyGullImGlitch-Ns5ZeZZvq4dyWcl3": {
+    "id": "twitch_EphemeralTardyGullImGlitch-Ns5ZeZZvq4dyWcl3",
+    "url": "https://www.twitch.tv/itskxtlyn/clip/EphemeralTardyGullImGlitch-Ns5ZeZZvq4dyWcl3",
+    "channel": "itskxtlyn",
+    "platform": "twitch",
+    "title": "slayyy",
+    "views": 508,
+    "created": 1798580730,
+    "category": "VRChat",
+    "cluster": 1,
+    "added": 1798787014
+  },
+  "twitch_ObedientOddTapirBlargNaut-FIzJOHonH-EoPllr": {
+    "id": "twitch_ObedientOddTapirBlargNaut-FIzJOHonH-EoPllr",
+    "url": "https://www.twitch.tv/jermaslavalamp/clip/ObedientOddTapirBlargNaut-FIzJOHonH-EoPllr",
+    "channel": "jermaslavalamp",
+    "platform": "twitch",
+    "title": "yep sorry",
+    "views": 510,
+    "created": 1798528434,
+    "category": "World of Warcraft",
+    "cluster": 1,
+    "added": 1798787014
+  },
+  "twitch_PeppyBlightedLapwingDeIlluminati-cq-fqKuC-26K8fnR": {
+    "id": "twitch_PeppyBlightedLapwingDeIlluminati-cq-fqKuC-26K8fnR",
+    "url": "https://www.twitch.tv/vei/clip/PeppyBlightedLapwingDeIlluminati-cq-fqKuC-26K8fnR",
+    "channel": "vei",
+    "platform": "twitch",
+    "title": "Mr counter",
+    "views": 871,
+    "created": 1798738335,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2974152016",
+    "vod_offset": 4606,
+    "cluster": 1,
+    "added": 1798787014
+  },
+  "twitch_RamshackleSillyWallabyHassanChop-hdCBIdgtH3LOUwZi": {
+    "id": "twitch_RamshackleSillyWallabyHassanChop-hdCBIdgtH3LOUwZi",
+    "url": "https://www.twitch.tv/salomelons/clip/RamshackleSillyWallabyHassanChop-hdCBIdgtH3LOUwZi",
+    "channel": "salomelons",
+    "platform": "twitch",
+    "title": "Outfit check JESSICA RABBIT",
+    "views": 511,
+    "created": 1798688064,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2973752526",
+    "vod_offset": 597,
+    "cluster": 1,
+    "added": 1798787014
+  },
+  "twitch_SeductiveClumsyParrotBudStar-Wxd-3zB6k4r-xVYl": {
+    "id": "twitch_SeductiveClumsyParrotBudStar-Wxd-3zB6k4r-xVYl",
+    "url": "https://www.twitch.tv/alyska/clip/SeductiveClumsyParrotBudStar-Wxd-3zB6k4r-xVYl",
+    "channel": "alyska",
+    "platform": "twitch",
+    "title": "dddd",
+    "views": 511,
+    "created": 1798559983,
+    "category": "Grand Theft Auto VI",
+    "video_id": "2952831784",
+    "vod_offset": 3651,
+    "cluster": 1,
+    "added": 1798787014
+  },
+  "twitch_TalentedUgliestPenguinDxCat-CKtQa4YP-vAVHbsr": {
+    "id": "twitch_TalentedUgliestPenguinDxCat-CKtQa4YP-vAVHbsr",
+    "url": "https://www.twitch.tv/cloakzy/clip/TalentedUgliestPenguinDxCat-CKtQa4YP-vAVHbsr",
+    "channel": "cloakzy",
+    "platform": "twitch",
+    "title": "yes",
+    "views": 505,
+    "created": 1798605299,
+    "category": "Escape from Tarkov",
+    "video_id": "2972840461",
+    "vod_offset": 786,
+    "cluster": 1,
+    "added": 1798787014
   }
 }
