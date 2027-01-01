@@ -1,10 +1,10 @@
 {
-  "cas": "2027-01-01T09:53:31+01:00",
+  "cas": "2027-01-01T21:59:34+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
       "denne-klipy": {
-        "success": 1,
+        "success": 0,
         "failure": 0,
         "cancelled": 0,
         "bezi": 0,
@@ -26,17 +26,17 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2027-01-01T07:04:10+00:00",
-    "denne_uspech_pred_min": 109,
+    "denne_posledni_uspech": "2027-01-01T16:48:40+00:00",
+    "denne_uspech_pred_min": 251,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
   "publikace": {
-    "okno": "31.12. 12:00 – 01.01. 12:00",
-    "den": "2026-12-31",
+    "okno": "01.01. 12:00 – 02.01. 12:00",
+    "den": "2027-01-01",
     "znacky": {
       "bananas": {
-        "postu": 1,
+        "postu": 0,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -44,8 +44,8 @@
         "star": 0,
         "live": 0,
         "drafty": 0,
-        "posledni": "2026-12-28T02:21:00+01:00",
-        "dalsi": "2027-01-01T10:22:00+01:00"
+        "posledni": "2027-01-01T10:22:00+01:00",
+        "dalsi": null
       },
       "fanpage": {
         "postu": 0,
@@ -62,13 +62,126 @@
     }
   },
   "vykon": {
-    "zmereno": 0,
-    "top5": [],
-    "prumer": {},
-    "nejnovejsi": [],
+    "zmereno": 5,
+    "top5": [
+      {
+        "znacka": "bananas",
+        "klip": "twitch_TransparentRealGazelleKappaRoss-5cfe2WvYCVebNoLq",
+        "streamer": "tenshi",
+        "sit": "instagram",
+        "hot": false,
+        "live": false,
+        "due": "2027-01-01T10:22:00+01:00",
+        "stari_h": 11.6,
+        "views": 121,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_TransparentRealGazelleKappaRoss-5cfe2WvYCVebNoLq",
+        "streamer": "tenshi",
+        "sit": "twitter",
+        "hot": false,
+        "live": false,
+        "due": "2027-01-01T10:22:00+01:00",
+        "stari_h": 11.6,
+        "views": 7,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_TransparentRealGazelleKappaRoss-5cfe2WvYCVebNoLq",
+        "streamer": "tenshi",
+        "sit": "facebook",
+        "hot": false,
+        "live": false,
+        "due": "2027-01-01T10:22:00+01:00",
+        "stari_h": 11.6,
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_TransparentRealGazelleKappaRoss-5cfe2WvYCVebNoLq",
+        "streamer": "tenshi",
+        "sit": "tiktok",
+        "hot": false,
+        "live": false,
+        "due": "2027-01-01T10:22:00+01:00",
+        "stari_h": 11.6,
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      },
+      {
+        "znacka": "bananas",
+        "klip": "twitch_TransparentRealGazelleKappaRoss-5cfe2WvYCVebNoLq",
+        "streamer": "tenshi",
+        "sit": "threads",
+        "hot": false,
+        "live": false,
+        "due": "2027-01-01T10:22:00+01:00",
+        "stari_h": 11.6,
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0,
+        "saves": 0
+      }
+    ],
+    "prumer": {
+      "bananas": {
+        "instagram": {
+          "n": 1,
+          "views": 121,
+          "likes": 1
+        },
+        "twitter": {
+          "n": 1,
+          "views": 7,
+          "likes": 0
+        },
+        "facebook": {
+          "n": 1,
+          "views": 3,
+          "likes": 0
+        },
+        "tiktok": {
+          "n": 1,
+          "views": 0,
+          "likes": 0
+        },
+        "threads": {
+          "n": 1,
+          "views": 0,
+          "likes": 0
+        }
+      }
+    },
+    "nejnovejsi": [
+      {
+        "znacka": "bananas",
+        "klip": "twitch_TransparentRealGazelleKappaRoss-5cfe2WvYCVebNoLq",
+        "streamer": "tenshi",
+        "stari_h": 11.6,
+        "views": 131,
+        "views_za_h": 11
+      }
+    ],
     "chybi_klice": 0,
     "chyby": [],
-    "postu_celkem": 0,
+    "postu_celkem": 5,
     "nenalezeno": 0
   },
   "netlify": {
@@ -76,11 +189,37 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 2
+    "deploye_24h": 3
   },
   "sit_data": null,
-  "alerty": [],
+  "alerty": [
+    {
+      "klic": "denne_stary",
+      "text": "denne-klipy: poslední úspěšný běh před 251 min (limit 150 min)"
+    },
+    {
+      "klic": "ticho:bananas",
+      "text": "bananas: nic nepublikováno 4+ h (poslední post 01.01. 10:22)"
+    },
+    {
+      "klic": "ticho:fanpage",
+      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
+    }
+  ],
   "denni_odeslano": "2027-01-01",
-  "alerty_stav": {},
-  "podpis": ""
+  "alerty_stav": {
+    "denne_stary": {
+      "od": "2027-01-01T21:59:34.486369+01:00",
+      "poslano": "2027-01-01T21:59:34+01:00"
+    },
+    "ticho:bananas": {
+      "od": "2027-01-01T21:59:34.486369+01:00",
+      "poslano": "2027-01-01T21:59:34+01:00"
+    },
+    "ticho:fanpage": {
+      "od": "2027-01-01T21:59:34.486369+01:00",
+      "poslano": "2027-01-01T21:59:34+01:00"
+    }
+  },
+  "podpis": "denne_stary|ticho:bananas|ticho:fanpage"
 }
