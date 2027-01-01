@@ -1,5 +1,5 @@
 {
-  "cas": "2026-12-31T21:40:49+01:00",
+  "cas": "2027-01-01T09:53:31+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2026-12-31T17:53:55+00:00",
-    "denne_uspech_pred_min": 167,
+    "denne_posledni_uspech": "2027-01-01T07:04:10+00:00",
+    "denne_uspech_pred_min": 109,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -36,7 +36,7 @@
     "den": "2026-12-31",
     "znacky": {
       "bananas": {
-        "postu": 0,
+        "postu": 1,
         "navic": 0,
         "minimum": 10,
         "maximum": 12,
@@ -45,7 +45,7 @@
         "live": 0,
         "drafty": 0,
         "posledni": "2026-12-28T02:21:00+01:00",
-        "dalsi": null
+        "dalsi": "2027-01-01T10:22:00+01:00"
       },
       "fanpage": {
         "postu": 0,
@@ -72,41 +72,15 @@
     "nenalezeno": 0
   },
   "netlify": {
-    "gb_mesic": 4.5,
+    "gb_mesic": 0.2,
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 1
+    "deploye_24h": 2
   },
   "sit_data": null,
-  "alerty": [
-    {
-      "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 167 min (limit 150 min)"
-    },
-    {
-      "klic": "ticho:bananas",
-      "text": "bananas: nic nepublikováno 4+ h (poslední post 28.12. 02:21)"
-    },
-    {
-      "klic": "ticho:fanpage",
-      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
-    }
-  ],
-  "denni_odeslano": "2026-12-31",
-  "alerty_stav": {
-    "denne_stary": {
-      "od": "2026-12-31T09:34:06.601529+01:00",
-      "poslano": "2026-12-31T21:40:49+01:00"
-    },
-    "ticho:bananas": {
-      "od": "2026-12-31T21:40:49.233005+01:00",
-      "poslano": "2026-12-31T21:40:49+01:00"
-    },
-    "ticho:fanpage": {
-      "od": "2026-12-31T21:40:49.233005+01:00",
-      "poslano": "2026-12-31T21:40:49+01:00"
-    }
-  },
-  "podpis": "denne_stary|ticho:bananas|ticho:fanpage"
+  "alerty": [],
+  "denni_odeslano": "2027-01-01",
+  "alerty_stav": {},
+  "podpis": ""
 }
