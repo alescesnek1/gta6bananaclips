@@ -1,10 +1,10 @@
 {
-  "cas": "2027-01-01T21:59:34+01:00",
+  "cas": "2027-01-02T09:27:33+01:00",
   "chyby": [],
   "zdravi": {
     "workflows": {
       "denne-klipy": {
-        "success": 0,
+        "success": 1,
         "failure": 0,
         "cancelled": 0,
         "bezi": 0,
@@ -26,8 +26,8 @@
       }
     },
     "posledni_chyba": null,
-    "denne_posledni_uspech": "2027-01-01T16:48:40+00:00",
-    "denne_uspech_pred_min": 251,
+    "denne_posledni_uspech": "2027-01-02T06:13:30+00:00",
+    "denne_uspech_pred_min": 134,
     "live_bezi": false,
     "live_konec_pred_min": null
   },
@@ -72,7 +72,7 @@
         "hot": false,
         "live": false,
         "due": "2027-01-01T10:22:00+01:00",
-        "stari_h": 11.6,
+        "stari_h": 23.1,
         "views": 121,
         "likes": 1,
         "comments": 0,
@@ -87,7 +87,7 @@
         "hot": false,
         "live": false,
         "due": "2027-01-01T10:22:00+01:00",
-        "stari_h": 11.6,
+        "stari_h": 23.1,
         "views": 7,
         "likes": 0,
         "comments": 0,
@@ -102,7 +102,7 @@
         "hot": false,
         "live": false,
         "due": "2027-01-01T10:22:00+01:00",
-        "stari_h": 11.6,
+        "stari_h": 23.1,
         "views": 3,
         "likes": 0,
         "comments": 0,
@@ -117,7 +117,7 @@
         "hot": false,
         "live": false,
         "due": "2027-01-01T10:22:00+01:00",
-        "stari_h": 11.6,
+        "stari_h": 23.1,
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -132,7 +132,7 @@
         "hot": false,
         "live": false,
         "due": "2027-01-01T10:22:00+01:00",
-        "stari_h": 11.6,
+        "stari_h": 23.1,
         "views": 0,
         "likes": 0,
         "comments": 0,
@@ -174,9 +174,9 @@
         "znacka": "bananas",
         "klip": "twitch_TransparentRealGazelleKappaRoss-5cfe2WvYCVebNoLq",
         "streamer": "tenshi",
-        "stari_h": 11.6,
+        "stari_h": 23.1,
         "views": 131,
-        "views_za_h": 11
+        "views_za_h": 6
       }
     ],
     "chybi_klice": 0,
@@ -189,37 +189,11 @@
     "gb_soft": 85,
     "gb_hard": 100,
     "gb_rozpocet": 100,
-    "deploye_24h": 3
+    "deploye_24h": 2
   },
   "sit_data": null,
-  "alerty": [
-    {
-      "klic": "denne_stary",
-      "text": "denne-klipy: poslední úspěšný běh před 251 min (limit 150 min)"
-    },
-    {
-      "klic": "ticho:bananas",
-      "text": "bananas: nic nepublikováno 4+ h (poslední post 01.01. 10:22)"
-    },
-    {
-      "klic": "ticho:fanpage",
-      "text": "fanpage: nic nepublikováno 4+ h (poslední post 20.12. 16:56)"
-    }
-  ],
-  "denni_odeslano": "2027-01-01",
-  "alerty_stav": {
-    "denne_stary": {
-      "od": "2027-01-01T21:59:34.486369+01:00",
-      "poslano": "2027-01-01T21:59:34+01:00"
-    },
-    "ticho:bananas": {
-      "od": "2027-01-01T21:59:34.486369+01:00",
-      "poslano": "2027-01-01T21:59:34+01:00"
-    },
-    "ticho:fanpage": {
-      "od": "2027-01-01T21:59:34.486369+01:00",
-      "poslano": "2027-01-01T21:59:34+01:00"
-    }
-  },
-  "podpis": "denne_stary|ticho:bananas|ticho:fanpage"
+  "alerty": [],
+  "denni_odeslano": "2027-01-02",
+  "alerty_stav": {},
+  "podpis": ""
 }
